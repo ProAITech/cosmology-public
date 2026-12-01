@@ -1,0 +1,108 @@
+{
+ "note": "SPICE-RACS positions, errors and fluxes; rotation measures replaced by a Student t (4 dof) field of 1.4826 MAD = 8.2 rad/m^2 plus Gaussian noise of each source's error; 200 rotations each; no RM read",
+ "counts": {
+  "rows_usable": 333174,
+  "sources": 134400,
+  "cache": "entries/171-spice-faraday-redshift/work/spice_rm.npz",
+  "dec_range": [
+   -89.51713358978772,
+   49.27726216577357
+  ],
+  "median_e_source": 1.7834482979466995,
+  "bright_sources": 10884,
+  "strong_sources": 1839
+ },
+ "runs": [
+  {
+   "injected": 0.0,
+   "sky": 0,
+   "n_P": 1334,
+   "t": -0.2,
+   "excess": -1.1,
+   "null_sd": 5.3,
+   "upper95": 7.7,
+   "outcome": "not seen: any excess within 1.5-8 arcmin is below 30 rad^2/m^4 at 95%"
+  },
+  {
+   "injected": 0.0,
+   "sky": 1,
+   "n_P": 1334,
+   "t": 0.5,
+   "excess": 2.7,
+   "null_sd": 5.5,
+   "upper95": 11.7,
+   "outcome": "not seen: any excess within 1.5-8 arcmin is below 30 rad^2/m^4 at 95%"
+  },
+  {
+   "injected": 0.0,
+   "sky": 2,
+   "n_P": 1334,
+   "t": -0.65,
+   "excess": -3.3,
+   "null_sd": 5.2,
+   "upper95": 5.2,
+   "outcome": "not seen: any excess within 1.5-8 arcmin is below 30 rad^2/m^4 at 95%"
+  },
+  {
+   "injected": 30.0,
+   "sky": 0,
+   "n_P": 1334,
+   "t": 6.69,
+   "excess": 36.9,
+   "null_sd": 5.5,
+   "upper95": 45.9,
+   "outcome": "seen: bright sources raise the scatter near them"
+  },
+  {
+   "injected": 30.0,
+   "sky": 1,
+   "n_P": 1334,
+   "t": 4.68,
+   "excess": 25.7,
+   "null_sd": 5.5,
+   "upper95": 34.7,
+   "outcome": "seen: bright sources raise the scatter near them"
+  },
+  {
+   "injected": 30.0,
+   "sky": 2,
+   "n_P": 1334,
+   "t": 5.69,
+   "excess": 29.9,
+   "null_sd": 5.3,
+   "upper95": 38.5,
+   "outcome": "seen: bright sources raise the scatter near them"
+  },
+  {
+   "injected": 80.0,
+   "sky": 0,
+   "n_P": 1334,
+   "t": 16.42,
+   "excess": 91.3,
+   "null_sd": 5.6,
+   "upper95": 100.4,
+   "outcome": "seen: bright sources raise the scatter near them"
+  },
+  {
+   "injected": 80.0,
+   "sky": 1,
+   "n_P": 1334,
+   "t": 16.03,
+   "excess": 88.2,
+   "null_sd": 5.5,
+   "upper95": 97.3,
+   "outcome": "seen: bright sources raise the scatter near them"
+  },
+  {
+   "injected": 80.0,
+   "sky": 2,
+   "n_P": 1334,
+   "t": 16.14,
+   "excess": 86.7,
+   "null_sd": 5.4,
+   "upper95": 95.6,
+   "outcome": "seen: bright sources raise the scatter near them"
+  }
+ ],
+ "seconds": 226
+}

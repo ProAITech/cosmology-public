@@ -6,12 +6,12 @@ This repository holds the analysis scripts, the derived results and the small da
 
 | Path | What it holds |
 |---|---|
-| `entries/NNN-<slug>/` | One folder per larger test (Entries 164–188): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
+| `entries/NNN-<slug>/` | One folder per larger test (Entries 164–188 and 193): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
 | `code/` | Scripts and small data tables of the earlier entries (1–163) and of the smaller later ones (for example Entry 170, `code/neutron_li*.py`). `code/INDEX.md` lists them by entry. |
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
 | `requirements.txt` | The Python packages used. |
 
-## Entries 164–188
+## Entries 164–188 and 193
 
 | Entry | Question | Outcome | Code | Manuscript |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ This repository holds the analysis scripts, the derived results and the small da
 | 186 | Is the cluster Faraday signal seen at 1.4 GHz (NVSS)? | no decision | `entries/186-nvss-clusters/` |  |
 | 187 | Is the CMB colder around spirals at z = 0.02–0.05? | excluded | `entries/187-cmb-spirals/` | CMB around spirals |
 | 188 | Does the rotation 144 MHz misses (SPICE-RACS minus LoTSS DR2 RM) grow with redshift? | not here | `entries/188-two-band-faraday/` |  |
+| 193 | Do bright radio sources disturb the rotation measures near them, and does the cluster signal rest on them? | not seen; cluster signal stays | `entries/193-bright-sources/` |  |
 
 Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entry 185 is a summary table and has no code.
 
