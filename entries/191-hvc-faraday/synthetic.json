@@ -1,0 +1,102 @@
+{
+ "entry": 191,
+ "what": "synthetic power study, run before the rule was frozen: the real HIPASS cloud list (1,159 clouds after the cuts; positions, radii and labels only) on a synthetic sky; no SPICE-RACS rotation measure read",
+ "code": "entries/191-hvc-faraday/hvc.js (sha256 c3667a12432647c6f2728f8ad3fd2cf8265bcc6364227804145708e72281ad60), synthetic(C, [0, 3, 6], 2, 40), in a Chrome Web Worker",
+ "sky": "sources at 3.7 per square degree (Dec <= 49, |b| >= 20, outside zone Z); foreground 8 sin b plus 60 Gaussian patches of +-15 rad/m^2, 4-12 deg across; noise Student t(4) with MAD-based width 8.4 rad/m^2; injection: one Gaussian rotation of rms sigma per cloud, added to its on sources; 40 null rotations per sky",
+ "result_sha256_compact": "3a4ae350f1a422148cc40bc4effb49a99485f3a1e21a27568a7f5bbeb094f4dd",
+ "result": {
+  "runs": [
+   {
+    "injected_sigma": 0,
+    "rep": 0,
+    "nOn": 1635,
+    "nCtrl": 26637,
+    "E": -0.042799167612138866,
+    "null_mean": 0.04215622954669922,
+    "null_sd": 0.20827561209396345,
+    "t": -0.407898919632081,
+    "decision": "not seen: no added rotation in the stacked high-velocity clouds",
+    "sigma_c": 0,
+    "sigma_c_upper95": 2.561118709315534,
+    "ms_t": -0.575301012311813,
+    "edge_t": -1.3892535500736405
+   },
+   {
+    "injected_sigma": 0,
+    "rep": 1,
+    "nOn": 1590,
+    "nCtrl": 26742,
+    "E": 0.17443425413864588,
+    "null_mean": 0.11845945540932053,
+    "null_sd": 0.1973797100845487,
+    "t": 0.2835894262148234,
+    "decision": "not seen: no added rotation in the stacked high-velocity clouds",
+    "sigma_c": 1.179802140974084,
+    "sigma_c_upper95": 3.1205301192467116,
+    "ms_t": 0.4905568192658649,
+    "edge_t": 0.5683938104619818
+   },
+   {
+    "injected_sigma": 3,
+    "rep": 0,
+    "nOn": 1560,
+    "nCtrl": 26686,
+    "E": 0.5425262228962122,
+    "null_mean": 0.029859423514608595,
+    "null_sd": 0.26536515758478346,
+    "t": 1.9319295873189681,
+    "decision": "not seen: no added rotation in the stacked high-velocity clouds",
+    "sigma_c": 3.6590660722931103,
+    "sigma_c_upper95": 5.069495632274504,
+    "ms_t": 1.8142478165202884,
+    "edge_t": -0.47658006764942396
+   },
+   {
+    "injected_sigma": 3,
+    "rep": 1,
+    "nOn": 1562,
+    "nCtrl": 26701,
+    "E": 0.6547855717921491,
+    "null_mean": 0.136373965300139,
+    "null_sd": 0.21676376809377385,
+    "t": 2.391597133833459,
+    "decision": "unresolved",
+    "sigma_c": 3.637655180323765,
+    "sigma_c_upper95": 4.797915330438618,
+    "ms_t": 1.9986762606610389,
+    "edge_t": 0.6312260789529004
+   },
+   {
+    "injected_sigma": 6,
+    "rep": 0,
+    "nOn": 1557,
+    "nCtrl": 26687,
+    "E": 1.146572848554941,
+    "null_mean": 0.06338723425537393,
+    "null_sd": 0.1878267990130027,
+    "t": 5.766938583799116,
+    "decision": "seen: the stacked high-velocity clouds add rotation",
+    "sigma_c": 5.402807542939932,
+    "sigma_c_upper95": 6.201793772199855,
+    "ms_t": 1.4351084623238912,
+    "edge_t": 1.490569336346326
+   },
+   {
+    "injected_sigma": 6,
+    "rep": 1,
+    "nOn": 1554,
+    "nCtrl": 26986,
+    "E": 1.5747294738416642,
+    "null_mean": 0.0908278171388183,
+    "null_sd": 0.18722908506346175,
+    "t": 7.925593698222014,
+    "decision": "seen: the stacked high-velocity clouds add rotation",
+    "sigma_c": 6.460612936018141,
+    "sigma_c_upper95": 7.184417719682821,
+    "ms_t": 6.307557188982824,
+    "edge_t": -0.2696929671626782
+   }
+  ],
+  "seconds": 953.353
+ }
+}

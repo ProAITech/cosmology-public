@@ -1,0 +1,163 @@
+{
+ "entry": 191,
+ "what": "the frozen run of Workbench section 191 (hvc.js run(C, S) in a Chrome Web Worker, 200 null rotations)",
+ "code_sha256": "c3667a12432647c6f2728f8ad3fd2cf8265bcc6364227804145708e72281ad60",
+ "inputs": {
+  "clouds": {
+   "n": 1159,
+   "sha256_of_l_b_r_nhi": "bc85399057ebc1934131a433cdbadf4d8060f4db11c96e4942b996dbde56768c",
+   "source": "VizieR J/AJ/123/873/table1 (CfA mirror), 30 November 2026"
+  },
+  "sources": {
+   "rows": 333174,
+   "merged_kept": 87271,
+   "sha256_of_sid_ra_dec_rm_e": "78bd85cce5df986ecc4a64caf1786a3e19ea02069b460eb03f02897a769a4446",
+   "source": "VizieR J/other/PASA/43.89/srdr2 (CfA mirror), 30 November 2026"
+  }
+ },
+ "result_sha256_compact": "8ec447c7a14dd40b9e1819c83bf51d047888694e9023a3af3ef6ca4e4e00c5db",
+ "result": {
+  "counts": {
+   "clouds": 1159,
+   "sources": 87271,
+   "on_class": 2500,
+   "edge_class": 8387,
+   "ctrl_class": 28176,
+   "dropped_no_foreground": 794,
+   "labels": {
+    "ms": 376,
+    "la": 189,
+    "hiN": 557,
+    "loN": 602,
+    "big": 71
+   }
+  },
+  "median_peak_NHI_1e20": 0.08,
+  "Ne_pc_cm3": 2.5926045953916455,
+  "nNull": 200,
+  "sets": {
+   "all": {
+    "nOn": 1774,
+    "nCtrl": 28176,
+    "mOn": 8.066107648664527,
+    "mCtrl": 6.052353114337629,
+    "E": 2.013754534326898,
+    "signed": 0.6099103391505896,
+    "nClouds": 585,
+    "null_mean": 1.4375770647320905,
+    "null_sd": 0.5898340667439518,
+    "null_n": 200,
+    "t": 0.9768467134756516,
+    "signed_null_mean": -0.1327007191909197,
+    "signed_null_sd": 0.8431575382429884,
+    "t_signed": 0.8807500670503372
+   },
+   "ms": {
+    "nOn": 517,
+    "nCtrl": 5781,
+    "mOn": 5.951573528808508,
+    "mCtrl": 4.4175640747311995,
+    "E": 1.5340094540773084,
+    "signed": -1.5760395736675292,
+    "nClouds": 184,
+    "null_mean": 0.8811713323613312,
+    "null_sd": 0.5696033830742235,
+    "null_n": 200,
+    "t": 1.1461275356064864,
+    "signed_null_mean": -0.18044319835207098,
+    "signed_null_sd": 1.0891252154219415,
+    "t_signed": -1.2813920342251794
+   },
+   "la": {
+    "nOn": 451,
+    "nCtrl": 5185,
+    "mOn": 11.059334490062838,
+    "mCtrl": 7.464168696645162,
+    "E": 3.595165793417676,
+    "signed": 5.170213459888842,
+    "nClouds": 103,
+    "null_mean": 2.0149360352375383,
+    "null_sd": 2.5460955340741496,
+    "null_n": 200,
+    "t": 0.6206482581003251,
+    "signed_null_mean": 0.7116612851812176,
+    "signed_null_sd": 4.558544413737944,
+    "t_signed": 0.978064875549095
+   },
+   "hiN": {
+    "nOn": 946,
+    "nCtrl": 11223,
+    "mOn": 7.97993130033029,
+    "mCtrl": 6.150221800000001,
+    "E": 1.8297095003302895,
+    "signed": 1.4704672630000726,
+    "nClouds": 296,
+    "null_mean": 1.6182730551586273,
+    "null_sd": 0.7236591283370989,
+    "null_n": 200,
+    "t": 0.2921768508020114,
+    "signed_null_mean": -0.38562819870383314,
+    "signed_null_sd": 1.3185741326828495,
+    "t_signed": 1.4076534763558444
+   },
+   "loN": {
+    "nOn": 828,
+    "nCtrl": 16953,
+    "mOn": 8.40801033020228,
+    "mCtrl": 6.007387693798824,
+    "E": 2.4006226364034564,
+    "signed": -0.3704420366702841,
+    "nClouds": 289,
+    "null_mean": 1.3783387509950478,
+    "null_sd": 0.6372817721966312,
+    "null_n": 200,
+    "t": 1.6041316886951325,
+    "signed_null_mean": 0.17526887867264976,
+    "signed_null_sd": 1.0205902179901407,
+    "t_signed": -0.5347012990361677
+   },
+   "big": {
+    "nOn": 926,
+    "nCtrl": 1327,
+    "mOn": 9.368242251367914,
+    "mCtrl": 5.784593591942094,
+    "E": 3.58364865942582,
+    "signed": 2.34366319580093,
+    "nClouds": 66,
+    "null_mean": 1.8003385581173783,
+    "null_sd": 1.1337830755080953,
+    "null_n": 200,
+    "t": 1.5728847429736648,
+    "signed_null_mean": -0.3807048978353413,
+    "signed_null_sd": 1.8720155001094623,
+    "t_signed": 1.4553127863935793
+   },
+   "edge": {
+    "nOn": 8319,
+    "nCtrl": 28176,
+    "mOn": 7.257063159074331,
+    "mCtrl": 6.052353114337629,
+    "E": 1.2047100447367018,
+    "signed": 0.4881671168490169,
+    "nClouds": null,
+    "null_mean": 0.6520930377752978,
+    "null_sd": 0.32114481373969084,
+    "null_n": 200,
+    "t": 1.7207720110010456,
+    "signed_null_mean": -0.07743416480376636,
+    "signed_null_sd": 0.48045961994382347,
+    "t_signed": 1.1772087771266082
+   }
+  },
+  "bounds": {
+   "excess": 0.5761774695948074,
+   "upper95": 1.546454509388608,
+   "sigma_c": 4.007476106820778,
+   "sigma_c_upper95": 6.811949360959994,
+   "B_par_uG": 1.9036128421824003,
+   "B_par_upper95_uG": 3.2357808102084746
+  },
+  "decision": "not seen: no added rotation in the stacked high-velocity clouds",
+  "seconds": 171.131
+ }
+}

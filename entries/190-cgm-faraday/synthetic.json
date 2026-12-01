@@ -1,0 +1,71 @@
+{
+ "note": "synthetic galaxies and sources; 60 null rotations each; no catalogue read",
+ "runs": [
+  {
+   "injected": 0,
+   "rep": 0,
+   "nIn": 476,
+   "E": -0.014222831928623947,
+   "null_sd": 0.33495253722140444,
+   "t": 0.13332321040228984,
+   "decision": "not seen: no excess at 0.9 GHz, and 3.7 rad/m^2 is excluded at 3 sd by this measurement",
+   "medIn": 5.496097086553405,
+   "bg": 5.510319918482029
+  },
+  {
+   "injected": 0,
+   "rep": 1,
+   "nIn": 457,
+   "E": 0.032001015393047005,
+   "null_sd": 0.3276107775577346,
+   "t": -0.08745060370133824,
+   "decision": "not seen: no excess at 0.9 GHz, and 3.7 rad/m^2 is excluded at 3 sd by this measurement",
+   "medIn": 5.650022557192827,
+   "bg": 5.61802154179978
+  },
+  {
+   "injected": 0,
+   "rep": 2,
+   "nIn": 580,
+   "E": -0.05724471720928559,
+   "null_sd": 0.29778867845299434,
+   "t": 0.0550585816529009,
+   "decision": "not seen: no excess at 0.9 GHz, and 3.7 rad/m^2 is excluded at 3 sd by this measurement",
+   "medIn": 5.466014961654951,
+   "bg": 5.523259678864236
+  },
+  {
+   "injected": 3.7,
+   "rep": 0,
+   "nIn": 562,
+   "E": 2.8866977059998913,
+   "null_sd": 0.2722236111126654,
+   "t": 10.694769900642383,
+   "decision": "replicated: an excess is seen at 0.9 GHz, of the published size",
+   "medIn": 8.379238808586885,
+   "bg": 5.492541102586994
+  },
+  {
+   "injected": 3.7,
+   "rep": 1,
+   "nIn": 500,
+   "E": 3.538312766003439,
+   "null_sd": 0.3652115159450753,
+   "t": 9.699746789882377,
+   "decision": "replicated: an excess is seen at 0.9 GHz, of the published size",
+   "medIn": 9.20635560589714,
+   "bg": 5.668042839893702
+  },
+  {
+   "injected": 3.7,
+   "rep": 2,
+   "nIn": 521,
+   "E": 3.349178052365618,
+   "null_sd": 0.2601059173879636,
+   "t": 13.09366307163752,
+   "decision": "replicated: an excess is seen at 0.9 GHz, of the published size",
+   "medIn": 8.935273595399163,
+   "bg": 5.5860955430335455
+  }
+ ]
+}

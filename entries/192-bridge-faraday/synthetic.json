@@ -1,0 +1,109 @@
+{
+ "note": "synthetic skies (4 sources per square degree, |b| >= 20, smooth gradient plus 80 patches of +-15 rad/m^2 3-12 deg across, Gaussian scatter 7.5 rad/m^2); 100 null rotations each; no catalogue read",
+ "runs": [
+  {
+   "injected": 0,
+   "seed": 77,
+   "nOn": 244,
+   "nUsed": 244,
+   "nOff": 509,
+   "D": 1.7005568130022457,
+   "null_mean": -0.3881251882206668,
+   "null_sd": 1.3637922462322942,
+   "t": 1.531525059621983,
+   "decision": "not seen: the claimed -7 rad/m^2 is excluded at 3 sd",
+   "t_plane": 1.5561358558519582
+  },
+  {
+   "injected": 0,
+   "seed": 78,
+   "nOn": 218,
+   "nUsed": 218,
+   "nOff": 486,
+   "D": 0.8058800518633455,
+   "null_mean": 0.27239022635757476,
+   "null_sd": 1.0488283544920596,
+   "t": 0.5086531301531567,
+   "decision": "not seen: the claimed -7 rad/m^2 is excluded at 3 sd",
+   "t_plane": -0.41984908598940157
+  },
+  {
+   "injected": 0,
+   "seed": 79,
+   "nOn": 202,
+   "nUsed": 202,
+   "nOff": 483,
+   "D": 0.9487600041054991,
+   "null_mean": -0.13923550174228375,
+   "null_sd": 0.9914567174717709,
+   "t": 1.0973706533777765,
+   "decision": "not seen: the claimed -7 rad/m^2 is excluded at 3 sd",
+   "t_plane": 1.396537853721048
+  },
+  {
+   "injected": 0,
+   "seed": 80,
+   "nOn": 247,
+   "nUsed": 247,
+   "nOff": 494,
+   "D": 0.3655499367471531,
+   "null_mean": 0.2108174514354092,
+   "null_sd": 0.928023182987584,
+   "t": 0.16673342665170687,
+   "decision": "not seen: the claimed -7 rad/m^2 is excluded at 3 sd",
+   "t_plane": 0.012729549024161213
+  },
+  {
+   "injected": -7,
+   "seed": 77,
+   "nOn": 244,
+   "nUsed": 244,
+   "nOff": 509,
+   "D": -5.299443186997754,
+   "null_mean": -0.3881251882206668,
+   "null_sd": 1.3637922462322942,
+   "t": -3.601221529412145,
+   "decision": "seen, with the claimed sign and size: a field pointing away from us",
+   "t_plane": -2.3043024215090635
+  },
+  {
+   "injected": -7,
+   "seed": 78,
+   "nOn": 218,
+   "nUsed": 218,
+   "nOff": 486,
+   "D": -6.194119948136654,
+   "null_mean": 0.27239022635757476,
+   "null_sd": 1.0488283544920596,
+   "t": -6.165460865735191,
+   "decision": "seen, with the claimed sign and size: a field pointing away from us",
+   "t_plane": -7.208619958146736
+  },
+  {
+   "injected": -7,
+   "seed": 79,
+   "nOn": 202,
+   "nUsed": 202,
+   "nOff": 483,
+   "D": -6.051239995894501,
+   "null_mean": -0.13923550174228375,
+   "null_sd": 0.9914567174717709,
+   "t": -5.962947640546443,
+   "decision": "seen, with the claimed sign and size: a field pointing away from us",
+   "t_plane": -4.831306777185642
+  },
+  {
+   "injected": -7,
+   "seed": 80,
+   "nOn": 247,
+   "nUsed": 247,
+   "nOff": 494,
+   "D": -6.634450063252847,
+   "null_mean": 0.2108174514354092,
+   "null_sd": 0.928023182987584,
+   "t": -7.376181587028133,
+   "decision": "seen, with the claimed sign and size: a field pointing away from us",
+   "t_plane": -6.381019441938666
+  }
+ ]
+}

@@ -6,12 +6,12 @@ This repository holds the analysis scripts, the derived results and the small da
 
 | Path | What it holds |
 |---|---|
-| `entries/NNN-<slug>/` | One folder per larger test (Entries 164–188 and 193): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
+| `entries/NNN-<slug>/` | One folder per larger test (Entries 164–193): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
 | `code/` | Scripts and small data tables of the earlier entries (1–163) and of the smaller later ones (for example Entry 170, `code/neutron_li*.py`). `code/INDEX.md` lists them by entry. |
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
 | `requirements.txt` | The Python packages used. |
 
-## Entries 164–188 and 193
+## Entries 164–193
 
 | Entry | Question | Outcome | Code | Manuscript |
 |---|---|---|---|---|
@@ -39,9 +39,13 @@ This repository holds the analysis scripts, the derived results and the small da
 | 186 | Is the cluster Faraday signal seen at 1.4 GHz (NVSS)? | no decision | `entries/186-nvss-clusters/` |  |
 | 187 | Is the CMB colder around spirals at z = 0.02–0.05? | excluded | `entries/187-cmb-spirals/` | CMB around spirals |
 | 188 | Does the rotation 144 MHz misses (SPICE-RACS minus LoTSS DR2 RM) grow with redshift? | not here | `entries/188-two-band-faraday/` |  |
+| 189 | What is the Milky Way’s escape speed at the Sun in Gaia DR4 (method fixed before DR4)? | waiting for DR4 | `code/vesc_dr4.js` |  |
+| 190 | Is there magnetized gas on the minor axis of ordinary galaxies at 0.9 GHz (Heesen et al. 2023, repeated)? | not seen | `entries/190-cgm-faraday/` |  |
+| 191 | Do the Milky Way’s high-velocity clouds carry magnetic fields? | not seen | `entries/191-hvc-faraday/` |  |
+| 192 | Is the Magellanic Bridge’s coherent field seen at 0.9 GHz? | unresolved | `entries/192-bridge-faraday/` |  |
 | 193 | Do bright radio sources disturb the rotation measures near them, and does the cluster signal rest on them? | not seen; cluster signal stays | `entries/193-bright-sources/` |  |
 
-Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entry 185 is a summary table and has no code.
+Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entry 185 is a summary table and has no code. Entry 189 is `code/vesc_dr4.js` with its rehearsal on Gaia DR3 and synthetic data, `code/vesc_dr4_rehearsal.json`; it runs when Gaia DR4 is released (Entry 151’s DR3 query is `code/gaia_vesc.js`).
 
 ## Running
 
