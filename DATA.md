@@ -6,7 +6,7 @@ The files read in a browser tab (VizieR, Gaia TAP, NVSS and others; the `.js` sc
 
 | Catalogue or map | Path | Source | Size (bytes) | SHA-256 | Entries |
 |---|---|---|---|---|---|
-| SPICE-RACS DR2 polarization catalogue (Thomson et al. 2026) | `data/spice-racs-dr2/spice-racs.dr2.fits.gz` | https://data.csiro.au/collection/csiro:64891 | 4,968,301,262 | `a1a2f3c1d12a8a8b3aa8526d74b8e0115054f610e2e4186108f0f068005d0053` | 164, 166, 171–180, 182, 183 |
+| SPICE-RACS DR2 polarization catalogue (Thomson et al. 2026) | `data/spice-racs-dr2/spice-racs.dr2.fits.gz` | https://data.csiro.au/collection/csiro:64891 | 4,968,301,262 | `a1a2f3c1d12a8a8b3aa8526d74b8e0115054f610e2e4186108f0f068005d0053` | 164, 166, 171–180, 182, 183, 188 |
 | Milliquas v8 (Flesch 2023) | `data/milliquas-v8/milliquas.zip` | https://quasars.org/milliquas.zip | 32,701,849 | `9128d6aa91354d0ee1c83dde3ab8764a20d542aa82327e4a969a4357ba9ac984` | 171, 173, 174, 177, 180, 181, 183 |
 | DESI DR1 quasar catalogue | `data/desi-dr1-qso/QSO_cat_iron_cumulative_v0.fits` | https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/QSO/iron/QSO_cat_iron_cumulative_v0.fits | 816,203,520 | `a65604303cc29af8865db9193a23934b2540591b16c5afd2a4bea2d61464aef4` | 167, 173, 174, 180 |
 | DESI DR1 Mg II absorber catalogue v1.0 | `data/desi-dr1-mgii/MgII-Absorbers-DR1.fits` | https://data.desi.lbl.gov/doc/releases/dr1/vac/mgii-absorber/ | 65,750,400 | `38c2e6281ce983a2b34b5810fdf0e3021cebaad3848cfc1cca974f185901bddf` | 167, 169, 173 |
@@ -21,6 +21,7 @@ The files read in a browser tab (VizieR, Gaia TAP, NVSS and others; the `.js` sc
 | Quasar optical polarizations (Hutsemékers et al. 2005), VizieR J/A+A/441/915/qsos | `data/hutsemekers-2005/qsos.tsv` | https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/441/915 | 40,046 | `19573d69c6e2dee160b1662d6c1d322c6601287a4eb723db9ca177e58a183692` | 175, 182 |
 | Stellar polarizations (Heiles 2000), VizieR II/226/catalog | `data/heiles-2000/catalog.tsv` | https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=II/226 | 1,981,311 | `092fb3d15ae0485de090976cf63ba467609ce7069ae123c542662a94a0c22200` | 175 |
 | LVK GWTC-4.0 sensitivity injections | `data/lvk-gwtc4-injections/mixture-semi_o1_o2-real_o3_o4a-cartesian_spins_20250503134659UTC.hdf` | https://zenodo.org/records/16740128 | 624,783,664 | `fdaa4743a169fef3a3ca4071b2fb939af3433df9de8fa9973305fad1186090f1` | 168 |
+| LoTSS DR2 RM grid (O'Sullivan et al. 2023), VizieR J/MNRAS/519/5723/rmcat, 18 columns | `data/lotss-dr2-rm/rmcat.tsv` | https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/519/5723/rmcat&-out.max=unlimited&-out=ID,RAJ2000,DEJ2000,RM,e_RM,errRM,GLON,GLAT,zbest,f_zbest,LDR2,MajDR2,LGZ,SpeakTot,PIlin,FracP,Leak,Blazar | 541,193 | `fadda6dedea1c5105ffb792d7b7ccc36e5c5bb1b6e4857656c2ccf992fe51210` | 188 |
 | PRyMordial (Burns, Tait & Valli 2024), public nucleosynthesis code | `data/prymordial/PRyMordial-main.zip` | https://github.com/vallima/PRyMordial | 1,653,114 | `e7d41823af285241d8bb28c19f40f772132176781b723d99e583bebce81d8074` | 170, 184 |
 
 The quasar polarization catalogues measured after 2005 (VizieR J/A+A/606/A101 and J/A+A/620/A68, Entry 182) and the NVSS rotation measures (Entry 186) were read in browser memory; see those entries' folders.

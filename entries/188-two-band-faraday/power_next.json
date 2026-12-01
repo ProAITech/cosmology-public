@@ -1,0 +1,26 @@
+{
+ "note": "positions and sample labels only; no rotation measure of the subset was read",
+ "union": 10449,
+ "union_t": 3.54,
+ "lotss_sha256": "fadda6dedea1c5105ffb792d7b7ccc36e5c5bb1b6e4857656c2ccf992fe51210",
+ "footprint_proxy": "a LoTSS DR2 RM-grid component within 2 deg",
+ "rows": {
+  "inside": {
+   "n": 1961,
+   "expected_t_if_uniform": 1.53
+  },
+  "inside_not_in_grid": {
+   "n": 1803,
+   "expected_t_if_uniform": 1.47
+  },
+  "inside_in_grid": {
+   "n": 158,
+   "expected_t_if_uniform": 0.44
+  }
+ },
+ "inside_by_sample": {
+  "0": 1510,
+  "1": 287,
+  "2": 164
+ }
+}
