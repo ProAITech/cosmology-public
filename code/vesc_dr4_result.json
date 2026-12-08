@@ -1,0 +1,729 @@
+{
+ "what": "Workbench Entry 189: the Gaia DR4 escape speed, and the DR3 rerun beside it, run on 3 December 2026 in a browser tab on the Gaia archive (gea.esac.esa.int, anonymous TAP). Code: code/vesc_dr4.js as committed (sha256 3a83e725...); the query ran in source_id pieces (HEALPix level 3, split in four on a timeout) and rows with an empty grvs_mag were left out, as recorded in Workbench section 189 before any speed was computed (code/dr4_schema_check.json). DR4 has no rv_chisq_pvalue, so the variant without radial-velocity variables is not formed on DR4. Units km/s. The decision is in Workbench section 189.",
+ "page_record_sha256": "8b0f4b683e4e0d7c14f37e361dd88ee88b82edc04f1c8f140bbaeb203c9b5a2b",
+ "run": {
+  "pieces_dr4": {
+   "n": 798,
+   "split": 10,
+   "failed": 0,
+   "end": "2026-12-03T18:47:23.685Z"
+  },
+  "pieces_dr3": {
+   "n": 792,
+   "split": 8,
+   "failed": 0,
+   "end": "2026-12-03T19:09:06.518Z"
+  },
+  "rows_dr4": 216962,
+  "blank_grvs_dr4": 33776,
+  "rows_dr3": 36308,
+  "blank_grvs_dr3": 2399,
+  "bootstrap_note": "main fits and variants ran in Web Workers (vesc_dr4.js startWorker); the 50 bootstrap refits were then recomputed in ten fresh workers with the identical loop body and seeds (seed + 7919 (b+1)), because Chrome throttled the unattended tab; the main fits were recomputed on the page and reproduce the worker logs exactly"
+ },
+ "dr4": {
+  "counts": {
+   "queried": 183186,
+   "reliable": 7505,
+   "above350": 1001,
+   "above450": 105
+  },
+  "main": {
+   "n": 1001,
+   "vesc": 716,
+   "lo": 704,
+   "hi": 726,
+   "k": 7,
+   "k1": [
+    6.8,
+    7
+   ],
+   "edge": true,
+   "d482": -135.13,
+   "d519": -61.2
+  },
+  "variants": {
+   "vmin_375": {
+    "n": 577,
+    "vesc": 732,
+    "lo": 712,
+    "hi": 740,
+    "k": 7,
+    "edge": true
+   },
+   "sun_238": {
+    "n": 968,
+    "vesc": 724,
+    "lo": 710,
+    "hi": 736,
+    "k": 7,
+    "edge": true
+   },
+   "sun_252": {
+    "n": 1048,
+    "vesc": 708,
+    "lo": 696,
+    "hi": 718,
+    "k": 7,
+    "edge": true
+   },
+   "within_1p5kpc": {
+    "n": 252,
+    "vesc": 670,
+    "lo": 578,
+    "hi": 702,
+    "k": 6.6,
+    "edge": false
+   },
+   "err_below_10": {
+    "n": 908,
+    "vesc": 702,
+    "lo": 690,
+    "hi": 712,
+    "k": 7,
+    "edge": true
+   }
+  },
+  "bootstrap": {
+   "B": 50,
+   "q16": 638,
+   "q84": 716,
+   "mean": 682.08,
+   "sd": 40.01,
+   "bias": -33.92,
+   "fits": [
+    564,
+    588,
+    606,
+    606,
+    614,
+    632,
+    632,
+    636,
+    638,
+    646,
+    648,
+    654,
+    654,
+    660,
+    670,
+    674,
+    676,
+    678,
+    678,
+    680,
+    684,
+    686,
+    692,
+    696,
+    696,
+    700,
+    700,
+    700,
+    704,
+    706,
+    706,
+    706,
+    708,
+    710,
+    710,
+    710,
+    712,
+    712,
+    712,
+    714,
+    714,
+    716,
+    716,
+    716,
+    718,
+    720,
+    722,
+    724,
+    726,
+    734
+   ]
+  },
+  "combined": {
+   "vesc": 716,
+   "stat": [
+    39,
+    39
+   ],
+   "sys": 23,
+   "tot": [
+    45.28,
+    45.28
+   ],
+   "reached_10": false
+  },
+  "decision": "unresolved (the main fit runs to the edge of the grid)",
+  "reported": {
+   "grvs_below_13": {
+    "n": 2597,
+    "vesc": 678,
+    "lo": 672,
+    "hi": 684,
+    "k": 7,
+    "k1": [
+     7,
+     7
+    ],
+    "edge": true,
+    "d482": -259.23,
+    "d519": -122.73
+   },
+   "above475": 57,
+   "k_interval": [
+    6.8,
+    7
+   ]
+  }
+ },
+ "dr3": {
+  "counts": {
+   "queried": 33909,
+   "reliable": 5980,
+   "above350": 717,
+   "above450": 15
+  },
+  "main": {
+   "n": 717,
+   "vesc": 552,
+   "lo": 524,
+   "hi": 610,
+   "k": 4.8,
+   "k1": [
+    3.8,
+    6.8
+   ],
+   "edge": false,
+   "d482": -8.45,
+   "d519": -0.7
+  },
+  "variants": {
+   "vmin_375": {
+    "n": 357,
+    "vesc": 520,
+    "lo": 500,
+    "hi": 560,
+    "k": 3.6,
+    "edge": false
+   },
+   "sun_238": {
+    "n": 712,
+    "vesc": 550,
+    "lo": 522,
+    "hi": 608,
+    "k": 4.7,
+    "edge": false
+   },
+   "sun_252": {
+    "n": 736,
+    "vesc": 572,
+    "lo": 534,
+    "hi": 618,
+    "k": 5.6,
+    "edge": false
+   },
+   "within_1p5kpc": {
+    "n": 235,
+    "vesc": 504,
+    "lo": 490,
+    "hi": 534,
+    "k": 2.6,
+    "edge": false
+   },
+   "err_below_10": {
+    "n": 516,
+    "vesc": 542,
+    "lo": 512,
+    "hi": 596,
+    "k": 4.6,
+    "edge": false
+   },
+   "no_rv_variables": {
+    "n": 624,
+    "vesc": 574,
+    "lo": 534,
+    "hi": 616,
+    "k": 5.7,
+    "edge": false
+   }
+  },
+  "bootstrap": {
+   "B": 50,
+   "q16": 522,
+   "q84": 588,
+   "mean": 551.16,
+   "sd": 30.51,
+   "bias": -0.84,
+   "fits": [
+    486,
+    504,
+    506,
+    508,
+    510,
+    510,
+    516,
+    518,
+    522,
+    522,
+    522,
+    524,
+    526,
+    528,
+    528,
+    530,
+    534,
+    534,
+    542,
+    544,
+    546,
+    548,
+    548,
+    550,
+    550,
+    552,
+    552,
+    554,
+    556,
+    558,
+    560,
+    560,
+    562,
+    566,
+    570,
+    570,
+    572,
+    572,
+    574,
+    574,
+    576,
+    586,
+    588,
+    592,
+    594,
+    596,
+    602,
+    604,
+    604,
+    608
+   ]
+  },
+  "combined": {
+   "vesc": 552,
+   "stat": [
+    33,
+    58
+   ],
+   "sys": 35,
+   "tot": [
+    48.1,
+    67.74
+   ],
+   "reached_10": false,
+   "z": {
+    "halo_2R200": 1.46,
+    "mond": 0.69,
+    "halo_inf": 0.85
+   }
+  },
+  "decision": "undecided (both readings within 2 sigma)",
+  "reported": {
+   "grvs_below_13": {
+    "n": 1590,
+    "vesc": 626,
+    "lo": 618,
+    "hi": 632,
+    "k": 7,
+    "k1": [
+     6.8,
+     7
+    ],
+    "edge": true,
+    "d482": -45.85,
+    "d519": -19.95
+   },
+   "above475": 4,
+   "k_interval": [
+    3.8,
+    6.8
+   ]
+  }
+ },
+ "dr4_as_coded_check": {
+  "note": "all 216,962 rows, empty grvs_mag read as 0; stopped after two fits (main at both grid edges, so decide() gives unresolved)",
+  "log": {
+   "main": {
+    "n": 25310,
+    "vesc": 740,
+    "lo": 740,
+    "hi": 740,
+    "k": 0.6
+   },
+   "vmin_375": {
+    "n": 22981,
+    "vesc": 740,
+    "lo": 740,
+    "hi": 740,
+    "k": 0.6,
+    "edge": true
+   }
+  }
+ },
+ "posthoc": {
+  "note": "after the decision; changes nothing in it",
+  "speed_counts": {
+   "thresholds": [
+    350,
+    400,
+    450,
+    500,
+    550,
+    600,
+    650,
+    700
+   ],
+   "dr4": [
+    1001,
+    349,
+    105,
+    35,
+    11,
+    9,
+    3,
+    2
+   ],
+   "dr3": [
+    717,
+    165,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dr4_fast_vs_dr3": [
+   {
+    "range": [
+     350,
+     450
+    ],
+    "n": 896,
+    "with_dr3_rv": 788,
+    "dRV_med": 0.42,
+    "dplx_rel_med": -0.07,
+    "v_from_dr3_med": 358.97,
+    "erv4_med": 0.48,
+    "ntr4_med": 35
+   },
+   {
+    "range": [
+     450,
+     500
+    ],
+    "n": 70,
+    "with_dr3_rv": 47,
+    "dRV_med": 0.47,
+    "dplx_rel_med": -0.08,
+    "v_from_dr3_med": 432.57,
+    "erv4_med": 0.58,
+    "ntr4_med": 39
+   },
+   {
+    "range": [
+     500,
+     2000
+    ],
+    "n": 35,
+    "with_dr3_rv": 11,
+    "dRV_med": 0.45,
+    "dplx_rel_med": -0.1,
+    "v_from_dr3_med": 467.98,
+    "erv4_med": 5.64,
+    "ntr4_med": 19
+   }
+  ],
+  "dplx_mas_fast": {
+   "med": -0.04,
+   "q16": -0.07,
+   "q84": -0.01,
+   "n": 1001
+  },
+  "dplx_mas_wide_binary_stars_by_G": [
+   [
+    "0-10",
+    7315,
+    -0.04
+   ],
+   [
+    "10-12",
+    10550,
+    -0.04
+   ],
+   [
+    "12-13",
+    5802,
+    -0.05
+   ],
+   [
+    "13-15",
+    17464,
+    -0.03
+   ],
+   [
+    "15-17",
+    30161,
+    -0.03
+   ],
+   [
+    "17-21",
+    25250,
+    -0.03
+   ]
+  ],
+  "fits": {
+   "dr4_plx_plus_0p046": {
+    "main": {
+     "n": 687,
+     "vesc": 674,
+     "lo": 662,
+     "hi": 686,
+     "k": 7
+    },
+    "vmin_375": {
+     "n": 371,
+     "vesc": 694,
+     "lo": 674,
+     "hi": 712,
+     "k": 7,
+     "edge": true
+    },
+    "sun_238": {
+     "n": 659,
+     "vesc": 678,
+     "lo": 662,
+     "hi": 690,
+     "k": 7,
+     "edge": true
+    },
+    "sun_252": {
+     "n": 721,
+     "vesc": 672,
+     "lo": 660,
+     "hi": 682,
+     "k": 7,
+     "edge": true
+    },
+    "within_1p5kpc": {
+     "n": 230,
+     "vesc": 674,
+     "lo": 578,
+     "hi": 696,
+     "k": 7,
+     "edge": true
+    },
+    "err_below_10": {
+     "n": 630,
+     "vesc": 674,
+     "lo": 660,
+     "hi": 684,
+     "k": 7,
+     "edge": true
+    }
+   },
+   "dr4_plx_plus_0p046_dr3rv_only": {
+    "main": {
+     "n": 536,
+     "vesc": 598,
+     "lo": 552,
+     "hi": 640,
+     "k": 5.9
+    },
+    "vmin_375": {
+     "n": 274,
+     "vesc": 582,
+     "lo": 536,
+     "hi": 632,
+     "k": 5.5,
+     "edge": false
+    },
+    "sun_238": {
+     "n": 519,
+     "vesc": 574,
+     "lo": 540,
+     "hi": 638,
+     "k": 4.9,
+     "edge": false
+    },
+    "sun_252": {
+     "n": 570,
+     "vesc": 622,
+     "lo": 578,
+     "hi": 632,
+     "k": 7,
+     "edge": true
+    },
+    "within_1p5kpc": {
+     "n": 192,
+     "vesc": 512,
+     "lo": 494,
+     "hi": 562,
+     "k": 2.7,
+     "edge": false
+    },
+    "err_below_10": {
+     "n": 527,
+     "vesc": 598,
+     "lo": 554,
+     "hi": 640,
+     "k": 5.9,
+     "edge": false
+    }
+   },
+   "dr3_plx_plus_0p020": {
+    "main": {
+     "n": 570,
+     "vesc": 518,
+     "lo": 500,
+     "hi": 552,
+     "k": 3.8
+    },
+    "vmin_375": {
+     "n": 284,
+     "vesc": 514,
+     "lo": 494,
+     "hi": 560,
+     "k": 3.8,
+     "edge": false
+    },
+    "sun_238": {
+     "n": 562,
+     "vesc": 514,
+     "lo": 496,
+     "hi": 544,
+     "k": 3.6,
+     "edge": false
+    },
+    "sun_252": {
+     "n": 595,
+     "vesc": 534,
+     "lo": 510,
+     "hi": 586,
+     "k": 4.5,
+     "edge": false
+    },
+    "within_1p5kpc": {
+     "n": 222,
+     "vesc": 502,
+     "lo": 488,
+     "hi": 530,
+     "k": 2.6,
+     "edge": false
+    },
+    "err_below_10": {
+     "n": 458,
+     "vesc": 508,
+     "lo": 494,
+     "hi": 536,
+     "k": 3.4,
+     "edge": false
+    },
+    "no_rv_variables": {
+     "n": 489,
+     "vesc": 520,
+     "lo": 502,
+     "hi": 564,
+     "k": 3.9,
+     "edge": false
+    }
+   }
+  }
+ },
+ "posthoc_parallax_offsets_precise": {
+  "note": "DR4 minus DR3 parallax (mas), medians, copied from the page output to four decimals (the page record above rounds them to 0.01). Fast stars: the 1,001 DR4 stars above 350 km/s against their nearest DR3 neighbour (gaiadr4.dr3_neighbourhood). Wide-binary stars: the El-Badry et al. 2021 EDR3 parallaxes against the DR4 counterparts of Entry 114 (n, median).",
+  "fast_stars": {
+   "n": 1001,
+   "median": -0.0393,
+   "q16": -0.0654,
+   "q84": -0.009
+  },
+  "wide_binary_stars_by_G": {
+   "0-10": [
+    7315,
+    -0.0383
+   ],
+   "10-12": [
+    10550,
+    -0.036
+   ],
+   "12-13": [
+    5802,
+    -0.0508
+   ],
+   "13-15": [
+    17464,
+    -0.0292
+   ],
+   "15-17": [
+    30161,
+    -0.0278
+   ],
+   "17-21": [
+    25250,
+    -0.0263
+   ]
+  },
+  "published_zero_points": "DR3 quasars -17 to -21 microarcsec (Lindegren et al. 2021); DR4 measured here from quasars, about -47 microarcsec"
+ },
+ "posthoc_quasar_zero_point": {
+  "note": "Median parallax of quasars (gaiadr3.agn_cross_id) in DR4 (nearest gaiadr4.dr3_neighbourhood counterpart) and DR3, in six HEALPix level-2 pieces of source_id (5, 40, 77, 110, 150, 185), queried 3 December 2026. Quasars have no measurable parallax, so the median is the zero point. Units microarcseconds.",
+  "n": 54611,
+  "dr4_median": -47.0,
+  "dr4_weighted_mean": [
+   -47.6,
+   1.0
+  ],
+  "dr3_median": -18.4,
+  "dr3_weighted_mean": [
+   -19.3,
+   1.4
+  ],
+  "by_G": {
+   "cols": [
+    "G range",
+    "n",
+    "DR4 median",
+    "DR3 median"
+   ],
+   "rows": [
+    [
+     "0-18",
+     1023,
+     -54.8,
+     -27.9
+    ],
+    [
+     "18-19",
+     5165,
+     -46.9,
+     -19.5
+    ],
+    [
+     "19-20",
+     18530,
+     -39.4,
+     -14.7
+    ],
+    [
+     "20-22",
+     29893,
+     -54.1,
+     -19.1
+    ]
+   ]
+  }
+ }
+}

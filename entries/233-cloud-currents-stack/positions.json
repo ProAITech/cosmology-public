@@ -1,0 +1,365 @@
+{
+ "config": {
+  "dE": 0.2,
+  "min_elong": 1.5,
+  "wmax": 6.0,
+  "dmin": 0.05,
+  "spad": 1.0,
+  "inner": 2.0,
+  "shifts_l": [
+   -10.0,
+   10.0,
+   -12.5,
+   12.5,
+   -15.0,
+   15.0,
+   -17.5,
+   17.5,
+   -20.0,
+   20.0,
+   -22.5,
+   22.5,
+   -25.0,
+   25.0,
+   -27.5,
+   27.5,
+   -30.0,
+   30.0,
+   -32.5,
+   32.5,
+   -35.0,
+   35.0,
+   -37.5,
+   37.5,
+   -40.0,
+   40.0,
+   -42.5,
+   42.5,
+   -45.0,
+   45.0,
+   -47.5,
+   47.5,
+   -50.0,
+   50.0,
+   -52.5,
+   52.5,
+   -55.0,
+   55.0,
+   -57.5,
+   57.5,
+   -60.0,
+   60.0
+  ],
+  "shifts_b": [
+   -4.0,
+   0.0,
+   4.0
+  ],
+  "bmin_null": 5.0,
+  "avoid": 8.0,
+  "min_src": 150,
+  "half": 0.5
+ },
+ "clouds": {
+  "tau": {
+   "name": "Taurus",
+   "role": "new",
+   "dist_pc": 140,
+   "box": [
+    171.5,
+    -14.5,
+    7.0
+   ],
+   "E_bg": 0.5809212698808458,
+   "n_pix_weighted": 3452,
+   "mid": [
+    171.95660275602228,
+    -14.22755868909712
+   ],
+   "pa_deg": 23.35141116741965,
+   "length_deg": 10.253845508510196,
+   "elongation": 1.1615519340379064,
+   "kept_by_axis_ratio": false,
+   "n_window": 535,
+   "n_inner": 163,
+   "n_left": 272,
+   "n_right": 263,
+   "median_e": 1.7348229462796656,
+   "n_null": 77,
+   "E_median_at_sources_inner": 0.878551659944764,
+   "E_median_at_sources_outer": 0.531815231121845,
+   "null_counts_median": 550.0
+  },
+  "orib": {
+   "name": "Orion B",
+   "role": "new",
+   "dist_pc": 400,
+   "box": [
+    206.5,
+    -14.5,
+    3.5
+   ],
+   "E_bg": 0.5451292309416722,
+   "n_pix_weighted": 769,
+   "mid": [
+    206.22398449143097,
+    -15.112209113733382
+   ],
+   "pa_deg": -58.29203134233156,
+   "length_deg": 7.0,
+   "elongation": 2.6550546012727416,
+   "kept_by_axis_ratio": true,
+   "n_window": 357,
+   "n_inner": 110,
+   "n_left": 198,
+   "n_right": 159,
+   "median_e": 1.9226944558671142,
+   "n_null": 91,
+   "E_median_at_sources_inner": 0.6750241748425172,
+   "E_median_at_sources_outer": 0.41444020695622674,
+   "null_counts_median": 431.0
+  },
+  "cal": {
+   "name": "California",
+   "role": "new",
+   "dist_pc": 470,
+   "box": [
+    161.0,
+    -8.8,
+    4.0
+   ],
+   "E_bg": 0.7079579956259024,
+   "n_pix_weighted": 1197,
+   "mid": [
+    161.85013446553873,
+    -8.600514327990572
+   ],
+   "pa_deg": 18.11293572424582,
+   "length_deg": 8.0,
+   "elongation": 2.6231271389583393,
+   "kept_by_axis_ratio": true,
+   "n_window": 467,
+   "n_inner": 146,
+   "n_left": 227,
+   "n_right": 240,
+   "median_e": 1.7563796841286832,
+   "n_null": 36,
+   "E_median_at_sources_inner": 0.89207622563109,
+   "E_median_at_sources_outer": 0.5156021995585433,
+   "null_counts_median": 434.0
+  },
+  "oph": {
+   "name": "Ophiuchus",
+   "role": "new",
+   "dist_pc": 140,
+   "box": [
+    354.5,
+    17.0,
+    5.0
+   ],
+   "E_bg": 0.5335783416888487,
+   "n_pix_weighted": 2109,
+   "mid": [
+    353.86350851807464,
+    16.857353960058447
+   ],
+   "pa_deg": 25.300769818847634,
+   "length_deg": 7.75227929174172,
+   "elongation": 1.2594675920573544,
+   "kept_by_axis_ratio": false,
+   "n_window": 453,
+   "n_inner": 129,
+   "n_left": 230,
+   "n_right": 223,
+   "median_e": 1.7640122674568897,
+   "n_null": 112,
+   "E_median_at_sources_inner": 0.7856497618704377,
+   "E_median_at_sources_outer": 0.3901553783628599,
+   "null_counts_median": 441.0
+  },
+  "lup": {
+   "name": "Lupus",
+   "role": "new",
+   "dist_pc": 160,
+   "box": [
+    339.5,
+    14.5,
+    6.0
+   ],
+   "E_bg": 0.2781473447998133,
+   "n_pix_weighted": 1959,
+   "mid": [
+    338.95875025809914,
+    14.087146434877743
+   ],
+   "pa_deg": -62.98662203849667,
+   "length_deg": 12.0,
+   "elongation": 3.410732446274974,
+   "kept_by_axis_ratio": true,
+   "n_window": 651,
+   "n_inner": 201,
+   "n_left": 319,
+   "n_right": 332,
+   "median_e": 1.839516909206294,
+   "n_null": 111,
+   "E_median_at_sources_inner": 0.47964524756935567,
+   "E_median_at_sources_outer": 0.26686775164850585,
+   "null_counts_median": 633.0
+  },
+  "cra": {
+   "name": "Corona Australis",
+   "role": "new",
+   "dist_pc": 150,
+   "box": [
+    0.0,
+    -18.5,
+    3.0
+   ],
+   "E_bg": 0.10779755010022193,
+   "n_pix_weighted": 453,
+   "mid": [
+    0.04750531041322581,
+    -19.159428480617898
+   ],
+   "pa_deg": -76.05889296036416,
+   "length_deg": 5.052326498947453,
+   "elongation": 2.8758263039970484,
+   "kept_by_axis_ratio": true,
+   "n_window": 316,
+   "n_inner": 103,
+   "n_left": 157,
+   "n_right": 159,
+   "median_e": 1.9700646970932523,
+   "n_null": 121,
+   "E_median_at_sources_inner": 0.14402662002897282,
+   "E_median_at_sources_outer": 0.09446380143170291,
+   "null_counts_median": 317.0
+  },
+  "cha": {
+   "name": "Chamaeleon I",
+   "role": "new",
+   "dist_pc": 190,
+   "box": [
+    297.0,
+    -15.5,
+    2.5
+   ],
+   "E_bg": 0.35044315083381294,
+   "n_pix_weighted": 337,
+   "mid": [
+    297.1045006777117,
+    -15.737253613192271
+   ],
+   "pa_deg": 72.17129445691063,
+   "length_deg": 3.0117918049403887,
+   "elongation": 1.6446305395642957,
+   "kept_by_axis_ratio": true,
+   "n_window": 224,
+   "n_inner": 62,
+   "n_left": 130,
+   "n_right": 94,
+   "median_e": 1.9244523416229722,
+   "n_null": 119,
+   "E_median_at_sources_inner": 0.401357504894601,
+   "E_median_at_sources_outer": 0.3049890989987175,
+   "null_counts_median": 236.0
+  },
+  "mus": {
+   "name": "Musca",
+   "role": "new",
+   "dist_pc": 170,
+   "box": [
+    301.0,
+    -8.8,
+    2.5
+   ],
+   "E_bg": 0.32129810434848327,
+   "n_pix_weighted": 161,
+   "mid": [
+    300.9468719181131,
+    -9.292498605158242
+   ],
+   "pa_deg": 73.93352668167036,
+   "length_deg": 3.0264773431378535,
+   "elongation": 3.266686811697617,
+   "kept_by_axis_ratio": true,
+   "n_window": 224,
+   "n_inner": 78,
+   "n_left": 117,
+   "n_right": 107,
+   "median_e": 1.7822485786114257,
+   "n_null": 122,
+   "E_median_at_sources_inner": 0.3232236269699772,
+   "E_median_at_sources_outer": 0.2991411718037887,
+   "null_counts_median": 225.5
+  },
+  "oria": {
+   "name": "Orion A",
+   "role": "earlier",
+   "dist_pc": 420,
+   "box": [
+    211.5,
+    -19.3,
+    3.5
+   ],
+   "E_bg": 0.30998424313527356,
+   "n_pix_weighted": 1459,
+   "mid": [
+    211.72462462800374,
+    -19.19100005254097
+   ],
+   "pa_deg": 0.7696400114106353,
+   "length_deg": 7.0,
+   "elongation": 2.3807196291878197,
+   "kept_by_axis_ratio": true,
+   "n_window": 408,
+   "n_inner": 122,
+   "n_left": 204,
+   "n_right": 204,
+   "median_e": 1.6320530198762602,
+   "n_null": 95,
+   "E_median_at_sources_inner": 0.6669206532775036,
+   "E_median_at_sources_outer": 0.36272479366984506,
+   "null_counts_median": 428.0
+  },
+  "per": {
+   "name": "Perseus",
+   "role": "earlier",
+   "dist_pc": 300,
+   "box": [
+    159.7,
+    -18.7,
+    3.0
+   ],
+   "E_bg": 0.3981551685632213,
+   "n_pix_weighted": 810,
+   "mid": [
+    159.6144874287004,
+    -19.21222956678386
+   ],
+   "pa_deg": 58.40720071642226,
+   "length_deg": 5.401077189026469,
+   "elongation": 2.457182561480613,
+   "kept_by_axis_ratio": true,
+   "n_window": 355,
+   "n_inner": 127,
+   "n_left": 172,
+   "n_right": 183,
+   "median_e": 1.948784700948339,
+   "n_null": 95,
+   "E_median_at_sources_inner": 0.547299099677197,
+   "E_median_at_sources_outer": 0.24597571372905955,
+   "null_counts_median": 327.0
+  }
+ },
+ "spice": {
+  "rows_usable": 333174,
+  "sources": 134400,
+  "cache": "entries/171-spice-faraday-redshift/work/spice_rm.npz",
+  "dec_range": [
+   -89.51713358978772,
+   49.27726216577357
+  ],
+  "median_e_source": 1.7834482979466995
+ }
+}

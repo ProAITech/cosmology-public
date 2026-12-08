@@ -72,3 +72,37 @@ Run from the repository root:
 .venv/bin/python -I entries/174-quaia-replication/quaia_growth.py synthetic
 .venv/bin/python -I entries/174-quaia-replication/quaia_growth.py run       # about 9 minutes
 ```
+
+## Reproduce the manuscript in one command
+
+`reproduce.py` (engine `code/reproduce_kit.py`) reproduces the Faraday-growth manuscript (`draft.md`), in six steps:
+
+1. Checks the nine raw files the analyses read (path, size, SHA-256).
+2. With `--from-raw`, rebuilds Entry 171's SPICE-RACS caches (`spice_rm.npz`, `extra.npz`) from the 4.97 GB table and compares them array by array with the caches the analyses used.
+3. Reruns the twelve analyses of Entries 171, 173, 174, 177, 181 and 188 behind the draft, after setting the committed result files aside.
+4. Compares every number of each regenerated file with the committed one.
+5. Prints the draft's twenty headline numbers, each with the file and key it comes from.
+6. Puts the committed files back (`--keep` leaves the new ones).
+
+Run from the repository root:
+
+```
+python3 -I entries/174-quaia-replication/reproduce.py --from-raw   # about an hour
+python3 -I entries/174-quaia-replication/reproduce.py --quick      # data checks and the headline table only
+```
+
+On 8 December 2026 (numpy 2.5.4, scipy 1.18.1, astropy 8.0.2), with `--from-raw`:
+- All nine raw files matched their checksums.
+- Both rebuilt caches equal the ones the analyses used.
+- All twelve result files came back identical, and every headline number matched the draft.
+
+The first comparison of `extra.npz` counted NaN as unequal to NaN; the engine now treats NaN as equal in float arrays. The report goes to `work/reproduce_report.json`, which is git-ignored.
+
+## Dated note, 7 December 2026
+
+`audit_sky.py` (a check on data already seen) tests the union's variance slope against redshift shuffles that also hold position fixed.
+
+- Shuffled within error × declination × |b| cells: t = +3.97. Adding catalogue to the cells: t = +3.77.
+- The nearest non-union sources at the quasars' positions, carrying the quasars' redshifts: −28.7 ± 14.8.
+
+The growth is not a footprint or catalogue effect. Results are in `audit_sky.json`.

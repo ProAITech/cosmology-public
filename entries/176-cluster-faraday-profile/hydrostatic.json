@@ -1,0 +1,118 @@
+{
+ "note": "Entry 176, after the fact (30 November 2026): what the measured cluster field does to hydrostatic masses.",
+ "rows": [
+  {
+   "eta": 0.0,
+   "lambda_kpc": 7.0,
+   "B_uG": 1.9123657749350298,
+   "beta": 12.106310284833473,
+   "share_pressure": 0.07629912448793409,
+   "share_tangled": 0.02679605168483562
+  },
+  {
+   "eta": 0.0,
+   "lambda_kpc": 10.0,
+   "B_uG": 1.6,
+   "beta": 17.294728978333534,
+   "share_pressure": 0.05466055283925228,
+   "share_tangled": 0.018909244104085208
+  },
+  {
+   "eta": 0.0,
+   "lambda_kpc": 30.0,
+   "B_uG": 0.9237604307034012,
+   "beta": 51.884186935000606,
+   "share_pressure": 0.018909244104085204,
+   "share_tangled": 0.006383553482057541
+  },
+  {
+   "eta": 0.0,
+   "lambda_kpc": 117.2,
+   "B_uG": 0.46740042351573186,
+   "beta": 202.66349262232546,
+   "share_pressure": 0.004910060154248679,
+   "share_tangled": 0.0016420617995581092
+  },
+  {
+   "eta": 0.5,
+   "lambda_kpc": 7.0,
+   "B_uG": 2.4190754953010503,
+   "beta": 7.565800435311246,
+   "share_pressure": 0.11674332218593932,
+   "share_tangled": 0.042198719897173026
+  },
+  {
+   "eta": 0.5,
+   "lambda_kpc": 10.0,
+   "B_uG": 2.0239437680865087,
+   "beta": 10.808286336158924,
+   "share_pressure": 0.08468629329709212,
+   "share_tangled": 0.029917852450668324
+  },
+  {
+   "eta": 0.5,
+   "lambda_kpc": 30.0,
+   "B_uG": 1.1685244793294112,
+   "beta": 32.42485900847677,
+   "share_pressure": 0.029917852450668324,
+   "share_tangled": 0.01017557165106121
+  },
+  {
+   "eta": 0.5,
+   "lambda_kpc": 117.2,
+   "B_uG": 0.5912451089847877,
+   "beta": 126.65391061590313,
+   "share_pressure": 0.007833680889016337,
+   "share_tangled": 0.00262493556806843
+  },
+  {
+   "eta": 1.0,
+   "lambda_kpc": 7.0,
+   "B_uG": 2.741800753017393,
+   "beta": 5.889547696271464,
+   "share_pressure": 0.14514740939251897,
+   "share_tangled": 0.05356575704204049
+  },
+  {
+   "eta": 1.0,
+   "lambda_kpc": 10.0,
+   "B_uG": 2.2939550907706803,
+   "beta": 8.413639566102091,
+   "share_pressure": 0.10622883880119391,
+   "share_tangled": 0.03810842186956454
+  },
+  {
+   "eta": 1.0,
+   "lambda_kpc": 30.0,
+   "B_uG": 1.3244155891653646,
+   "beta": 25.240918698306274,
+   "share_pressure": 0.03810842186956454,
+   "share_tangled": 0.01303394261231744
+  },
+  {
+   "eta": 1.0,
+   "lambda_kpc": 117.2,
+   "B_uG": 0.6701222380951781,
+   "beta": 98.59290551865811,
+   "share_pressure": 0.010040875851469724,
+   "share_tangled": 0.003369513864082614
+  }
+ ],
+ "share_range": [
+  0.0016420617995581092,
+  0.14514740939251897
+ ],
+ "reference": {
+  "eta": 0.5,
+  "lambda_kpc": 10.0,
+  "beta": 10.808286336158924,
+  "share_pressure": 0.08468629329709212,
+  "share_tangled": 0.029917852450668324
+ },
+ "planck_needed_bias": 0.42000000000000004,
+ "largest_field_bias": 0.14514740939251897,
+ "largest_field_plus_xcop": 0.20414740939251896,
+ "sigma_from_planck_needed": 5.396314765187027,
+ "xcop_total_nonthermal_R500": 0.059,
+ "lambda_where_field_alone_equals_xcop_kpc": 14.756411929072684
+}

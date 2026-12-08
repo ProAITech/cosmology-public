@@ -1,0 +1,117 @@
+{
+ "predictions": {
+  "linear": [
+   0.10891073825170651,
+   0.25773357647480544,
+   0.5348601237045655
+  ],
+  "disc": [
+   0.40119519327528275,
+   0.6011963218604905,
+   0.8076449638816812
+  ],
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "outcomes": {
+  "linear_noise20_vertical0.0": {
+   "picks": {
+    "the rings rise from zero at the disc, as fitted": 30
+   },
+   "median_sd_fo": [
+    0.037882020120551585,
+    0.05568310054857811,
+    0.061331686523590806
+   ]
+  },
+  "linear_noise60_vertical0.0": {
+   "picks": {
+    "unresolved": 9,
+    "the rings rise from zero at the disc, as fitted": 21
+   },
+   "median_sd_fo": [
+    0.11504919104466046,
+    0.12619958347714522,
+    0.14438340850073406
+   ]
+  },
+  "linear_noise60_vertical0.3": {
+   "picks": {
+    "unresolved": 13,
+    "the rings rise from zero at the disc, as fitted": 17
+   },
+   "median_sd_fo": [
+    0.11204017447670328,
+    0.146135722833276,
+    0.13864101681991595
+   ]
+  },
+  "disc_noise20_vertical0.0": {
+   "picks": {
+    "the rings are full at the disc": 29,
+    "unresolved": 1
+   },
+   "median_sd_fo": [
+    0.04086088918017887,
+    0.04987153677402659,
+    0.05492804933707116
+   ]
+  },
+  "disc_noise60_vertical0.0": {
+   "picks": {
+    "the rings are full at the disc": 20,
+    "unresolved": 10
+   },
+   "median_sd_fo": [
+    0.11265668530143086,
+    0.13473656320804117,
+    0.1471620594526743
+   ]
+  },
+  "disc_noise60_vertical0.3": {
+   "picks": {
+    "the rings are full at the disc": 26,
+    "unresolved": 4
+   },
+   "median_sd_fo": [
+    0.11655679971591494,
+    0.15018962683705178,
+    0.15021995535521193
+   ]
+  },
+  "local_noise20_vertical0.0": {
+   "picks": {
+    "the odd rotation is made within 0.3 kpc of the Sun": 29,
+    "unresolved": 1
+   },
+   "median_sd_fo": [
+    0.03714489160387044,
+    0.04562378736632131,
+    0.04877955451285844
+   ]
+  },
+  "local_noise60_vertical0.0": {
+   "picks": {
+    "the odd rotation is made within 0.3 kpc of the Sun": 30
+   },
+   "median_sd_fo": [
+    0.1193826983119835,
+    0.14265601921204885,
+    0.14058753713388306
+   ]
+  },
+  "local_noise60_vertical0.3": {
+   "picks": {
+    "the odd rotation is made within 0.3 kpc of the Sun": 30
+   },
+   "median_sd_fo": [
+    0.11187408391134498,
+    0.13216071178824057,
+    0.1408258406690964
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "cfg": {
+  "radius": 6.0,
+  "ebv_cut": 0.35,
+  "min_sep": 0.5,
+  "clip": 5.0,
+  "passes": 6,
+  "rot_step": 10,
+  "beta_t": 2.0,
+  "s_null": 2.0,
+  "s_seen": 3.0,
+  "nsyn": 500,
+  "seed": 20261218,
+  "syn_grad": 5.0,
+  "syn_noise": 10.0,
+  "syn_step": 10.0
+ },
+ "note": "syn_step multiplies sgn(d) (half the jump); gradient in rad/m^2 per degree; noise per point",
+ "results": {
+  "orionA": {
+   "n_on": 34,
+   "results": {
+    "gradient": {
+     "the reversal follows the Galactic gradient": 0.73,
+     "unresolved": 0.208,
+     "a reversal beyond the gradient": 0.062
+    },
+    "reversal": {
+     "the reversal follows the Galactic gradient": 0.006,
+     "unresolved": 0.218,
+     "a reversal beyond the gradient": 0.776
+    },
+    "neither": {
+     "the reversal follows the Galactic gradient": 0.016,
+     "unresolved": 0.976,
+     "a reversal beyond the gradient": 0.008
+    }
+   }
+  },
+  "california": {
+   "n_on": 35,
+   "results": {
+    "gradient": {
+     "the reversal follows the Galactic gradient": 0.708,
+     "unresolved": 0.242,
+     "a reversal beyond the gradient": 0.05
+    },
+    "reversal": {
+     "unresolved": 0.056,
+     "a reversal beyond the gradient": 0.944
+    },
+    "neither": {
+     "the reversal follows the Galactic gradient": 0.022,
+     "unresolved": 0.966,
+     "a reversal beyond the gradient": 0.012
+    }
+   }
+  },
+  "perseus": {
+   "n_on": 24,
+   "results": {
+    "gradient": {
+     "the reversal follows the Galactic gradient": 0.64,
+     "unresolved": 0.348,
+     "a reversal beyond the gradient": 0.012
+    },
+    "reversal": {
+     "the reversal follows the Galactic gradient": 0.004,
+     "unresolved": 0.206,
+     "a reversal beyond the gradient": 0.79
+    },
+    "neither": {
+     "the reversal follows the Galactic gradient": 0.02,
+     "unresolved": 0.978,
+     "a reversal beyond the gradient": 0.002
+    }
+   }
+  }
+ }
+}

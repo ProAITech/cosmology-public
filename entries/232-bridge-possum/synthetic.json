@@ -1,0 +1,78 @@
+{
+ "fg4.0_none": {
+  "t_mean": -0.008666839376945087,
+  "t_sd": 1.518930465407925,
+  "control_k_mean": -0.5257458935528959,
+  "outcomes": {
+   "does not follow the Bridge's gas on sub-degree scales: the claimed coefficient is excluded at 3 sd": 5,
+   "unresolved": 1
+  }
+ },
+ "fg4.0_Bridge at the claim": {
+  "t_mean": -6.874043765552538,
+  "t_sd": 0.7404325662727395,
+  "control_k_mean": -1.5583830755003174,
+  "outcomes": {
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), of the claimed size": 5,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), larger than claimed": 1
+  }
+ },
+ "fg4.0_Bridge at half the claim": {
+  "t_mean": -5.640023402993812,
+  "t_sd": 0.8245926341566098,
+  "control_k_mean": -1.7210723027859316,
+  "outcomes": {
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), of the claimed size": 2,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed": 4
+  }
+ },
+ "fg4.0_generic coupling everywhere": {
+  "t_mean": -3.9057595615530336,
+  "t_sd": 1.2370065558942793,
+  "control_k_mean": -13.10386073422566,
+  "outcomes": {
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed; but the control region couples as strongly, so it is not specific to the Bridge": 2,
+   "unresolved": 3,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed": 1
+  }
+ },
+ "fg7.0_none": {
+  "t_mean": -0.2513514223289916,
+  "t_sd": 1.386504621854108,
+  "control_k_mean": -2.2689028854835835,
+  "outcomes": {
+   "does not follow the Bridge's gas on sub-degree scales: the claimed coefficient is excluded at 3 sd": 5,
+   "unresolved": 1
+  }
+ },
+ "fg7.0_Bridge at the claim": {
+  "t_mean": -6.673215503039166,
+  "t_sd": 1.5181820797853902,
+  "control_k_mean": -1.9565034997539719,
+  "outcomes": {
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), larger than claimed": 3,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), of the claimed size": 3
+  }
+ },
+ "fg7.0_Bridge at half the claim": {
+  "t_mean": -4.479449228984126,
+  "t_sd": 1.2995660842255268,
+  "control_k_mean": -2.7549703282430387,
+  "outcomes": {
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), of the claimed size": 3,
+   "unresolved": 1,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed": 2
+  }
+ },
+ "fg7.0_generic coupling everywhere": {
+  "t_mean": -2.457961666842477,
+  "t_sd": 1.1147976036279026,
+  "control_k_mean": -13.656614073250765,
+  "outcomes": {
+   "unresolved": 1,
+   "does not follow the Bridge's gas on sub-degree scales: the claimed coefficient is excluded at 3 sd": 3,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed": 1,
+   "the rotation follows the Bridge's gas clump by clump, with the claimed sign (a field pointing away), smaller than claimed; but the control region couples as strongly, so it is not specific to the Bridge": 1
+  }
+ }
+}

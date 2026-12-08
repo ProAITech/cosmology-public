@@ -65,6 +65,25 @@ Not part of the rule.
 - Pelgrims (2019, arXiv:1709.10271) used Planck's 353 GHz map on the same quasars and concluded that dust shows at 2σ in about 30% of them and cannot fully account for the alignments. The numbers here do not contradict the first part. On the second, what remains after the predicted foreground is removed is below 2σ, which is not evidence for an alignment. Only his abstract was read.
 - The 2014 claim that quasar polarizations line up with the large quasar groups that host them is a different claim and is not tested.
 
+## Reproduce the manuscript in one command
+
+`reproduce.py` (engine `code/reproduce_kit.py`) works in five steps:
+
+1. It checks the three raw files: Planck GNILC dust, the 355 quasars and Heiles's stars (path, size, SHA-256).
+2. It reruns the seven analyses behind Entry 175's part of the draft, after setting the committed result files aside.
+3. It compares every number in each regenerated file with the committed one.
+4. It prints the draft's fifteen headline numbers, each with its file and key.
+5. It puts the committed files back.
+
+Entry 182's test of region A1 read its catalogues in browser memory, so it is not rerun.
+
+```
+python3 -I entries/175-quasar-polarization-dust/reproduce.py            # about 12 minutes
+python3 -I entries/175-quasar-polarization-dust/reproduce.py --quick    # data checks and the headline table only
+```
+
+On 8 December 2026 (numpy 2.5.4, scipy 1.18.1, astropy 8.0.2, healpy 1.20.1) all seven result files came back identical, and every headline number matched the draft.
+
 ## Files
 
 - `qso_dust.py`: `synthetic`, `stars`, `run`.

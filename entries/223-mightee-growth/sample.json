@@ -1,0 +1,32 @@
+{
+ "n_pol": 324,
+ "n_with_z": 255,
+ "by_origin": {
+  "ZBEST_vaccari": 111,
+  "phot_z": 94,
+  "spec_z": 50
+ },
+ "neighbours_15arcmin_quantiles": [
+  10.0,
+  21.0,
+  32.0
+ ],
+ "n_test": 255,
+ "by_field": {
+  "COSMOS": 90,
+  "XMMLSS": 165
+ },
+ "z_quantiles": [
+  0.29734692,
+  0.5317550003528595,
+  0.8591000000000001,
+  1.2669000000000001,
+  1.9590399999999997
+ ],
+ "e_quantiles": [
+  0.2869302689579625,
+  1.994816228502875,
+  4.229738130157378
+ ],
+ "field_area_note": "COSMOS one pointing; XMM-LSS three pointings"
+}

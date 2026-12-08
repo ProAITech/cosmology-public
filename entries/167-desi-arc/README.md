@@ -78,3 +78,22 @@ DESI DR1 Mg II absorber value-added catalogue v1.0 (https://data.desi.lbl.gov/do
 ## What the cloud session should write up
 
 Entry 167: **no excess** at the Arc's place on DESI (E = −0.06 ± 0.12; limit +0.18; 1.7σ below Entry 66's +0.34), the Arc's claim not confirmed at the sensitivity DESI gives in this field; the correction that the field's DESI sample is 1.8 times the second catalogue and the noise ±12%, not eight times and ±7%; the slice-below excess (+0.36, p = 0.037, about 0.07 for two slices) described as a pre-registered check and not a detection, with the note that Entry 66 saw the same in the SDSS-based catalogue; the linking check as uninformative; a figure of E for the Arc's band beside the 52 null bands (`primary.null.nodes`), with the slice-below and slice-above values marked; the Gap Map update (the Arc's band excess is not seen on DESI, with a 95% limit of +18%; Entry 66's linking result is not tested by DESI here, because the check was uninformative; independence from the discovery's sightlines was not needed for a null result); a Ledger sentence; and section 167 marked as run. What would settle the slice-below question: remove sightlines shared with SDSS (cross-match with the SDSS quasar catalogues in browser memory) and fix a rule for a redshift-resolved profile before looking.
+
+## Reproduce the manuscript in one command
+
+`reproduce.py` (engine `code/reproduce_kit.py`) does five things:
+
+1. Checks the two raw files the analyses read (path, size, SHA-256).
+2. Reruns `desi_arc.py`, `ga_members.py` and `followup.py` after setting the committed result files aside.
+3. Compares every number of each regenerated file with the committed one.
+4. Prints the manuscript's headline numbers, each with the file and key it comes from.
+5. Puts the committed files back.
+
+Run from the repository root:
+
+```
+python3 -I entries/167-desi-arc/reproduce.py            # about one minute
+python3 -I entries/167-desi-arc/reproduce.py --quick    # data checks and the headline table only
+```
+
+On 8 December 2026 (numpy 2.5.4, scipy 1.18.1, astropy 8.0.2) all three result files came back identical, and every headline number matched the draft. The report goes to `work/reproduce_report.json`, which is git-ignored.

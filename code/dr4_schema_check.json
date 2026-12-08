@@ -1,0 +1,26 @@
+{
+ "what": "Gaia DR4 schema check for Workbench Entries 114 (wb_dr4.js) and 189 (vesc_dr4.js), and the substitutions it implies. Recorded before any DR4 row of either sample was read.",
+ "archive_opened": "2026-12-02T11:04Z (VOSI availability: service is accepting queries)",
+ "checked": "2026-12-02T11:10Z, TAP_SCHEMA only (tables, columns and their descriptions)",
+ "files": {
+  "code/wb_dr4.js": "a6ed67311ea9d6cf86e29cdd32208b7227f7e26ad01b2cf732bb8c3508783316",
+  "code/vesc_dr4.js": "3a83e725a53ec74f06df15b80a4583e5d6face1d981b0c8ee888690d7d4645b3"
+ },
+ "wb_dr4": {
+  "gaiadr4.dr3_neighbourhood": {
+   "columns": ["source_id", "dr3_source_id", "magnitude_difference", "angular_distance", "proper_motion_propagation", "probable_match"],
+   "missing": ["dr4_source_id"],
+   "substitution": "NB_DR4 = 'source_id' in place of 'dr4_source_id'. TAP_SCHEMA describes source_id as 'Source identifier in Gaia DR4'. The counterpart is still the nearest listed DR4 source by angular_distance, as frozen; probable_match is not used."
+  },
+  "gaiadr4.gaia_source": "all 11 columns present (source_id, ra, dec, parallax, parallax_error, pmra, pmdec, pmra_error, pmdec_error, phot_g_mean_mag, ruwe)",
+  "nss_tables": "all nine present with source_id: nss_two_body_orbit, nss_acceleration_astro, nss_non_linear_spectro, nss_multiple_orbits, nss_vim_fl, rvs_two_body_orbit, nss_two_body_orbit_supp, nss_acceleration_astro_supp, nss_multiple_orbits_supp",
+  "pair_tables": "nss_resolved_pair and nss_resolved_pair_supp present; source-id columns source_id and source_id_secondary in each",
+  "how_applied": "In the page, the committed file's text is checked against the sha256 above and the one token is replaced before it runs; nothing else changes."
+ },
+ "vesc_dr4": {
+  "gaiadr4.gaia_source": "123 columns; every required column present",
+  "missing_optional": ["rv_chisq_pvalue"],
+  "substitution": "None. The query selects the frozen columns less rv_chisq_pvalue (V.query(cols) without it). The variant 'radial-velocity variables removed' (rv_chisq_pvalue <= 0.01 and rv_renormalised_gof > 4) then cannot be formed and the code skips it, as written; the systematic error on DR4 comes from the main fit and the five other variants. No DR4 column is put in its place (DR4 has rv_renormalised_gof and rv_single_outlier_probability, neither the frozen pair).",
+  "gaiadr3.gaia_source": "the DR3 rerun beside it has rv_chisq_pvalue and runs all six variants as written"
+ }
+}

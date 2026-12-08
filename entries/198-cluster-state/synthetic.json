@@ -1,0 +1,418 @@
+{
+ "config": {
+  "seed": 20261198,
+  "nshuf": 1000,
+  "nrot": 200,
+  "ranges": {
+   "A": [
+    0.0,
+    1.0
+   ],
+   "A_out": [
+    0.5,
+    1.0
+   ],
+   "A_in": [
+    0.0,
+    0.5
+   ],
+   "B": [
+    1.0,
+    2.0
+   ]
+  },
+  "min_in": 200,
+  "ncell": 3,
+  "excess_all": 105.5
+ },
+ "clusters": {
+  "kept": 9050,
+  "with_bcg": 8935,
+  "off_median": 0.14611776373968577,
+  "off_quartiles": [
+   0.052867904956891754,
+   0.5446850427269481
+  ],
+  "err_th_median": 0.059404341399828954
+ },
+ "clusters_used": 8935,
+ "disturbed": 4470,
+ "sources": {
+  "high_latitude": 92169,
+  "kept": 92169
+ },
+ "offset_median_by_half": {
+  "disturbed": 0.543994045957299,
+  "relaxed": 0.05321439956472703
+ },
+ "n_within_R500": 580,
+ "synthetic": {
+  "equal": [
+   {
+    "delta": 36.93286971117959,
+    "null_sd": 38.84722382050001,
+    "t": 0.9824761466728067,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 66.3622264172669,
+    "null_sd": 39.97738752839956,
+    "t": 1.6286076418046236,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 15.185479676456936,
+    "null_sd": 35.33099832624579,
+    "t": 0.48567126664000754,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": -14.755990904481024,
+    "null_sd": 41.343170703777794,
+    "t": -0.3237269633472153,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 1.0043875413864782,
+    "null_sd": 36.74134481149993,
+    "t": -0.19775206231013656,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": -29.64987539417831,
+    "null_sd": 33.97817477433408,
+    "t": -0.8919255479646788,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": -85.83713439689146,
+    "null_sd": 40.499115614937466,
+    "t": -2.2009517479535297,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 37.48707159077554,
+    "null_sd": 37.694847519655625,
+    "t": 0.9046924780364938,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 26.6815094616515,
+    "null_sd": 32.59761890274794,
+    "t": 0.8643025341676941,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 5.213123988892221,
+    "null_sd": 38.2650086563014,
+    "t": 0.12812893972965803,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 39.36042704005868,
+    "null_sd": 36.863119922855695,
+    "t": 1.0103260225911863,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 0.7535428447370975,
+    "null_sd": 42.27576869101621,
+    "t": -0.0015547983350541808,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": -19.63619540436855,
+    "null_sd": 45.88599483642534,
+    "t": -0.4140692282296473,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": -7.964560358128921,
+    "null_sd": 37.77487061966755,
+    "t": -0.21688355767371037,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 23.62990590453751,
+    "null_sd": 36.37168453877942,
+    "t": 0.7372322453074877,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": -12.252599564824806,
+    "null_sd": 43.56423313839395,
+    "t": -0.2798676945972136,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 13.482217288944156,
+    "null_sd": 34.291435478318576,
+    "t": 0.31721629776070503,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 46.71151525341912,
+    "null_sd": 34.723825719979104,
+    "t": 1.320632457532333,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": -13.130638182698675,
+    "null_sd": 46.83679326186685,
+    "t": -0.2758753924164704,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 34.98807644313274,
+    "null_sd": 47.505157923326195,
+    "t": 0.8317699060111794,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   }
+  ],
+  "split_1.5_0.5": [
+   {
+    "delta": 80.24673445657649,
+    "null_sd": 34.856926379367664,
+    "t": 2.3192795160519943,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 145.43760638237399,
+    "null_sd": 42.216801043194344,
+    "t": 3.34510879336106,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 88.74869830445121,
+    "null_sd": 33.54217514196598,
+    "t": 2.63941604549049,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 148.7760375364333,
+    "null_sd": 36.55262698416815,
+    "t": 4.003580417050874,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 108.90827893374188,
+    "null_sd": 34.40596420263904,
+    "t": 3.200475976527741,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 122.99334230234939,
+    "null_sd": 35.297667302144774,
+    "t": 3.3856842170102857,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 78.28601028696593,
+    "null_sd": 35.99548967066904,
+    "t": 2.1886698069180177,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 126.02999878147537,
+    "null_sd": 35.21953894159775,
+    "t": 3.655557599993838,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 147.17060710199814,
+    "null_sd": 40.83956808357536,
+    "t": 3.6346109850843966,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 74.83186416624591,
+    "null_sd": 25.990432853707322,
+    "t": 2.839744402193637,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 133.60063903501688,
+    "null_sd": 40.074495356171596,
+    "t": 3.334977186858881,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 113.21816857442559,
+    "null_sd": 48.08196228206163,
+    "t": 2.441275583177791,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 134.34669820129298,
+    "null_sd": 36.22569257834256,
+    "t": 3.6589524246080978,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 174.39192734770194,
+    "null_sd": 45.396725455252124,
+    "t": 3.9908878099713396,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 102.14993628017768,
+    "null_sd": 39.253323133066516,
+    "t": 2.631563997322488,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 146.55562686266535,
+    "null_sd": 39.56011316167706,
+    "t": 3.761059384588727,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 172.0363719874413,
+    "null_sd": 43.17734886055601,
+    "t": 3.884164038626496,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 100.54911618254377,
+    "null_sd": 35.84683671865781,
+    "t": 2.6192538795803784,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 189.98857686266118,
+    "null_sd": 45.918876079120714,
+    "t": 3.992795332946758,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 178.4455153707749,
+    "null_sd": 34.487269159687806,
+    "t": 5.21526862157542,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   }
+  ],
+  "split_1.25_0.75": [
+   {
+    "delta": 90.02083605688433,
+    "null_sd": 35.961167517155815,
+    "t": 2.6043387946728886,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 19.923945377653496,
+    "null_sd": 45.597596842392925,
+    "t": 0.49141334516324064,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 59.08717049885553,
+    "null_sd": 39.42883431702169,
+    "t": 1.5027476442450889,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 63.509657138878936,
+    "null_sd": 38.401833150965246,
+    "t": 1.5767713944172441,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 143.66492324383785,
+    "null_sd": 39.3106557507038,
+    "t": 3.6905550112873917,
+    "decision": "disturbed clusters hold more Faraday rotation"
+   },
+   {
+    "delta": 76.14446332846458,
+    "null_sd": 38.239550317041946,
+    "t": 2.0415601618568227,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 89.89302616649621,
+    "null_sd": 62.56244993120741,
+    "t": 1.4843383526342804,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 74.2196381575672,
+    "null_sd": 33.246224512510764,
+    "t": 2.2467374803679174,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 28.4341204700863,
+    "null_sd": 34.93853161986401,
+    "t": 0.7449442698110353,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 105.74312267654369,
+    "null_sd": 49.57683259515929,
+    "t": 2.115848110535795,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 94.68976459708077,
+    "null_sd": 40.92127297656962,
+    "t": 2.3281865818165057,
+    "decision": "unresolved"
+   },
+   {
+    "delta": 72.5010369450334,
+    "null_sd": 51.70159548457954,
+    "t": 1.335854857827619,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 9.700969921329488,
+    "null_sd": 37.914215057704745,
+    "t": 0.23651923643166398,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 46.40532203093949,
+    "null_sd": 38.33899789307905,
+    "t": 1.1820485470979147,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": -18.980310262459824,
+    "null_sd": 41.06835693482116,
+    "t": -0.5470466886601688,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 67.53732498216692,
+    "null_sd": 34.39515612448781,
+    "t": 1.986462616937366,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 2.5320185321636757,
+    "null_sd": 33.24173762757195,
+    "t": 0.10795295083111413,
+    "decision": "no large difference: a 3:1 split either way is excluded at 2 sd"
+   },
+   {
+    "delta": 37.26108550698825,
+    "null_sd": 45.667460162251885,
+    "t": 0.9474758466090634,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 83.14747339322301,
+    "null_sd": 48.18197697118475,
+    "t": 1.7800174842093541,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   },
+   {
+    "delta": 49.63253714090405,
+    "null_sd": 37.37006618027104,
+    "t": 1.2872258895190647,
+    "decision": "no difference detected, but a 3:1 split is not excluded"
+   }
+  ]
+ },
+ "seconds": 42
+}

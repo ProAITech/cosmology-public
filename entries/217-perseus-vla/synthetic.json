@@ -1,0 +1,124 @@
+{
+ "cfg": {
+  "dmin": 0.05,
+  "dmax": 2.0,
+  "tmin": -1.5,
+  "tpad": 0.5,
+  "zones": [
+   [
+    0.05,
+    0.5
+   ],
+   [
+    0.5,
+    1.0
+   ],
+   [
+    1.0,
+    2.0
+   ]
+  ],
+  "clip": 5.0,
+  "passes": 6,
+  "rot_deg": [
+   45,
+   60,
+   75,
+   90,
+   105,
+   120,
+   135
+  ],
+  "rot_t": [
+   -0.2,
+   0.8,
+   1.8
+  ],
+  "scan": [
+   -1.8,
+   1.8,
+   0.1
+  ],
+  "seen": 3.0,
+  "notseen": 2.0,
+  "half": 10.0,
+  "nsyn": 200,
+  "seed": 20261217,
+  "rms_syn": 12.0
+ },
+ "note": "A0 multiplies sgn(d) (half the jump across the spine), as A does in Entries 161-166; a1 estimates A0.",
+ "vertices_td": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   0.8822,
+   0.2805
+  ],
+  [
+   1.6815,
+   -0.2003
+  ],
+  [
+   4.2792,
+   0.0
+  ]
+ ],
+ "results": {
+  "A0": {
+   "a1_median": 0.5373692665044061,
+   "a1_sd": 4.266914790227065,
+   "e1_median": 2.0026926728900696,
+   "k1_median": 2.4159963712276333,
+   "t1_median": 0.11243596537365882,
+   "frac": {
+    "unresolved": 0.385,
+    "no sharp step on the spine (not seen)": 0.605,
+    "a sharp step on the spine (seen)": 0.01
+   }
+  },
+  "A10": {
+   "a1_median": 10.3281730957084,
+   "a1_sd": 4.320241269717365,
+   "e1_median": 1.9979269038481875,
+   "k1_median": 2.190174116202628,
+   "t1_median": 2.1759535013029754,
+   "frac": {
+    "no sharp step on the spine (not seen)": 0.08,
+    "unresolved": 0.68,
+    "a sharp step on the spine (seen)": 0.24
+   }
+  },
+  "A20": {
+   "a1_median": 20.19801366369629,
+   "a1_sd": 4.520028132000538,
+   "e1_median": 2.011356383445328,
+   "k1_median": 1.9344012146350118,
+   "t1_median": 5.08923183440834,
+   "frac": {
+    "unresolved": 0.055,
+    "a sharp step on the spine (seen)": 0.945
+   }
+  }
+ },
+ "shape": {
+  "K0": 32.57988617525993,
+  "E_bg": 0.5181694164362891,
+  "results": {
+   "flat": {
+    "undecided": 0.17,
+    "extends beyond the cloud's column": 0.76,
+    "not seen: unresolved": 0.03,
+    "confined to the cloud's column": 0.04
+   },
+   "column": {
+    "undecided": 0.04,
+    "extends beyond the cloud's column": 0.01,
+    "not seen: unresolved": 0.1,
+    "confined to the cloud's column": 0.85
+   }
+  }
+ },
+ "seconds": 22
+}

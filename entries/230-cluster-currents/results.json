@@ -1,0 +1,72 @@
+{
+ "config": {
+  "sep_min_arcmin": 2.0,
+  "opp_deg": 120.0,
+  "same_deg": 60.0,
+  "clip": 3.0,
+  "nrot": 500,
+  "seed": 20261230,
+  "min_opp": 40,
+  "rc_frac": 0.2,
+  "core_frac": 0.1,
+  "norient": 300,
+  "nz": 400,
+  "zext": 3.0,
+  "kpc_pc": 1000.0
+ },
+ "sightlines": 108842,
+ "evaluation": {
+  "real": {
+   "clip": 41.90276365716381,
+   "n_opp": 82,
+   "opp": 3.2117773377699597,
+   "mean_opp": 159.0526147332242,
+   "scale_opp": 49.52168161310321,
+   "n_all": 215,
+   "all": 3.425770664967161,
+   "mean_all": 84.49554941104253,
+   "scale_all": 24.66468356306405,
+   "n_same": 61,
+   "same": 2.3985257573116145,
+   "mean_same": 94.11677522638651,
+   "scale_same": 39.239426526683296
+  },
+  "opp": {
+   "Z": 3.2117773377699597,
+   "null_mean": 1.5067854727253793,
+   "null_sd": 1.035987361310526,
+   "t": 1.6457651210027915,
+   "n": 82,
+   "null_n_mean": 44.11,
+   "mean_product": 159.0526147332242,
+   "null_usable": 500
+  },
+  "all": {
+   "Z": 3.425770664967161,
+   "null_mean": 2.80215071769654,
+   "null_sd": 1.207557971697663,
+   "t": 0.5164306492001337,
+   "n": 215,
+   "null_n_mean": 128.832,
+   "mean_product": 84.49554941104253,
+   "null_usable": 500
+  },
+  "same": {
+   "Z": 2.3985257573116145,
+   "null_mean": 1.8323787957705937,
+   "null_sd": 1.0078336414341749,
+   "t": 0.561746441342619,
+   "n": 61,
+   "null_n_mean": 40.35,
+   "mean_product": 94.11677522638651,
+   "null_usable": 500
+  }
+ },
+ "decision": "no order on cluster scales: the field is tangled below the pairs' separations (|t_opp| < 2, t_all < 2)",
+ "bounds": {
+  "kappa_opp": 3.9473412157474197,
+  "lambda_all": 17267.84266606068,
+  "current_95_1e17A": 4.623869164519129,
+  "coherent_95_uG": 0.06105811322475772
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "config": {
+  "Rh": 0.7,
+  "thetaMax": 1.0,
+  "Rfg": 1.0,
+  "minN": 4,
+  "clip": 20.0,
+  "bmin": 25.0,
+  "nnull": 1000,
+  "seed": 20261195,
+  "shifts": [
+   -50,
+   -38,
+   -26,
+   -14,
+   14,
+   26,
+   38,
+   50
+  ]
+ },
+ "filaments_total": 15421,
+ "points": 275599,
+ "reference": {
+  "kept": 25410,
+  "crossings": 55511,
+  "sources": 19016,
+  "fil": 6920,
+  "sumG": 35412.9205,
+  "sumSG": -146.3954,
+  "sumZ": 2376.81595,
+  "pairs": 93271,
+  "sumW": 130224.5654
+ },
+ "port": {
+  "kept": 25410,
+  "crossings": 55511,
+  "sources": 19016,
+  "fil": 6920,
+  "sumG": 35412.9205,
+  "sumSG": -146.3954,
+  "sumZ": 2376.81595,
+  "pairs": 93271,
+  "sumW": 130224.5654
+ },
+ "match": {
+  "kept": true,
+  "crossings": true,
+  "sources": true,
+  "fil": true,
+  "sumG": true,
+  "sumSG": true,
+  "sumZ": true,
+  "pairs": true,
+  "sumW": true
+ },
+ "seconds": 13
+}

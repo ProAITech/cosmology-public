@@ -1,0 +1,52 @@
+{
+ "lcdm": {
+  "n": 400,
+  "outcomes": {
+   "standard_model": {
+    "consistent with the standard model": 377,
+    "unresolved against the standard model": 23
+   },
+   "cosmicflows4": {
+    "Cosmicflows-4's flow excluded in DESI's volume": 267,
+    "unresolved against Cosmicflows-4": 107,
+    "consistent with Cosmicflows-4's flow": 26
+   }
+  },
+  "frame_safeguard_fired": 0,
+  "amp200_median": 172.7197183119751,
+  "amp200_10_90": [
+   87.16782927628415,
+   289.7708353189477
+  ]
+ },
+ "cf4": {
+  "n": 100,
+  "outcomes": {
+   "standard_model": {
+    "a flow beyond the standard model along the Cosmicflows-4 direction": 73,
+    "unresolved against the standard model": 21,
+    "consistent with the standard model": 5
+   },
+   "cosmicflows4": {
+    "consistent with Cosmicflows-4's flow": 99
+   }
+  },
+  "frame_safeguard_fired": 1,
+  "amp200_median": 428.07435461763924,
+  "amp200_10_90": [
+   270.59118049880476,
+   612.6291221380627
+  ]
+ },
+ "ideal_rms_200": {
+  "g": 70.26663482500884,
+  "g2": 91.09899606848401,
+  "t": 143.1796868050731
+ },
+ "ideal_rms_150": {
+  "g": 87.4218953487223,
+  "g2": 110.47014580328327,
+  "t": 164.09595161632666
+ },
+ "field_rms_per_axis": 296.1238465839218
+}

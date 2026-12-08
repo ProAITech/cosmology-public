@@ -1,0 +1,605 @@
+{
+ "config": {
+  "seed": 20261199,
+  "nshuf": 1000,
+  "s_bright": 0.3,
+  "s_strong": 1.0,
+  "alpha_flat": -0.5,
+  "min_group": 200
+ },
+ "info": {
+  "rows_usable": 333174,
+  "sources": 134400,
+  "cache": "entries/171-spice-faraday-redshift/work/spice_rm.npz",
+  "dec_range": [
+   -89.51713358978772,
+   49.27726216577357
+  ],
+  "median_e_source": 1.7834482979466995,
+  "bright_sources": 10884,
+  "strong_sources": 1839,
+  "clusters": {
+   "erass1": 9050,
+   "other_half": 1101,
+   "total": 10151
+  }
+ },
+ "n_field": 65888,
+ "n_bright": 5152,
+ "n_flat": 855,
+ "n_compact": 2575,
+ "flat_and_compact": 513,
+ "size_arcsec_median_bright": 5.888217570896563,
+ "alpha_median_bright": -0.860606165,
+ "synthetic": {
+  "even": [
+   {
+    "spectrum": {
+     "t": -0.45429020580781887,
+     "delta": -4.951798609509552,
+     "sd": 14.50306637134064,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 0.23540373423114425,
+     "delta": 3.53626234022974,
+     "sd": 10.707147378962393,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 0.26807012165432836,
+     "delta": 2.368579755277665,
+     "sd": 15.053535866557919,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -1.993973235121881,
+     "delta": -21.102144012952806,
+     "sd": 10.684532967421884,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -1.5875576679388836,
+     "delta": -26.418889482496866,
+     "sd": 16.55511614692145,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -1.5735274092141438,
+     "delta": -20.389346676171698,
+     "sd": 13.352801956955298,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -0.01912217282282834,
+     "delta": -1.202343399695934,
+     "sd": 12.58440871740478,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 1.2474681130767498,
+     "delta": 13.269171450294067,
+     "sd": 10.40841321753743,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -0.511047361908641,
+     "delta": -8.523730157020736,
+     "sd": 15.981225054361513,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -0.796350036030513,
+     "delta": -9.267103788891347,
+     "sd": 12.662620964337606,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -1.111624048411329,
+     "delta": -15.725404668392343,
+     "sd": 14.703867617300808,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 0.6228964303648106,
+     "delta": 6.757438365504925,
+     "sd": 9.720197389946215,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 0.39767011078600334,
+     "delta": 1.6138862095535842,
+     "sd": 14.000012420101903,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 2.0740581246715633,
+     "delta": 21.59343800422593,
+     "sd": 10.40098993780288,
+     "decision": "unresolved"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 0.17250434321333719,
+     "delta": 3.262472208186466,
+     "sd": 12.753352535780646,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -0.7563751919714693,
+     "delta": -6.956547045183385,
+     "sd": 9.739069133009652,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -0.3184657969662891,
+     "delta": -4.089025627136579,
+     "sd": 13.88012013002327,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -0.5512517234187436,
+     "delta": -6.719224715467277,
+     "sd": 10.22390520651597,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 1.1358841053000677,
+     "delta": 15.260148125545953,
+     "sd": 13.821031472441101,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": -1.062969384191871,
+     "delta": -12.236246399509838,
+     "sd": 10.891293384798336,
+     "decision": "no difference detected"
+    }
+   }
+  ],
+  "flat_only": [
+   {
+    "spectrum": {
+     "t": 45.28986234498856,
+     "delta": 455.23096724410465,
+     "sd": 10.023864521252694,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.321083542908949,
+     "delta": 8.882656635379206,
+     "sd": 6.970817367103701,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 42.281727267884676,
+     "delta": 371.0905008303275,
+     "sd": 8.77617610236338,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.922977805762163,
+     "delta": 12.288363529909844,
+     "sd": 7.068967674672792,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 55.675131720125066,
+     "delta": 516.9388485689432,
+     "sd": 9.271121759851535,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 3.075432410952837,
+     "delta": 20.80771169425688,
+     "sd": 6.725940042658503,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 60.1382878932893,
+     "delta": 546.5236073956299,
+     "sd": 9.068802636284392,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.4799354996549168,
+     "delta": 10.398340496329581,
+     "sd": 6.959871071435112,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 46.70805570020069,
+     "delta": 463.0365021599143,
+     "sd": 9.89720397843623,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 2.5934144386306546,
+     "delta": 16.545136912943704,
+     "sd": 6.534666648805476,
+     "decision": "unresolved"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 57.34823064098016,
+     "delta": 532.8152698923244,
+     "sd": 9.242473103874262,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 4.09648220171141,
+     "delta": 25.30300333962431,
+     "sd": 6.299042802677504,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 59.43992333602096,
+     "delta": 517.5001431079122,
+     "sd": 8.713661523977935,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.7886642984525263,
+     "delta": 13.603885101618246,
+     "sd": 7.220757165741025,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 54.91802333076715,
+     "delta": 514.0202782515141,
+     "sd": 9.342264321890722,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 2.011710215052853,
+     "delta": 13.747915330866974,
+     "sd": 6.682645122190519,
+     "decision": "unresolved"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 53.15154548869635,
+     "delta": 454.7600560128231,
+     "sd": 8.564781791395845,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.9667917594834647,
+     "delta": 14.642144895010631,
+     "sd": 7.201504943449804,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 49.53617098287378,
+     "delta": 418.3988835942176,
+     "sd": 8.414636133761647,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 2.8657122627256033,
+     "delta": 18.682048596486226,
+     "sd": 6.565504554973319,
+     "decision": "unresolved"
+    }
+   }
+  ],
+  "compact_only": [
+   {
+    "spectrum": {
+     "t": 2.0552270114677667,
+     "delta": 28.80758687893031,
+     "sd": 13.16073500619685,
+     "decision": "unresolved"
+    },
+    "size": {
+     "t": 19.079549273313027,
+     "delta": 180.85297898672923,
+     "sd": 9.47941586376698,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 1.4095796591025325,
+     "delta": 15.74707080232362,
+     "sd": 11.242831988346698,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 18.1157968650682,
+     "delta": 151.14625970084748,
+     "sd": 8.404850465209098,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 2.467663765893809,
+     "delta": 30.41927682446,
+     "sd": 11.2027768478422,
+     "decision": "unresolved"
+    },
+    "size": {
+     "t": 18.661009706356342,
+     "delta": 162.3130195776676,
+     "sd": 8.746274976013483,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 4.2290731848493515,
+     "delta": 44.137712994815146,
+     "sd": 10.533418936319782,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 17.80258471084994,
+     "delta": 163.50491105947202,
+     "sd": 9.162663095944371,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 3.630596335414564,
+     "delta": 49.339626824070464,
+     "sd": 12.921604181259053,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 20.940076421159404,
+     "delta": 178.21036623458508,
+     "sd": 8.54360453862281,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 1.6119846215799143,
+     "delta": 19.8564163794061,
+     "sd": 12.154728451075885,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 22.309885779708985,
+     "delta": 191.27787826676303,
+     "sd": 8.571518436541053,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 1.5777442382814748,
+     "delta": 21.838383601484097,
+     "sd": 13.267622402826316,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 20.011053221660806,
+     "delta": 189.16968160021327,
+     "sd": 9.44341235065372,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 1.5482109958979602,
+     "delta": 17.20025386115323,
+     "sd": 12.364838927800971,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 18.087776708396984,
+     "delta": 155.85155822640735,
+     "sd": 8.64272411694666,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": -0.33658277011932725,
+     "delta": -3.4533836402579823,
+     "sd": 11.899333008555692,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 17.81594898441441,
+     "delta": 160.95904400832063,
+     "sd": 9.055847836562437,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 0.2714730892876556,
+     "delta": 3.3741790645215417,
+     "sd": 13.330897494534259,
+     "decision": "no difference detected"
+    },
+    "size": {
+     "t": 20.299477402243983,
+     "delta": 205.43823051808846,
+     "sd": 10.137796852566398,
+     "decision": "the excess sits in compact sources"
+    }
+   }
+  ],
+  "flat_2x": [
+   {
+    "spectrum": {
+     "t": 2.284241343783523,
+     "delta": 27.357077038194376,
+     "sd": 12.61207667953169,
+     "decision": "unresolved"
+    },
+    "size": {
+     "t": 1.3736908924066267,
+     "delta": 13.063546640950221,
+     "sd": 8.921735470038785,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 3.9711356409153313,
+     "delta": 52.65852874250366,
+     "sd": 12.34799603577996,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": -0.22880611248830138,
+     "delta": -2.475144891915562,
+     "sd": 8.972556842702327,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 3.7313323066059083,
+     "delta": 43.26507119130716,
+     "sd": 12.038439520931716,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": -1.209417517858557,
+     "delta": -11.058592084123177,
+     "sd": 8.986743837079315,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 3.9295592370474557,
+     "delta": 46.14250815524565,
+     "sd": 12.45603731089766,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": -0.5277901279563564,
+     "delta": -5.294290777644875,
+     "sd": 9.563575434199905,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 4.805989422573825,
+     "delta": 60.12600452053887,
+     "sd": 12.426382068691625,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.1461173348344091,
+     "delta": 10.022749787377137,
+     "sd": 9.17537463523536,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 4.998006598139069,
+     "delta": 65.37678451439618,
+     "sd": 12.54374712621521,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 1.9830030058646482,
+     "delta": 18.04182235352613,
+     "sd": 9.236818569777268,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 5.377178719010652,
+     "delta": 81.39226995464756,
+     "sd": 14.697040128976274,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 3.0828612122638885,
+     "delta": 26.10685407152394,
+     "sd": 8.511886583634812,
+     "decision": "the excess sits in compact sources"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 3.4241050406251876,
+     "delta": 42.781354877644134,
+     "sd": 12.088693017240654,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 0.5911088550217087,
+     "delta": 4.809492911682099,
+     "sd": 8.811696501028043,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 4.1837067512555794,
+     "delta": 53.80903324585057,
+     "sd": 12.964300322333557,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": -0.27103369625397006,
+     "delta": -3.3749201444759933,
+     "sd": 10.950158617900499,
+     "decision": "no difference detected"
+    }
+   },
+   {
+    "spectrum": {
+     "t": 7.605488844072617,
+     "delta": 101.91027557761271,
+     "sd": 13.481275132988868,
+     "decision": "the excess sits in flat-spectrum sources (cores)"
+    },
+    "size": {
+     "t": 0.3575707211996386,
+     "delta": 3.832242085982159,
+     "sd": 10.751061460655455,
+     "decision": "no difference detected"
+    }
+   }
+  ]
+ },
+ "seconds": 27
+}

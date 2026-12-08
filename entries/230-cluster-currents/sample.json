@@ -1,0 +1,47 @@
+{
+ "sightlines": {
+  "spice": 92169,
+  "possum_new": 16673
+ },
+ "clusters": {
+  "erass1": 9050,
+  "other_half": 1101,
+  "total": 10151,
+  "gas_fraction_median": 0.06913527618904275
+ },
+ "pairs": {
+  "all": 215,
+  "opposite": 82,
+  "same": 61,
+  "clusters": 86,
+  "sep_arcmin_q": [
+   2.6461802830219714,
+   6.076613688987551,
+   14.355502726795065
+  ],
+  "sep_kpc_q": [
+   360.53818765296603,
+   645.8905987034998,
+   1261.4124668017394
+  ],
+  "z_median": 0.0798,
+  "m500_median_1e13": 14.06,
+  "types": [
+   67,
+   36,
+   112
+  ]
+ },
+ "rotations": {
+  "n": 500,
+  "pairs_mean": 128.832,
+  "pairs_sd": 53.093123622555865,
+  "opposite_mean": 44.11
+ },
+ "templates": {
+  "kappa_opp_per_1e17A_sq": 3.9473412157474197,
+  "lambda_all_per_uG_sq": 17267.84266606068,
+  "rms_rm_current_1e17": 1.6113257180259009,
+  "rms_rm_coherent_1uG": 131.407163678624
+ }
+}

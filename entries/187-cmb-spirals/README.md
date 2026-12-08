@@ -62,6 +62,33 @@ The equal-weight stack uses 1,000 uniform random rotations of the whole sample a
 
 More files: `samples/readout.txt` and `samples/check.py` (the transfer and its check); `result_<sample>_<map>.json` and `results.json`; `figure.py` and `figure1.svg`.
 
+## Reproduce the manuscript in one command
+
+`reproduce.py` (engine `code/reproduce_kit.py`) checks the raw files: the four Planck PR3 CMB maps, the common mask and the checksummed read-out of the samples. Their sizes and SHA-256 were recorded on 8 December 2026:
+
+| file | bytes | sha256 |
+|---|---|---|
+| `data/planck-pr3-smica/COM_CMB_IQU-smica_2048_R3.00_full.fits` | 2,013,312,960 | `60952c645eb33d151905ddf5837477e15ca02a3261feca4ceca3c3feece4f9ac` |
+| `data/planck-pr3-nilc/COM_CMB_IQU-nilc_2048_R3.00_full.fits` | 1,610,660,160 | `8f9a8533bc40b46b51b6437b8624dc523559c14bff38aee5df85500dbd4f9436` |
+| `data/planck-pr3-sevem/COM_CMB_IQU-sevem_2048_R3.00_full.fits` | 2,013,278,400 | `89cf9495c9ab289f0035d9dad0b187c93318f12d6201d014c4fbe27830515f87` |
+| `data/planck-pr3-commander/COM_CMB_IQU-commander_2048_R3.00_full.fits` | 1,610,660,160 | `fe0332e61087ab445656ef272b31578ca4b1edcc7c3784a7662577684e2685a4` |
+| `data/planck-pr3-masks/COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits` | 201,335,040 | `23f49a3479073408b83a7f1bb2cca490d9be7f934b2e0e891524b6a1d06a5fc4` |
+
+It then works in five steps:
+
+1. It prepares the maps and decodes the samples.
+2. It reruns the nine stacks, the summary, the three radial profiles and the profile fits, after setting the committed result files aside.
+3. It compares every number in each regenerated file with the committed one.
+4. It prints the draft's headline numbers, each with its file and key.
+5. It puts the committed files back.
+
+```
+python3 -I entries/187-cmb-spirals/reproduce.py            # about 45 minutes
+python3 -I entries/187-cmb-spirals/reproduce.py --quick    # data checks and the headline table only
+```
+
+On 8 December 2026 (numpy 2.5.4, scipy 1.18.1, healpy 1.20.1) all fourteen result files came back identical, and every headline number matched the draft. The galaxy samples were selected in browser memory from VizieR, so the rerun starts from the read-out.
+
 ## After the result
 
 - `radial.py`, `radial_<sample>_smica_l5.json`: the radial temperature profile (0–0.2, 0.2–0.5, 0.5–1, 1–1.5, 1.5–2 and 2–3 Mpc) around samples P, P_dense and A_2MRS, with the same 1,000 rotations and the beam-smoothed profile of a −15 μK cooling. Not pre-registered; reported as such. `radial_fit.py`, `radial_fit.json`: the beam-smoothed shapes fitted to all six rings with the rotation covariance (sample P: top hat −0.99 ± 0.86 μK, published shape +1.17 ± 1.73 μK), checked on split halves of the rotations. Each rotation's profile is kept in `work/` (git-ignored).

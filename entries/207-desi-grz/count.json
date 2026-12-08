@@ -1,0 +1,48 @@
+{
+ "config": {
+  "seed": 20261207,
+  "m500_min": 1.0,
+  "z_lo": 0.05,
+  "z_hi": 0.3,
+  "match_arcsec": 2.0,
+  "dz_match": 0.04,
+  "Rmax": 4.5,
+  "vmax": 4000.0,
+  "wing": [
+   2000.0,
+   4000.0
+  ],
+  "V": 1500.0,
+  "V_rep": [
+   1000.0,
+   500.0
+  ],
+  "rings": [
+   0,
+   0.5,
+   1,
+   2,
+   3,
+   4.5
+  ],
+  "njk": 20,
+  "min_clusters": 3000,
+  "conc": 5.0,
+  "r_lim": 19.5,
+  "nsyn": 6
+ },
+ "bgs": 3957865,
+ "clusters": {
+  "rows": 1581179,
+  "selected": 52276
+ },
+ "centrals": 5824,
+ "pairs": 252852,
+ "centrals_by_cap": [
+  4218,
+  1606
+ ],
+ "m500_median": 131000000000000.0,
+ "z_median": 0.23587183877533965,
+ "pairs_within_1Mpc": 38267
+}

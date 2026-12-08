@@ -11,7 +11,7 @@ This repository holds the analysis scripts, the derived results and the small da
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
 | `requirements.txt` | The Python packages used. |
 
-## Entries 164–193
+## Entries 164–234
 
 | Entry | Question | Outcome | Code | Manuscript |
 |---|---|---|---|---|
@@ -39,11 +39,49 @@ This repository holds the analysis scripts, the derived results and the small da
 | 186 | Is the cluster Faraday signal seen at 1.4 GHz (NVSS)? | no decision | `entries/186-nvss-clusters/` |  |
 | 187 | Is the CMB colder around spirals at z = 0.02–0.05? | excluded | `entries/187-cmb-spirals/` | CMB around spirals |
 | 188 | Does the rotation 144 MHz misses (SPICE-RACS minus LoTSS DR2 RM) grow with redshift? | not here | `entries/188-two-band-faraday/` |  |
-| 189 | What is the Milky Way’s escape speed at the Sun in Gaia DR4 (method fixed before DR4)? | waiting for DR4 | `code/vesc_dr4.js` |  |
+| 189 | What is the Milky Way’s escape speed at the Sun in Gaia DR4 (method fixed before DR4)? | unresolved on DR4; the DR3 rerun undecided | `code/vesc_dr4.js` |  |
 | 190 | Is there magnetized gas on the minor axis of ordinary galaxies at 0.9 GHz (Heesen et al. 2023, repeated)? | not seen | `entries/190-cgm-faraday/` |  |
 | 191 | Do the Milky Way’s high-velocity clouds carry magnetic fields? | not seen | `entries/191-hvc-faraday/` |  |
 | 192 | Is the Magellanic Bridge’s coherent field seen at 0.9 GHz? | unresolved | `entries/192-bridge-faraday/` |  |
 | 193 | Do bright radio sources disturb the rotation measures near them, and does the cluster signal rest on them? | not seen; cluster signal stays | `entries/193-bright-sources/` |  |
+| 194 | Do the quasars beside Arp's showcase galaxies (NGC 3628, NGC 3516, Arp 220), which Gaia DR3 could not decide, drift away from them in Gaia DR4? | seen at M82 by the rule, carried by a catalogued quasar that Gaia classifies as a star | `code/arp_dr4.js` |  |
+| 195 | Do cosmic filaments carry currents? | not seen | `entries/195-filament-currents-dr2/` |  |
+| 196 | Does the growth of Faraday rotation with redshift sit in sources depolarized across the band (patchy screens) or not (smooth screens)? | unresolved | `entries/196-depolarization-growth/` | Faraday rotation and redshift |
+| 197 | Does one current thread the Galactic centre through the Fermi bubbles (a Bennett pinch of about 2.6e17 A)? | unresolved | `entries/197-bubble-current/` |  |
+| 198 | Do disturbed galaxy clusters (large X-ray-to-BCG offset) hold more Faraday rotation than relaxed ones at the same mass? | no difference detected | `entries/198-cluster-state/` |  |
+| 199 | Why do bright polarized sources show more Faraday rotation: jet cores (flat spectrum, compact) or lobes in group gas (steep, extended)? | excess in compact sources | `entries/199-bright-source-rotation/` |  |
+| 200 | Does the Faraday growth with redshift sit in flat-spectrum (core-dominated) quasars? | flat-spectrum sources carry less than three quarters of the growth | `entries/200-cores-growth/` | Faraday rotation and redshift |
+| 201 | If the 0.9 GHz Faraday growth is cosmic-web plasma, what field does it take, and is it allowed? | filaments 39–53 nG at z = 0 | `code/faraday_growth_fields.py` |  |
+| 202 | Is the Faraday growth on the sky? | on the sky, not a SPICE-RACS artefact | `entries/202-growth-on-sky/` | Faraday rotation and redshift |
+| 204 | Have cluster magnetic fields changed since redshift 1? | unresolved | `entries/204-cluster-field-evolution/` |  |
+| 205 | Is the rotation feature at the Fermi bubbles’ base (Entry 197, post hoc) in nearby ionized gas? | not tested | `entries/205-axial-feature-halpha/` |  |
+| 206 | Is the Faraday growth with redshift Galactic? | not concentrated where Galactic ionized gas is bright | `entries/206-growth-galactic/` | Faraday rotation and redshift |
+| 207 | Can DESI DR1 weigh cluster wells by gravitational redshift (dark matter, depth 1, against plasma and stars alone, 0.157)? | not with DR1 | `entries/207-desi-grz/` |  |
+| 208 | Does the Magellanic Bridge’s rotation follow its gas? | unresolved | `entries/208-bridge-hi/` |  |
+| 209 | A current through the Fermi bubbles, with the rotation of nearby ionized gas (traced by Hα) removed: Entry 197 rerun. | unresolved | `entries/209-bubble-current-clean/` |  |
+| 210 | A current through the Fermi bubbles, measured beyond the pulsars: extragalactic minus pulsar rotation against Entry 197’s template. | unresolved | `entries/210-bubble-pulsars/` |  |
+| 211 | Does SDSS-V DR20 add enough SPICE-RACS sight lines to replicate the Faraday growth? | not with DR20 | `entries/211-sdss-dr20-growth/` |  |
+| 212 | A current along the Abell 3667–3651 filament? | unresolved | `entries/212-filament-current-a3667/` |  |
+| 213 | Do the 36 wide binaries that read γ = 1.6 hide companions? | some contamination; unresolved for the boost | `entries/213-wb36-dr4/` |  |
+| 214 | Is the excess count dipole a faster Sun or a fixed added dipole? | added dipole preferred by the rule; unresolved with realistic errors | `entries/214-quaia-dipole-slices/` |  |
+| 215 | Do the bridges between pairs of galaxy clusters carry Faraday rotation? | not seen | `entries/215-bridge-faraday/` |  |
+| 217 | Is the Faraday-rotation reversal across Perseus a sharp step on the spine, and is it confined to the cloud's column? | not seen | `entries/217-perseus-vla/` |  |
+| 218 | Do the published line-of-sight field reversals across Orion A, California and Perseus (Tahani et al. 2018) follow the Galaxy's own RM gradient, measured from SPICE-RACS off each cloud? | half of each reversal is the Galactic gradient | `entries/218-mcblos-gradient/` |  |
+| 219 | Are cluster fields (Entry 176) as strong as the gas motions XRISM measures? | at Coma's centre dynamo-like | `code/cluster_field_motions.py` |  |
+| 220 | Does Gaia DR4 measure the escape speed once its parallaxes are corrected with DPAC's recipe (tentative_parallax_bias) and its radial velocities cleaned? | unresolved | `entries/220-vesc-dr4-recipe/` |  |
+| 221 | Do nearby galaxies drive currents out along their poles beyond 30 kpc (Entry 64's four-quadrant pattern), on SPICE-RACS DR2 around 117 UNGC galaxies? | unresolved by the rule | `entries/221-pole-currents/` |  |
+| 222 | Where does the Milky Way's halo current flow? | none of the three readings fits | `entries/222-halo-rings-pulsars/` |  |
+| 223 | Does the Faraday growth with redshift (Entries 171–174) appear in MIGHTEE-POL's faint polarized sources (MeerKAT, COSMOS and XMM-LSS, 255 with redshifts)? | unresolved by the rule, narrowly | `entries/223-mightee-growth/` | Faraday rotation and redshift |
+| 224 | Does the cluster Faraday signal of Entries 176–180 appear on POSSUM pilot sight lines that SPICE-RACS never measured (16,674 sources; 329 inside R500 of 175 clusters)? | replicated | `entries/224-possum-clusters/` | Cluster magnetic fields |
+| 225 | Do nearby galaxy groups carry magnetized gas out to 7 splashback radii (Anderson et al. 2024's intragroup and warm-hot excesses), tested on SPICE-RACS DR2 around 1,046 Tully (2015) groups with a turned-group null? | within 2 splashback radii not seen at the claimed size | `entries/225-group-whim/` | Cluster magnetic fields |
+| 226 | Is the local universe flowing faster than the standard model allows? | unresolved against the standard model | `entries/226-desi-bulk-flow/` |  |
+| 227 | Can the foreground cosmic web (DESI photometric LRGs, z = 0.4–1.0) tell whether the Faraday growth is intergalactic? | not with SPICE-RACS | `entries/227-growth-cosmic-web/` |  |
+| 228 | Does the bulk flow hold when DESI DR1 and 6dFGSv are fitted together on two-thirds of the sky, against the standard model? | beyond the standard model by the frozen rule, withdrawn after the result: the DESI–6dF tie steps across the overlap | `entries/228-desi-6df-bulk-flow/` |  |
+| 230 | Do galaxy clusters carry currents (Peratt's 1e17–1e19 A) or fields ordered across the whole cluster? | no order on cluster scales | `entries/230-cluster-currents/` |  |
+| 231 | Are radio galaxies aligned across the sky (claimed at 0.5–4 deg in GMRT, FIRST and LoTSS DR1), or is the alignment made by the telescopes? | not aligned on the sky | `entries/231-jet-alignment/` |  |
+| 232 | Does the Magellanic Bridge's rotation follow its gas clump by clump? | does not follow the Bridge's gas clump by clump | `entries/232-bridge-possum/` |  |
+| 233 | Do star-forming clouds carry currents along their spines as a rule? | not seen | `entries/233-cloud-currents-stack/` |  |
+| 234 | Does the Faraday growth with redshift (Entries 171–174; G = 62.8 ± 20.6 rad² m⁻⁴ per unit log10(1+z)) appear on POSSUM's survey sight lines that SPICE-RACS DR2 never measured (540 EMU-field pipeline polarisation catalogues in CASDA, project AS203, 943 MHz)? | rule frozen | `entries/234-possum-survey-growth/` |  |
 
 Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entry 185 is a summary table and has no code. Entry 189 is `code/vesc_dr4.js` with its rehearsal on Gaia DR3 and synthetic data, `code/vesc_dr4_rehearsal.json`; it runs when Gaia DR4 is released (Entry 151’s DR3 query is `code/gaia_vesc.js`).
 
@@ -52,6 +90,7 @@ Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `c
 - Python 3.12 with the packages in `requirements.txt` (numpy, scipy, healpy, astropy, h5py). The scripts in `code/` need only numpy and scipy.
 - Fetch the raw data listed in `DATA.md` into `data/`.
 - Scripts in `entries/` run from the repository root, for example `python3 entries/176-cluster-faraday-profile/cluster_rm.py`. Many keep intermediate files in `entries/*/work/`, which git ignores; each README gives the order in which its scripts run. Scripts in `code/` run from inside `code/`.
+- One-command reproductions: `entries/176-cluster-faraday-profile/reproduce.py` (Entries 176–180 and 193), `entries/174-quaia-replication/reproduce.py` (171, 173, 174, 177, 181, 188), `entries/167-desi-arc/reproduce.py`, `entries/175-quasar-polarization-dust/reproduce.py`, `entries/187-cmb-spirals/reproduce.py` and `code/neutron_li_reproduce.py` (170) check the raw files' sizes and checksums, rerun the analyses, compare every number with the committed results file and put the committed files back (engine `code/reproduce_kit.py`; `--quick` checks the data only). On 8 December 2026 all came back identical, apart from the lithium network files, which agree to the solver's tolerance.
 - A script prints the numbers its entry quotes and writes its results file beside itself. Running it again overwrites that file with the same numbers.
 - The `.js` files were run in a browser tab against live catalogue services and are kept as a record of the query.
 - A few earlier scripts read the inquiry's pages (`forecasts2.py` and `scoreboard92.py` read the Gap Map), which are not part of this repository.

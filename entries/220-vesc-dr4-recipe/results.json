@@ -1,0 +1,302 @@
+{
+ "what": "Workbench Entry 220: Gaia DR4 escape speed with tentative_parallax_bias and cleaned radial velocities (a check frozen before it was run)",
+ "code_sha256": {
+  "code/vesc_dr4.js": "3a83e725a53ec74f06df15b80a4583e5d6face1d981b0c8ee888690d7d4645b3",
+  "entries/220-vesc-dr4-recipe/run_fit.js": "2771fdbf9a6920b39c2e05726ceb442b3d68063b8a8b13731bb76f978a2998d3",
+  "entries/220-vesc-dr4-recipe/vesc_recipe.py": "1fd6feef8cd9d2015180f16ddd2c6715bb1517fa049cb07984971102eecef3bb"
+ },
+ "query_info": {
+  "query": "SELECT source_id, ra, dec, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error, radial_velocity, radial_velocity_error, grvs_mag, phot_g_mean_mag, ruwe, rv_renormalised_gof, tentative_parallax_bias, rv_nb_transits FROM gaiadr4.gaia_source WHERE tentative_parallax_bias IS NOT NULL AND (parallax - tentative_parallax_bias + 0.01)/parallax_error > 20 AND ruwe < 1.4 AND radial_velocity IS NOT NULL AND (parallax - tentative_parallax_bias + 0.01) > 0.333 AND (parallax - tentative_parallax_bias - 0.01) > 0 AND (POWER((-0.0548755604162154*(radial_velocity*COS(RADIANS(dec))*COS(RADIANS(ra)) - (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*COS(RADIANS(ra))) + -0.873437090234885*(radial_velocity*COS(RADIANS(dec))*SIN(RADIANS(ra)) + (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*SIN(RADIANS(ra))) + -0.4838350155487132*(radial_velocity*SIN(RADIANS(dec)) + (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(dec))) + 12.9),2)+POWER((0.4941094278755837*(radial_velocity*COS(RADIANS(dec))*COS(RADIANS(ra)) - (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*COS(RADIANS(ra))) + -0.4448296299600112*(radial_velocity*COS(RADIANS(dec))*SIN(RADIANS(ra)) + (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*SIN(RADIANS(ra))) + 0.746982244497219*(radial_velocity*SIN(RADIANS(dec)) + (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(dec))) + 245.6),2)+POWER((-0.8676661490190047*(radial_velocity*COS(RADIANS(dec))*COS(RADIANS(ra)) - (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*COS(RADIANS(ra))) + -0.1980763734312015*(radial_velocity*COS(RADIANS(dec))*SIN(RADIANS(ra)) + (4.74047*pmra/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(ra)) - (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*SIN(RADIANS(dec))*SIN(RADIANS(ra))) + 0.4559837761750669*(radial_velocity*SIN(RADIANS(dec)) + (4.74047*pmdec/(parallax - tentative_parallax_bias - 0.01))*COS(RADIANS(dec))) + 7.78),2)) > 90000",
+  "pieces": 768,
+  "split": 0,
+  "rows": 245425,
+  "blank_grvs": 40647,
+  "seconds": 346
+ },
+ "files": {
+  "data/gaia-dr4-vesc/rows_recipe.csv": {
+   "bytes": 55167975,
+   "sha256": "afe7ce24c39aa4f43e07d3b38d224315f63a85f45505e2121b4dafa1095f7b13"
+  },
+  "data/gaia-dr4-vesc/rows_recipe_with_pval.json": {
+   "bytes": 113682829,
+   "sha256": "4512cd27396cf99a19ba65ef9eb04c2cde6c3f9d1e1f1c9d3ba3b4c519355fba"
+  },
+  "data/gaia-dr4-vesc/recipe_query_info.json": {
+   "bytes": 2587,
+   "sha256": "322e8709253e053c52e937bd1e44b1f7a05be03423c452e3f03af18b13a95abd"
+  }
+ },
+ "counts": {
+  "main": {
+   "start": 204778,
+   "parallax_cuts": 198913,
+   "rv_error": 107843,
+   "rv_transits": 107230,
+   "rv_variable": 106384,
+   "reliable_kept": 5977
+  },
+  "plus": {
+   "start": 204778,
+   "parallax_cuts": 204778,
+   "rv_error": 111004,
+   "rv_transits": 110377,
+   "rv_variable": 109496,
+   "reliable_kept": 6222
+  },
+  "minus": {
+   "start": 204778,
+   "parallax_cuts": 193199,
+   "rv_error": 104805,
+   "rv_transits": 104212,
+   "rv_variable": 103407,
+   "reliable_kept": 5726
+  }
+ },
+ "result": {
+  "counts": {
+   "queried": 106384,
+   "reliable": 5977,
+   "above350": 585,
+   "above450": 20
+  },
+  "main": {
+   "n": 585,
+   "vesc": 622,
+   "k": 7,
+   "lo": 606,
+   "hi": 632,
+   "k1": [
+    6.5,
+    7
+   ],
+   "edge": true,
+   "d482": -22.593508420723992,
+   "d519": -9.381946609343458
+  },
+  "variants": {
+   "vmin_375": {
+    "n": 284,
+    "vesc": 622,
+    "k": 7,
+    "lo": 602,
+    "hi": 634,
+    "k1": [
+     6.3,
+     7
+    ],
+    "edge": true,
+    "d482": -19.56898010066311,
+    "d519": -8.225215156092304
+   },
+   "sun_238": {
+    "n": 562,
+    "vesc": 628,
+    "k": 7,
+    "lo": 602,
+    "hi": 638,
+    "k1": [
+     6.1,
+     7
+    ],
+    "edge": true,
+    "d482": -22.103691820031145,
+    "d519": -7.44327732940701
+   },
+   "sun_252": {
+    "n": 614,
+    "vesc": 616,
+    "k": 7,
+    "lo": 604,
+    "hi": 626,
+    "k1": [
+     6.6,
+     7
+    ],
+    "edge": true,
+    "d482": -23.888584314078344,
+    "d519": -10.448549223039208
+   },
+   "within_1p5kpc": {
+    "n": 181,
+    "vesc": 578,
+    "k": 4.9,
+    "lo": 534,
+    "hi": 660,
+    "k1": [
+     3.5,
+     7
+    ],
+    "edge": false,
+    "d482": -3.7083574712326026,
+    "d519": -1.1764205624909891
+   },
+   "err_below_10": {
+    "n": 571,
+    "vesc": 622,
+    "k": 7,
+    "lo": 606,
+    "hi": 632,
+    "k1": [
+     6.4,
+     7
+    ],
+    "edge": true,
+    "d482": -21.36296830708261,
+    "d519": -8.984592838024582
+   },
+   "no_rv_variables": {
+    "n": 585,
+    "vesc": 622,
+    "k": 7,
+    "lo": 606,
+    "hi": 632,
+    "k1": [
+     6.5,
+     7
+    ],
+    "edge": true,
+    "d482": -22.593508420723992,
+    "d519": -9.381946609343458
+   }
+  },
+  "bootstrap": {
+   "B": 50,
+   "sd": 31.48825501804812,
+   "mean": 592,
+   "bias": -30,
+   "q16": 552,
+   "q84": 620,
+   "fits": [
+    514,
+    530,
+    534,
+    536,
+    542,
+    550,
+    550,
+    550,
+    552,
+    554,
+    560,
+    560,
+    562,
+    566,
+    580,
+    588,
+    590,
+    590,
+    590,
+    590,
+    592,
+    592,
+    602,
+    602,
+    602,
+    604,
+    606,
+    608,
+    608,
+    608,
+    610,
+    610,
+    610,
+    612,
+    612,
+    614,
+    614,
+    616,
+    618,
+    618,
+    618,
+    620,
+    620,
+    622,
+    624,
+    626,
+    628,
+    630,
+    630,
+    636
+   ]
+  },
+  "combined": {
+   "vesc": 622,
+   "stat": [
+    34,
+    34
+   ],
+   "sys": 22,
+   "tot": [
+    40.496913462633174,
+    40.496913462633174
+   ],
+   "reached_10": false
+  },
+  "decision": "unresolved (the main fit runs to the edge of the grid)",
+  "reported": {
+   "grvs_below_13": {
+    "n": 2110,
+    "vesc": 628,
+    "k": 7,
+    "lo": 624,
+    "hi": 634,
+    "k1": [
+     7,
+     7
+    ],
+    "edge": true,
+    "d482": -154.38061342991568,
+    "d519": -68.1726220952005
+   },
+   "above475": 7,
+   "k_interval": [
+    6.5,
+    7
+   ]
+  },
+  "zero_point_variants": {
+   "zp_plus_0p010": {
+    "n": 547,
+    "vesc": 612,
+    "k": 7,
+    "lo": 598,
+    "hi": 622,
+    "k1": [
+     6.6,
+     7
+    ],
+    "edge": true,
+    "d482": -19.413319485043303,
+    "d519": -8.374730540122073
+   },
+   "zp_minus_0p010": {
+    "n": 625,
+    "vesc": 628,
+    "k": 7,
+    "lo": 608,
+    "hi": 638,
+    "k1": [
+     6.3,
+     7
+    ],
+    "edge": true,
+    "d482": -25.192000660974827,
+    "d519": -9.43747453025594
+   }
+  },
+  "combined_entry189_variants_only": {
+   "vesc": 622,
+   "stat": [
+    34,
+    34
+   ],
+   "sys": 22,
+   "tot": [
+    40.496913462633174,
+    40.496913462633174
+   ],
+   "reached_10": false
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "config": {
+  "nbins": 8,
+  "nshuf": 1000,
+  "seed": 20261206,
+  "G": 62.8,
+  "share_cut": 0.5,
+  "min_n": 200,
+  "nsyn": 5,
+  "nshuf_syn": 200,
+  "nshuf_rep": 300
+ },
+ "n_union": 10449,
+ "synthetic": {
+  "none": [
+   {
+    "t": 0.5764305224336089,
+    "eps": 0.10622934759378504,
+    "eps_up95": 0.40938344854946973,
+    "null_sd": 23.146598832847417,
+    "s_V_all": -11.671202367692604,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": 0.38600623104967,
+    "eps": 0.07665369868985589,
+    "eps_up95": 0.40332027607105725,
+    "null_sd": 24.941837154455254,
+    "s_V_all": 11.730422818891054,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": 0.4722352866052877,
+    "eps": 0.1038522807442756,
+    "eps_up95": 0.46561474676500203,
+    "null_sd": 27.62149892535151,
+    "s_V_all": 14.573922410720103,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": -1.005341429128479,
+    "eps": -0.21518574890985262,
+    "eps_up95": 0.13691409170207758,
+    "null_sd": 26.88373251116014,
+    "s_V_all": 2.9071208109191597,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": 1.2894334045723275,
+    "eps": 0.22702699382729838,
+    "eps_up95": 0.5166576203657607,
+    "null_sd": 22.114046622024848,
+    "s_V_all": 2.612055690842986,
+    "decision": "unresolved"
+   }
+  ],
+  "uniform": [
+   {
+    "t": -0.7106273629233623,
+    "eps": -0.19400725024931878,
+    "eps_up95": 0.2550915929858344,
+    "null_sd": 34.28985696676914,
+    "s_V_all": 29.815981971378925,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": -0.6053970188715173,
+    "eps": -0.17817939745933878,
+    "eps_up95": 0.3059741409359628,
+    "null_sd": 36.96637350908807,
+    "s_V_all": 60.30629954671952,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": 0.08179419457145531,
+    "eps": 0.02251620755750408,
+    "eps_up95": 0.4753498301165825,
+    "null_sd": 34.57501701727674,
+    "s_V_all": 43.13772711572279,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": -0.8772334659736558,
+    "eps": -0.23995886434189712,
+    "eps_up95": 0.21001522710968798,
+    "null_sd": 34.3566844293733,
+    "s_V_all": 51.90398919269602,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   },
+   {
+    "t": -0.12426073541554314,
+    "eps": -0.033241891408067464,
+    "eps_up95": 0.4068240005521291,
+    "null_sd": 33.6001677995141,
+    "s_V_all": 76.88732018704816,
+    "decision": "not concentrated where Galactic ionized gas is bright"
+   }
+  ],
+  "in_high": [
+   {
+    "t": 3.6198379630620807,
+    "eps": 0.9238923116703854,
+    "eps_up95": 1.3437461471752647,
+    "null_sd": 32.05692506955187,
+    "s_V_all": 58.22443688144373,
+    "decision": "the growth sits where Galactic ionized gas is bright (Galactic)"
+   },
+   {
+    "t": 1.8354224206443697,
+    "eps": 0.4430950565228971,
+    "eps_up95": 0.8402196420034813,
+    "null_sd": 30.321488107210563,
+    "s_V_all": 33.47834453072338,
+    "decision": "unresolved"
+   },
+   {
+    "t": 4.052578493313582,
+    "eps": 1.1041846467851402,
+    "eps_up95": 1.5523891040111848,
+    "null_sd": 34.22156828424996,
+    "s_V_all": 81.08319020471328,
+    "decision": "the growth sits where Galactic ionized gas is bright (Galactic)"
+   },
+   {
+    "t": 2.4844393112212146,
+    "eps": 0.589367254014701,
+    "eps_up95": 0.9795998221741645,
+    "null_sd": 29.795264778619217,
+    "s_V_all": 32.759413659742336,
+    "decision": "unresolved"
+   },
+   {
+    "t": 2.7088786783658816,
+    "eps": 0.6989750471974011,
+    "eps_up95": 1.1234362686698018,
+    "null_sd": 32.40871089175291,
+    "s_V_all": 70.15195446251195,
+    "decision": "unresolved"
+   }
+  ]
+ },
+ "seconds": 30
+}

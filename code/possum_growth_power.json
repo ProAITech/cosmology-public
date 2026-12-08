@@ -1,0 +1,19 @@
+{
+ "rows": 22817,
+ "fields": 35,
+ "sources": 20538,
+ "b_abs_ge_20": 20538,
+ "in_spice_racs_within_10arcsec": 3863,
+ "match_milliquas": 225,
+ "match_quaia": 661,
+ "match_desi": 129,
+ "with_redshift": 790,
+ "new_sight_lines_b20": 508,
+ "new_z_median": 1.2424052953720093,
+ "new_z_gt_1p5": 200,
+ "new_z_lt_0p7": 95,
+ "dec_range": [
+  -74.9050751073,
+  -2.11515613064
+ ]
+}

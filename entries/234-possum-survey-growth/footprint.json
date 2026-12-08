@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-08",
+ "tap_query": "SELECT c.filename, c.quality_level, c.released_date, c.freq_ref FROM casda.catalogue c JOIN casda.project p ON c.project_id = p.id WHERE p.opal_code = 'AS203'",
+ "n_catalogues_AS203": 715,
+ "n_emu_catalogues_not_bad": 540,
+ "n_emu_tiles": 443,
+ "tile_radius_deg": 3.1,
+ "quality_emu": {
+  "GOOD": 40,
+  "UNCERTAIN": 500
+ },
+ "area_deg2": 10936.41584392411,
+ "area_abs_b_ge_20_deg2": 7200.929652500508,
+ "dec_range": [
+  -87.0,
+  4.0
+ ],
+ "catalogues": {
+  "milliquas_Q": {
+   "in_footprint": 106941,
+   "within_10arcsec_of_spice": 972,
+   "not_on_spice": 105969
+  },
+  "desi_dr1_qso": {
+   "in_footprint": 429799,
+   "within_10arcsec_of_spice": 1083,
+   "not_on_spice": 428716
+  },
+  "quaia_G205": {
+   "in_footprint": 309503,
+   "within_10arcsec_of_spice": 2599,
+   "not_on_spice": 306904
+  }
+ },
+ "distinct_quasars_not_on_spice": 670130
+}

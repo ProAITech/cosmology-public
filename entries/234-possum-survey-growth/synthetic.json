@@ -1,0 +1,387 @@
+{
+ "power": [
+  {
+   "N": 1000,
+   "err_factor": 1.0,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.025,
+   "excluded": 0.2,
+   "t_median": 0.24501214877421293,
+   "t_sd": 1.03102148360768
+  },
+  {
+   "N": 1000,
+   "err_factor": 1.0,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.15,
+   "excluded": 0.05,
+   "t_median": 0.7536783661558024,
+   "t_sd": 1.0209770609347035
+  },
+  {
+   "N": 1000,
+   "err_factor": 1.0,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.3,
+   "excluded": 0.05,
+   "t_median": 1.066517264161472,
+   "t_sd": 1.1255647688368273
+  },
+  {
+   "N": 1000,
+   "err_factor": 1.5,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.025,
+   "excluded": 0.25,
+   "t_median": -0.02164214594722651,
+   "t_sd": 1.1513885484212043
+  },
+  {
+   "N": 1000,
+   "err_factor": 1.5,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.125,
+   "excluded": 0.05,
+   "t_median": 0.7121509026979711,
+   "t_sd": 1.1568785960270613
+  },
+  {
+   "N": 1000,
+   "err_factor": 1.5,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.2,
+   "excluded": 0.025,
+   "t_median": 1.0453448000185712,
+   "t_sd": 1.0151737838533095
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.0,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.025,
+   "excluded": 0.3,
+   "t_median": 0.08275990884411637,
+   "t_sd": 1.1245707964655036
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.0,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.175,
+   "excluded": 0.0,
+   "t_median": 0.894013185817826,
+   "t_sd": 0.8736474133165256
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.0,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.3,
+   "excluded": 0.0,
+   "t_median": 1.7194873204609644,
+   "t_sd": 1.0610916720347547
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.5,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.05,
+   "excluded": 0.475,
+   "t_median": -0.2893311839456951,
+   "t_sd": 1.0895729264847587
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.5,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.225,
+   "excluded": 0.175,
+   "t_median": 1.1988901556420597,
+   "t_sd": 1.3420623504106994
+  },
+  {
+   "N": 2000,
+   "err_factor": 1.5,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.45,
+   "excluded": 0.025,
+   "t_median": 1.8377817992619052,
+   "t_sd": 1.0598537321080548
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.0,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.025,
+   "excluded": 0.6,
+   "t_median": -0.056530451933368864,
+   "t_sd": 0.9516419796445826
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.0,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.45,
+   "excluded": 0.075,
+   "t_median": 1.7638648544005242,
+   "t_sd": 1.2301498393758215
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.0,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.65,
+   "excluded": 0.0,
+   "t_median": 2.385039851179977,
+   "t_sd": 1.1541845500925005
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.5,
+   "G_inj": 0.0,
+   "skies": 40,
+   "replicated": 0.05,
+   "excluded": 0.675,
+   "t_median": -0.1869678498569241,
+   "t_sd": 1.0598220647514454
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.5,
+   "G_inj": 31.4,
+   "skies": 40,
+   "replicated": 0.25,
+   "excluded": 0.05,
+   "t_median": 1.1781390112372545,
+   "t_sd": 0.9312125497899358
+  },
+  {
+   "N": 5000,
+   "err_factor": 1.5,
+   "G_inj": 62.8,
+   "skies": 40,
+   "replicated": 0.625,
+   "excluded": 0.0,
+   "t_median": 2.30089395538975,
+   "t_sd": 0.7783702294763286
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.0,
+   "G_inj": 0.0,
+   "skies": 24,
+   "replicated": 0.0,
+   "excluded": 0.875,
+   "t_median": 0.2219657057120752,
+   "t_sd": 0.7301420279004793
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.0,
+   "G_inj": 31.4,
+   "skies": 24,
+   "replicated": 0.5416666666666666,
+   "excluded": 0.041666666666666664,
+   "t_median": 2.351230292389884,
+   "t_sd": 0.9933610937341457
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.0,
+   "G_inj": 62.8,
+   "skies": 24,
+   "replicated": 0.9583333333333334,
+   "excluded": 0.0,
+   "t_median": 3.5349990229595685,
+   "t_sd": 1.0644386249845084
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.5,
+   "G_inj": 0.0,
+   "skies": 24,
+   "replicated": 0.0,
+   "excluded": 0.8333333333333334,
+   "t_median": 0.24071035408636005,
+   "t_sd": 0.7699418956896841
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.5,
+   "G_inj": 31.4,
+   "skies": 24,
+   "replicated": 0.5,
+   "excluded": 0.08333333333333333,
+   "t_median": 2.0028649324568,
+   "t_sd": 0.9474676728626917
+  },
+  {
+   "N": 10000,
+   "err_factor": 1.5,
+   "G_inj": 62.8,
+   "skies": 24,
+   "replicated": 0.9583333333333334,
+   "excluded": 0.0,
+   "t_median": 3.579489183619131,
+   "t_sd": 0.8675984985644317
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.0,
+   "G_inj": 0.0,
+   "skies": 24,
+   "replicated": 0.041666666666666664,
+   "excluded": 0.875,
+   "t_median": 0.09219988309789681,
+   "t_sd": 1.1039810300761352
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.0,
+   "G_inj": 31.4,
+   "skies": 24,
+   "replicated": 0.8333333333333334,
+   "excluded": 0.125,
+   "t_median": 2.6996270955951642,
+   "t_sd": 1.0859572637486623
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.0,
+   "G_inj": 62.8,
+   "skies": 24,
+   "replicated": 1.0,
+   "excluded": 0.0,
+   "t_median": 5.142093206067955,
+   "t_sd": 1.3413071727708796
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.5,
+   "G_inj": 0.0,
+   "skies": 24,
+   "replicated": 0.08333333333333333,
+   "excluded": 0.9166666666666666,
+   "t_median": -0.10967095206900997,
+   "t_sd": 1.1419199678504566
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.5,
+   "G_inj": 31.4,
+   "skies": 24,
+   "replicated": 0.9166666666666666,
+   "excluded": 0.0,
+   "t_median": 3.3707978333645023,
+   "t_sd": 0.8911938945043552
+  },
+  {
+   "N": 20000,
+   "err_factor": 1.5,
+   "G_inj": 62.8,
+   "skies": 24,
+   "replicated": 1.0,
+   "excluded": 0.0,
+   "t_median": 5.15500245028362,
+   "t_sd": 0.9033785390424357
+  }
+ ],
+ "chain": [
+  {
+   "G_inj": 0.0,
+   "n": 3548,
+   "t": -0.3836945572358243,
+   "excess": -5.337544960120857,
+   "null_sd": 13.91092174612298,
+   "decision": "a growth of the union's size is excluded on new sight lines"
+  },
+  {
+   "G_inj": 0.0,
+   "n": 3458,
+   "t": -0.4757674056861057,
+   "excess": -5.617007545757256,
+   "null_sd": 11.806205046049659,
+   "decision": "a growth of the union's size is excluded on new sight lines"
+  },
+  {
+   "G_inj": 0.0,
+   "n": 3011,
+   "t": -0.47287776842479645,
+   "excess": -6.013059838969132,
+   "null_sd": 12.715886092508093,
+   "decision": "a growth of the union's size is excluded on new sight lines"
+  },
+  {
+   "G_inj": 0.0,
+   "n": 3592,
+   "t": 0.6058052190719806,
+   "excess": 6.831373400303152,
+   "null_sd": 11.276517905817943,
+   "decision": "a growth of the union's size is excluded on new sight lines"
+  },
+  {
+   "G_inj": 0.0,
+   "n": 3298,
+   "t": 1.731867553180631,
+   "excess": 23.258745622728227,
+   "null_sd": 13.429863952363323,
+   "decision": "unresolved"
+  },
+  {
+   "G_inj": 62.8,
+   "n": 3702,
+   "t": 3.291741622857235,
+   "excess": 58.48454560265938,
+   "null_sd": 17.767052309498926,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  {
+   "G_inj": 62.8,
+   "n": 4242,
+   "t": 5.017115823257749,
+   "excess": 86.94171049204489,
+   "null_sd": 17.32902200284292,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  {
+   "G_inj": 62.8,
+   "n": 2960,
+   "t": 2.613332465609882,
+   "excess": 47.946784795499056,
+   "null_sd": 18.34699006974972,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  {
+   "G_inj": 62.8,
+   "n": 3871,
+   "t": 2.982220217327607,
+   "excess": 47.320293784810545,
+   "null_sd": 15.867471325512865,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  {
+   "G_inj": 62.8,
+   "n": 3723,
+   "t": 4.47495951737546,
+   "excess": 74.30120187459397,
+   "null_sd": 16.60377073492974,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  }
+ ],
+ "note": "each sight line takes z and e from one union row and d from an independent row of the same RM-error quintile, so the union growth is removed and d keeps an error like its own"
+}

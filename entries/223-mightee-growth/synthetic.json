@@ -1,0 +1,67 @@
+{
+ "Afg3.0_sint5.0_G0.0": {
+  "outcomes": {
+   "unresolved": 78,
+   "a growth of the union's size is excluded": 69,
+   "replicated": 3
+  },
+  "mean_sV": -3.816757928998024,
+  "sd_sV": 37.699915383880416,
+  "null_sd_trial0": 29.502360490100877,
+  "median_total_MAD": 6.276511725817372
+ },
+ "Afg3.0_sint5.0_G62.8": {
+  "outcomes": {
+   "unresolved": 118,
+   "replicated": 25,
+   "a growth of the union's size is excluded": 7
+  },
+  "mean_sV": 58.762680522275296,
+  "sd_sV": 65.32829102274863,
+  "null_sd_trial0": 63.49402464964252,
+  "median_total_MAD": 7.469859736251399
+ },
+ "Afg5.0_sint3.5_G0.0": {
+  "outcomes": {
+   "a growth of the union's size is excluded": 83,
+   "unresolved": 67
+  },
+  "mean_sV": -1.3297358137992403,
+  "sd_sV": 30.0705506739707,
+  "null_sd_trial0": 20.698980285434043,
+  "median_total_MAD": 6.427958877486107
+ },
+ "Afg5.0_sint3.5_G62.8": {
+  "outcomes": {
+   "a growth of the union's size is excluded": 9,
+   "unresolved": 109,
+   "replicated": 32
+  },
+  "mean_sV": 55.9235861981226,
+  "sd_sV": 58.538438990466794,
+  "null_sd_trial0": 50.11890384920983,
+  "median_total_MAD": 7.585935554378143
+ },
+ "Afg2.0_sint3.0_G0.0": {
+  "outcomes": {
+   "a growth of the union's size is excluded": 122,
+   "unresolved": 24,
+   "replicated": 4
+  },
+  "mean_sV": 3.8779065189846262,
+  "sd_sV": 17.594795530495997,
+  "null_sd_trial0": 16.070361362952468,
+  "median_total_MAD": 4.169469600864494
+ },
+ "Afg2.0_sint3.0_G62.8": {
+  "outcomes": {
+   "unresolved": 98,
+   "replicated": 47,
+   "a growth of the union's size is excluded": 5
+  },
+  "mean_sV": 62.11246209532646,
+  "sd_sV": 41.971016034216404,
+  "null_sd_trial0": 32.15344105387336,
+  "median_total_MAD": 5.829634458746563
+ }
+}

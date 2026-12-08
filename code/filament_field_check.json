@@ -1,0 +1,290 @@
+{
+ "note": "Workbench Entry 201, dated note 7 December 2026",
+ "inputs": {
+  "B10_nG": "4-10 +- 2",
+  "alpha": "2.0-2.7",
+  "V09": [
+   18.9,
+   6.2
+  ],
+  "V144": [
+   1.5,
+   0.48
+  ],
+  "L_kpc": [
+   1000,
+   2000
+  ],
+  "z": 0.058,
+  "ne_mean0": 2.2e-07,
+  "obs": {
+   "paper_one_control": [
+    6.3,
+    1.3
+   ],
+   "placements_paper_fg": [
+    2.67,
+    2.05
+   ],
+   "placements_own_fg": [
+    10.83,
+    3.53
+   ]
+  }
+ },
+ "k": [
+  2.79,
+  3.55,
+  4.51
+ ],
+ "dietl_215": {
+  "delta": 215.0,
+  "B_uG": {
+   "LOFAR": [
+    0.017,
+    0.038,
+    0.062,
+    0.085,
+    0.107
+   ],
+   "entry201": [
+    0.053,
+    0.124,
+    0.215,
+    0.327,
+    0.478
+   ]
+  },
+  "rm_rms": {
+   "LOFAR": [
+    0.553,
+    1.252,
+    2.098,
+    3.115,
+    4.191
+   ],
+   "entry201": [
+    1.747,
+    4.112,
+    7.344,
+    11.806,
+    18.041
+   ]
+  },
+  "frac_B_below_0p1uG": {
+   "LOFAR": 0.9500575,
+   "entry201": 0.0968025
+  },
+  "obs": {
+   "paper_one_control": {
+    "obs": 6.3,
+    "err": 1.3,
+    "likelihood_ratio_entry201_over_LOFAR": 3.229,
+    "p_as_small": {
+     "LOFAR": 0.971,
+     "entry201": 0.619
+    },
+    "p_as_large": {
+     "LOFAR": 0.0292,
+     "entry201": 0.3805
+    }
+   },
+   "placements_paper_fg": {
+    "obs": 2.67,
+    "err": 2.05,
+    "likelihood_ratio_entry201_over_LOFAR": 0.597,
+    "p_as_small": {
+     "LOFAR": 0.63,
+     "entry201": 0.306
+    },
+    "p_as_large": {
+     "LOFAR": 0.3695,
+     "entry201": 0.6937
+    }
+   },
+   "placements_own_fg": {
+    "obs": 10.83,
+    "err": 3.53,
+    "likelihood_ratio_entry201_over_LOFAR": 4.521,
+    "p_as_small": {
+     "LOFAR": 0.987,
+     "entry201": 0.79
+    },
+    "p_as_large": {
+     "LOFAR": 0.0127,
+     "entry201": 0.21
+    }
+   }
+  }
+ },
+ "dietl_drawn": {
+  "delta": "drawn",
+  "B_uG": {
+   "LOFAR": [
+    0.016,
+    0.037,
+    0.062,
+    0.091,
+    0.124
+   ],
+   "entry201": [
+    0.051,
+    0.12,
+    0.216,
+    0.346,
+    0.534
+   ]
+  },
+  "rm_rms": {
+   "LOFAR": [
+    0.394,
+    1.023,
+    2.11,
+    4.05,
+    7.153
+   ],
+   "entry201": [
+    1.268,
+    3.44,
+    7.452,
+    15.08,
+    28.515
+   ]
+  },
+  "frac_B_below_0p1uG": {
+   "LOFAR": 0.8975125,
+   "entry201": 0.1057575
+  },
+  "obs": {
+   "paper_one_control": {
+    "obs": 6.3,
+    "err": 1.3,
+    "likelihood_ratio_entry201_over_LOFAR": 2.222,
+    "p_as_small": {
+     "LOFAR": 0.938,
+     "entry201": 0.605
+    },
+    "p_as_large": {
+     "LOFAR": 0.0623,
+     "entry201": 0.3946
+    }
+   },
+   "placements_paper_fg": {
+    "obs": 2.67,
+    "err": 2.05,
+    "likelihood_ratio_entry201_over_LOFAR": 0.615,
+    "p_as_small": {
+     "LOFAR": 0.607,
+     "entry201": 0.31
+    },
+    "p_as_large": {
+     "LOFAR": 0.3934,
+     "entry201": 0.69
+    }
+   },
+   "placements_own_fg": {
+    "obs": 10.83,
+    "err": 3.53,
+    "likelihood_ratio_entry201_over_LOFAR": 3.007,
+    "p_as_small": {
+     "LOFAR": 0.973,
+     "entry201": 0.758
+    },
+    "p_as_large": {
+     "LOFAR": 0.0266,
+     "entry201": 0.2418
+    }
+   }
+  }
+ },
+ "low_density_1e-5": {
+  "delta": 38.381356171125375,
+  "B_uG": {
+   "LOFAR": [
+    0.005,
+    0.012,
+    0.02,
+    0.027,
+    0.034
+   ],
+   "entry201": [
+    0.017,
+    0.039,
+    0.068,
+    0.104,
+    0.151
+   ]
+  },
+  "rm_rms": {
+   "LOFAR": [
+    0.031,
+    0.071,
+    0.119,
+    0.176,
+    0.237
+   ],
+   "entry201": [
+    0.099,
+    0.233,
+    0.416,
+    0.668,
+    1.021
+   ]
+  },
+  "frac_B_below_0p1uG": {
+   "LOFAR": 1.0,
+   "entry201": 0.8174475
+  },
+  "obs": {
+   "paper_one_control": {
+    "obs": 6.3,
+    "err": 1.3,
+    "likelihood_ratio_entry201_over_LOFAR": 15.603,
+    "p_as_small": {
+     "LOFAR": 1.0,
+     "entry201": 1.0
+    },
+    "p_as_large": {
+     "LOFAR": 0.0,
+     "entry201": 0.0001
+    }
+   },
+   "placements_paper_fg": {
+    "obs": 2.67,
+    "err": 2.05,
+    "likelihood_ratio_entry201_over_LOFAR": 1.016,
+    "p_as_small": {
+     "LOFAR": 0.806,
+     "entry201": 0.794
+    },
+    "p_as_large": {
+     "LOFAR": 0.1937,
+     "entry201": 0.2061
+    }
+   },
+   "placements_own_fg": {
+    "obs": 10.83,
+    "err": 3.53,
+    "likelihood_ratio_entry201_over_LOFAR": 1.09,
+    "p_as_small": {
+     "LOFAR": 0.998,
+     "entry201": 0.998
+    },
+    "p_as_large": {
+     "LOFAR": 0.0022,
+     "entry201": 0.0024
+    }
+   }
+  }
+ },
+ "stuardi_field_uG": {
+  "mode": [
+   0.2,
+   0.3
+  ],
+  "ci95": [
+   0.1,
+   3.5
+  ]
+ }
+}

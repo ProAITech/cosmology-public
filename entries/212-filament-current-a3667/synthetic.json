@@ -1,0 +1,123 @@
+{
+ "config": {
+  "seed": 20261212,
+  "a_deg": 0.25,
+  "half_width": 0.3,
+  "ne": 5e-05,
+  "z": 0.058,
+  "r200_a3667": 0.4745,
+  "r200_a3651": 0.2907,
+  "c1": [
+   303.12708,
+   -56.83194
+  ],
+  "c2": [
+   298.06875,
+   -55.06167
+  ],
+  "fg": [
+   [
+    299.342459,
+    -55.137174
+   ],
+   [
+    299.611511,
+    -55.584694
+   ]
+  ],
+  "fg_arcsec": 30.0,
+  "lattice": 0.15,
+  "cover": 0.2,
+  "min_n": 30,
+  "min_place": 50,
+  "n_place": 400,
+  "n_draw": 20000,
+  "huber_k": 1.345,
+  "own_fg": [
+   0.75,
+   1.5
+  ],
+  "bennett_scale": 10.0,
+  "nsyn": 200,
+  "coverage": 1.3
+ },
+ "info": {
+  "n_sources": 947,
+  "n_real_window": 63,
+  "half_len_deg": 1.2868580659430735,
+  "axis_len_deg": 3.338916131886147,
+  "n_near_clusters": 27,
+  "n_foreground_galaxies": 2,
+  "n_place": 227,
+  "draws": 20000,
+  "RM0": 0.7385617242527087,
+  "real_left": 34,
+  "real_right": 29
+ },
+ "synthetic": {
+  "corr3_inj0": {
+   "A_mean": -0.16605707567639516,
+   "A_sd_across": 2.600141437389428,
+   "null_sd_median": 2.9050301424012877,
+   "coverage_ratio": 0.8950480063660063,
+   "decisions": {
+    "no current of 1e18 A along this filament (excluded at 2 sd)": 177,
+    "unresolved": 23
+   }
+  },
+  "corr3_inj5": {
+   "A_mean": 5.076670990622076,
+   "A_sd_across": 2.450599789999315,
+   "null_sd_median": 2.9164808504461908,
+   "coverage_ratio": 0.8402591738685337,
+   "decisions": {
+    "a current along the filament is seen (from A3667 toward A3651)": 14,
+    "no current of 1e18 A along this filament (excluded at 2 sd)": 66,
+    "unresolved": 120
+   }
+  },
+  "corr3_inj10": {
+   "A_mean": 10.237356131949507,
+   "A_sd_across": 2.514405319253317,
+   "null_sd_median": 2.9417733798500008,
+   "coverage_ratio": 0.8547243429680926,
+   "decisions": {
+    "a current along the filament is seen (from A3667 toward A3651)": 138,
+    "unresolved": 62
+   }
+  },
+  "corr6_inj0": {
+   "A_mean": -0.04524877269996753,
+   "A_sd_across": 4.057767296075513,
+   "null_sd_median": 4.1388286138268136,
+   "coverage_ratio": 0.9804144299475231,
+   "decisions": {
+    "a current along the filament is seen (from A3651 toward A3667)": 1,
+    "no current of 1e18 A along this filament (excluded at 2 sd)": 69,
+    "unresolved": 130
+   }
+  },
+  "corr6_inj5": {
+   "A_mean": 5.005894304434697,
+   "A_sd_across": 3.8081725931336265,
+   "null_sd_median": 4.227640328456589,
+   "coverage_ratio": 0.9007797015040538,
+   "decisions": {
+    "a current along the filament is seen (from A3667 toward A3651)": 3,
+    "no current of 1e18 A along this filament (excluded at 2 sd)": 31,
+    "unresolved": 166
+   }
+  },
+  "corr6_inj10": {
+   "A_mean": 9.641758572171181,
+   "A_sd_across": 3.881474454082955,
+   "null_sd_median": 4.143361305163593,
+   "coverage_ratio": 0.9367936243565663,
+   "decisions": {
+    "a current along the filament is seen (from A3667 toward A3651)": 50,
+    "no current of 1e18 A along this filament (excluded at 2 sd)": 1,
+    "unresolved": 149
+   }
+  }
+ }
+}

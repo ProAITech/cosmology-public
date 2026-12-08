@@ -1,0 +1,40 @@
+{
+ "config": {
+  "Rh": 0.7,
+  "thetaMax": 1.0,
+  "Rfg": 1.0,
+  "minN": 4,
+  "clip": 20.0,
+  "bmin": 25.0,
+  "nnull": 1000,
+  "seed": 20261195,
+  "shifts": [
+   -50,
+   -38,
+   -26,
+   -14,
+   14,
+   26,
+   38,
+   50
+  ]
+ },
+ "filaments_total": 15421,
+ "points": 275599,
+ "info": {
+  "rows": 333174,
+  "sources": 134400,
+  "kept_b": 80918
+ },
+ "geometry": {
+  "sources": 80918,
+  "crossings": 58855,
+  "cross_sources": 20235,
+  "filaments": 9758,
+  "pairs": 55127,
+  "pair_filaments": 5506,
+  "median_z": 0.03544647920210814,
+  "median_g": 0.6671746512371228
+ },
+ "seconds": 17
+}

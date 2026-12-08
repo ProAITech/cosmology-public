@@ -1,0 +1,400 @@
+{
+ "config": {
+  "nbins": 8,
+  "nshuf": 1000,
+  "seed": 20261200,
+  "G": 62.8,
+  "alpha_flat": -0.5,
+  "share_cut": 0.5,
+  "bulk_cut": 0.75,
+  "min_n": 200,
+  "z_syn": 10,
+  "nsyn_shuf": 200
+ },
+ "n_union": 10449,
+ "n_alpha": 10449,
+ "n_flat": 3390,
+ "f_flat": 0.32443296009187483,
+ "alpha_median": -0.7097886,
+ "flat_share_by_zbin": [
+  0.34228702993092863,
+  0.3544690603514133,
+  0.2983128834355828,
+  0.28363914373088683,
+  0.3049808429118774,
+  0.31293037490436115,
+  0.3448275862068966,
+  0.35397553516819574
+ ],
+ "synthetic": {
+  "no_growth": [
+   {
+    "phi": 0.2655299187328823,
+    "phi_lo95": 0.10981340901673575,
+    "phi_up95": 0.4212464284490288,
+    "t": -0.6222558109745215,
+    "null_sd": 27.122828659023448,
+    "s_V_all": -1.345051316264,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.485812381265709,
+    "phi_lo95": 0.33282314915513067,
+    "phi_up95": 0.6388016133762875,
+    "t": 1.735214591044421,
+    "null_sd": 26.64778922141816,
+    "s_V_all": 18.356522251086336,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.10587393918822732,
+    "phi_lo95": -0.06845026402407939,
+    "phi_up95": 0.280198142400534,
+    "t": -2.062419232449523,
+    "null_sd": 30.363931887935877,
+    "s_V_all": -0.6215938853860933,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.3624909827813732,
+    "phi_lo95": 0.17954343407747242,
+    "phi_up95": 0.545438531485274,
+    "t": 0.34220435183611697,
+    "null_sd": 31.86595323854554,
+    "s_V_all": -0.06584429012921916,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.3350024262467204,
+    "phi_lo95": 0.1862129101889446,
+    "phi_up95": 0.4837919423044961,
+    "t": 0.11685481803684013,
+    "null_sd": 25.916279254206863,
+    "s_V_all": -0.4664164638457338,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.48723118086741957,
+    "phi_lo95": 0.3431236262607378,
+    "phi_up95": 0.6313387354741014,
+    "t": 1.8583555449726152,
+    "null_sd": 25.100771390219553,
+    "s_V_all": 2.235639012557704,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.42075119997671334,
+    "phi_lo95": 0.24757053211300953,
+    "phi_up95": 0.5939318678404172,
+    "t": 0.9149029540367469,
+    "null_sd": 30.164749968290813,
+    "s_V_all": -20.175021095539773,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.23283182927908658,
+    "phi_lo95": 0.07680019880630085,
+    "phi_up95": 0.3888634597518723,
+    "t": -0.9657263705471448,
+    "null_sd": 27.17771664941578,
+    "s_V_all": 18.508564274571658,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.41417011880556254,
+    "phi_lo95": 0.2618800039598729,
+    "phi_up95": 0.5664602336512521,
+    "t": 0.9693185026066341,
+    "null_sd": 26.52601640604548,
+    "s_V_all": 7.296757586218947,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.3326166739561109,
+    "phi_lo95": 0.17936145498691472,
+    "phi_up95": 0.48587189292530697,
+    "t": 0.08784176745963952,
+    "null_sd": 26.694119029381312,
+    "s_V_all": -13.094336604175096,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   }
+  ],
+  "even": [
+   {
+    "phi": 0.583789796630044,
+    "phi_lo95": 0.35145479059770285,
+    "phi_up95": 0.8161248026623853,
+    "t": 1.8363224870465689,
+    "null_sd": 40.46830083460924,
+    "s_V_all": 89.18192073310667,
+    "decision": "unresolved"
+   },
+   {
+    "phi": 0.17668321587678315,
+    "phi_lo95": -0.028356457719875716,
+    "phi_up95": 0.381722889473442,
+    "t": -1.18537220124499,
+    "null_sd": 35.71397756989165,
+    "s_V_all": 46.96659525497517,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.27666599041129425,
+    "phi_lo95": 0.05659388026434958,
+    "phi_up95": 0.49673810055823897,
+    "t": -0.35704962828814835,
+    "null_sd": 38.332339628123464,
+    "s_V_all": 68.6904430852781,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.21012385876741663,
+    "phi_lo95": -0.026544819879233683,
+    "phi_up95": 0.44679253741406694,
+    "t": -0.7945219990832748,
+    "null_sd": 41.22314346495378,
+    "s_V_all": 65.78328070137927,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.37302518418049335,
+    "phi_lo95": 0.15472055671595147,
+    "phi_up95": 0.5913298116450353,
+    "t": 0.36615902078741236,
+    "null_sd": 38.0244780530086,
+    "s_V_all": 73.17455814313735,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.3506042147664077,
+    "phi_lo95": 0.15169697818617614,
+    "phi_up95": 0.5495114513466393,
+    "t": 0.21644116463425472,
+    "null_sd": 34.645824688979985,
+    "s_V_all": 28.73768420776854,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.4155238055037258,
+    "phi_lo95": 0.22048040673627134,
+    "phi_up95": 0.6105672042711803,
+    "t": 0.7682620465466291,
+    "null_sd": 33.97281826754629,
+    "s_V_all": 51.56810929465971,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.38310736198852685,
+    "phi_lo95": 0.16162308152874336,
+    "phi_up95": 0.6045916424483102,
+    "t": 0.4357843857795509,
+    "null_sd": 38.57831260492795,
+    "s_V_all": 69.06907857219066,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.07197039353208773,
+    "phi_lo95": -0.1602169740708435,
+    "phi_up95": 0.30415776113501897,
+    "t": -1.7886456368335466,
+    "null_sd": 40.44258505256613,
+    "s_V_all": 70.84893455369374,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   },
+   {
+    "phi": 0.2748629363696702,
+    "phi_lo95": 0.05989153395630964,
+    "phi_up95": 0.48983433878303073,
+    "t": -0.37931877499794714,
+    "null_sd": 37.44389419513792,
+    "s_V_all": 49.83651394247216,
+    "decision": "flat-spectrum sources carry less than half of the growth"
+   }
+  ],
+  "half": [
+   {
+    "phi": 0.40257663911545394,
+    "phi_lo95": 0.17857507888210492,
+    "phi_up95": 0.6265781993488029,
+    "t": 0.5738636456812045,
+    "null_sd": 39.01677444888851,
+    "s_V_all": 66.59648319963618,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.5236154382052154,
+    "phi_lo95": 0.3091247823956888,
+    "phi_up95": 0.7381060940147419,
+    "t": 1.5275965065229309,
+    "null_sd": 37.36015735960286,
+    "s_V_all": 60.806158150843046,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.39330723613678226,
+    "phi_lo95": 0.2163242927838141,
+    "phi_up95": 0.5702901794897505,
+    "t": 0.6401644245904254,
+    "null_sd": 30.827033414007087,
+    "s_V_all": 82.30031605476199,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.3313967347112207,
+    "phi_lo95": 0.10233847135982888,
+    "phi_up95": 0.5604549980626126,
+    "t": 0.05001089714563392,
+    "null_sd": 39.89755512205051,
+    "s_V_all": 84.41173773578436,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.32642324123372357,
+    "phi_lo95": 0.11013716931579556,
+    "phi_up95": 0.5427093131516516,
+    "t": 0.015137417075952746,
+    "null_sd": 37.67288440163964,
+    "s_V_all": 43.78216301241488,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.3121695099540307,
+    "phi_lo95": 0.08300814548023819,
+    "phi_up95": 0.5413308744278231,
+    "t": -0.08803131157416676,
+    "null_sd": 39.915513359635746,
+    "s_V_all": 54.077065034449085,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.4454084769640714,
+    "phi_lo95": 0.23341706371660434,
+    "phi_up95": 0.6573998902115383,
+    "t": 0.9387395565048487,
+    "null_sd": 36.9248372518529,
+    "s_V_all": 65.02069490909206,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.7286050819851625,
+    "phi_lo95": 0.5267750122238226,
+    "phi_up95": 0.9304351517465024,
+    "t": 3.2941728717660648,
+    "null_sd": 35.1549261562208,
+    "s_V_all": 76.07644148409855,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.33157511372199333,
+    "phi_lo95": 0.14074019703919077,
+    "phi_up95": 0.5224100304047958,
+    "t": 0.061565477250021934,
+    "null_sd": 33.23978142575823,
+    "s_V_all": 58.15661023928453,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   },
+   {
+    "phi": 0.48063525768403315,
+    "phi_lo95": 0.27214585472747194,
+    "phi_up95": 0.6891246606405943,
+    "t": 1.2324500712999624,
+    "null_sd": 36.31485424327197,
+    "s_V_all": 60.97764715403152,
+    "decision": "flat-spectrum sources carry less than three quarters of the growth"
+   }
+  ],
+  "all_flat": [
+   {
+    "phi": 1.4256104665752392,
+    "phi_lo95": 1.2259527315709544,
+    "phi_up95": 1.625268201579524,
+    "t": 9.07271134837957,
+    "null_sd": 34.7765471165605,
+    "s_V_all": 49.60029495571326,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.8207895204764226,
+    "phi_lo95": 0.6394897623947988,
+    "phi_up95": 1.0020892785580464,
+    "t": 4.503627310219453,
+    "null_sd": 31.578939724079845,
+    "s_V_all": 41.47576935197939,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 1.0088843484571468,
+    "phi_lo95": 0.7921451676943232,
+    "phi_up95": 1.2256235292199706,
+    "t": 5.19482693391262,
+    "null_sd": 37.751807269782496,
+    "s_V_all": 59.13979086601097,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.8459938067035285,
+    "phi_lo95": 0.6522656267588692,
+    "phi_up95": 1.0397219866481877,
+    "t": 4.428718593863106,
+    "null_sd": 33.74373238034767,
+    "s_V_all": 62.24823003998271,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.8189488684026884,
+    "phi_lo95": 0.605629830907609,
+    "phi_up95": 1.032267905897768,
+    "t": 3.813436806783139,
+    "null_sd": 37.156083926063594,
+    "s_V_all": 11.335066285465729,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 1.2192761743365867,
+    "phi_lo95": 1.0464048737054976,
+    "phi_up95": 1.3921474749676763,
+    "t": 8.515103907119116,
+    "null_sd": 30.110864131405457,
+    "s_V_all": 61.01452272286867,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 1.0732147405069838,
+    "phi_lo95": 0.8752589906667686,
+    "phi_up95": 1.271170490347199,
+    "t": 6.222330140837477,
+    "null_sd": 34.48009395260629,
+    "s_V_all": 49.75640683901762,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.9396685147528485,
+    "phi_lo95": 0.7366133806819257,
+    "phi_up95": 1.1427236488237713,
+    "t": 4.9841758104171365,
+    "null_sd": 35.3683088567814,
+    "s_V_all": 42.95084957600498,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.9092931506855082,
+    "phi_lo95": 0.7038040764670824,
+    "phi_up95": 1.114782224903934,
+    "t": 4.681976485542303,
+    "null_sd": 35.79225453670566,
+    "s_V_all": 52.66579847007715,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   },
+   {
+    "phi": 0.8983918401156529,
+    "phi_lo95": 0.6843841288466979,
+    "phi_up95": 1.1123995513846077,
+    "t": 4.411814658643471,
+    "null_sd": 37.27603768565426,
+    "s_V_all": 42.24753411492349,
+    "decision": "flat-spectrum sources carry most of the growth (cores)"
+   }
+  ]
+ },
+ "seconds": 61
+}

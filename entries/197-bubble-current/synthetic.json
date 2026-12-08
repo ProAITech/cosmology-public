@@ -1,0 +1,151 @@
+{
+ "config": {
+  "R0": 8.2,
+  "a": 3.0,
+  "H": 10.0,
+  "ne_col": 0.001,
+  "lmax": 60.0,
+  "bmin": 15.0,
+  "bmax": 60.0,
+  "cell": 3.0,
+  "min_per_quad": 3,
+  "block": 5,
+  "I_unit": 1e+17,
+  "I_bennett": 2.6e+17,
+  "seed": 20261197,
+  "nsyn": 20,
+  "null_centres": [
+   75.0,
+   82.5,
+   90.0,
+   97.5,
+   105.0,
+   112.5,
+   120.0,
+   127.5,
+   135.0,
+   142.5,
+   150.0,
+   157.5,
+   165.0,
+   172.5,
+   180.0,
+   187.5,
+   195.0,
+   202.5,
+   210.0,
+   217.5,
+   225.0,
+   232.5,
+   240.0,
+   247.5,
+   255.0,
+   262.5,
+   270.0,
+   277.5,
+   285.0
+  ],
+  "min_cells": 60,
+  "min_inner": 30,
+  "mask": [
+   [
+    280.47,
+    -32.75,
+    8.0
+   ],
+   [
+    302.8,
+    -44.3,
+    4.0
+   ]
+  ]
+ },
+ "template": {
+  "max": 5.175418776745088,
+  "mean_inner": 2.9437614388906805,
+  "by_l": [
+   0.6,
+   1.77,
+   2.83,
+   3.69,
+   4.22,
+   4.24,
+   3.26,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "by_b": [
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.61,
+   3.52,
+   3.04,
+   2.34,
+   1.58,
+   0.88,
+   0.32
+  ]
+ },
+ "n_sources_region": 31554,
+ "n_sources_used_with_null": 82760,
+ "synthetic": {
+  "field_12_inject_0": {
+   "A_mean": -0.044843437598870904,
+   "A_sd_across": 0.5201790713103716,
+   "null_sd_median": 0.6055584763174722,
+   "jk_sd_median": 0.25311083445006166,
+   "decisions": {
+    "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd": 17,
+    "unresolved": 3
+   }
+  },
+  "field_12_inject_2.6": {
+   "A_mean": 2.4014600040799206,
+   "A_sd_across": 0.4730214442248466,
+   "null_sd_median": 0.6013134309415988,
+   "jk_sd_median": 0.24449379739534205,
+   "decisions": {
+    "a current threading the centre is seen (+ z)": 17,
+    "unresolved": 3
+   }
+  },
+  "field_24_inject_0": {
+   "A_mean": 0.18471594452854107,
+   "A_sd_across": 0.794204479400601,
+   "null_sd_median": 1.1928850182842683,
+   "jk_sd_median": 0.45858449842747173,
+   "decisions": {
+    "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd": 6,
+    "unresolved": 14
+   }
+  },
+  "field_24_inject_2.6": {
+   "A_mean": 2.6696899853265488,
+   "A_sd_across": 0.855714938717578,
+   "null_sd_median": 1.1597592186447256,
+   "jk_sd_median": 0.48405174727118,
+   "decisions": {
+    "a current threading the centre is seen (+ z)": 6,
+    "unresolved": 14
+   }
+  }
+ },
+ "seconds": 211
+}

@@ -1,0 +1,127 @@
+{
+ "config": {
+  "smc": [
+   302.8,
+   -44.3
+  ],
+  "lmc": [
+   280.47,
+   -32.75
+  ],
+  "x_box": 8.0,
+  "x_on": 2.5,
+  "x_off": [
+   3.5,
+   8.0
+  ],
+  "r_smc": 2.5,
+  "r_lmc": 7.0,
+  "bmin": 20.0,
+  "nnull": 200,
+  "dl": [
+   45.0,
+   315.0
+  ],
+  "seed": 20261208,
+  "min_box": 150,
+  "claim": -7.0,
+  "nsyn": 4,
+  "nnull_syn": 100
+ },
+ "map": {
+  "nside": 1024,
+  "nest": false,
+  "coordsys": "GALACTIC"
+ },
+ "k_claim": -25.449240014511883,
+ "template": {
+  "T_on_median": 0.8318445467853736,
+  "T_off_median": 0.5567872171359066,
+  "dT": 0.27505732964946694,
+  "T_box_quantiles": [
+   0.3105765813141847,
+   0.48465984369203347,
+   0.6048556664790177,
+   0.7439953445368617,
+   1.0801645683970948
+  ]
+ },
+ "synthetic": {
+  "inject_0": [
+   {
+    "k": 4.4092633180125285,
+    "n_box": 896,
+    "null_mean": -0.33817071051312625,
+    "null_sd": 5.553677813495378,
+    "k_claim": -25.449240014511883,
+    "t": 0.8548270511820907,
+    "decision": "does not follow the Bridge\u2019s gas; claimed coefficient excluded"
+   },
+   {
+    "k": 9.531941345699273,
+    "n_box": 896,
+    "null_mean": -0.730968201191005,
+    "null_sd": 5.274186929851366,
+    "k_claim": -25.449240014511883,
+    "t": 1.945875199986418,
+    "decision": "does not follow the Bridge\u2019s gas; claimed coefficient excluded"
+   },
+   {
+    "k": -1.9606348619931324,
+    "n_box": 896,
+    "null_mean": 2.814347060772722,
+    "null_sd": 5.913663496412005,
+    "k_claim": -25.449240014511883,
+    "t": -0.8074490416411041,
+    "decision": "does not follow the Bridge\u2019s gas; claimed coefficient excluded"
+   },
+   {
+    "k": -0.3862461852024522,
+    "n_box": 896,
+    "null_mean": 0.6868067534422027,
+    "null_sd": 7.133352485979721,
+    "k_claim": -25.449240014511883,
+    "t": -0.1504275781623986,
+    "decision": "does not follow the Bridge\u2019s gas; claimed coefficient excluded"
+   }
+  ],
+  "inject_1": [
+   {
+    "k": -19.618078987267012,
+    "n_box": 896,
+    "null_mean": -0.4522361092610057,
+    "null_sd": 6.479798905861218,
+    "k_claim": -25.449240014511883,
+    "t": -2.957783591195985,
+    "decision": "unresolved"
+   },
+   {
+    "k": -22.267033189966284,
+    "n_box": 896,
+    "null_mean": -1.1550055521231577,
+    "null_sd": 6.104412478720502,
+    "k_claim": -25.449240014511883,
+    "t": -3.458486416414025,
+    "decision": "follows the Bridge\u2019s gas, claimed sign, claimed size"
+   },
+   {
+    "k": -28.782082731561342,
+    "n_box": 896,
+    "null_mean": 0.27135604613167497,
+    "null_sd": 5.0279307117412895,
+    "k_claim": -25.449240014511883,
+    "t": -5.77840874176071,
+    "decision": "follows the Bridge\u2019s gas, claimed sign, claimed size"
+   },
+   {
+    "k": -16.733455672508875,
+    "n_box": 896,
+    "null_mean": 1.7721141269687513,
+    "null_sd": 5.4287763945069845,
+    "k_claim": -25.449240014511883,
+    "t": -3.408792047173314,
+    "decision": "follows the Bridge\u2019s gas, claimed sign, claimed size"
+   }
+  ]
+ }
+}

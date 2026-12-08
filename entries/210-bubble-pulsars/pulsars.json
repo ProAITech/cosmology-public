@@ -1,0 +1,17 @@
+{
+ "pulsars_with_rm": 1904,
+ "in_region": 193,
+ "in_inner": 61,
+ "in_globular_clusters_region": 46,
+ "distance_quantiles_region_kpc": [
+  1.0011999999999999,
+  1.469,
+  3.412,
+  4.988,
+  11.69
+ ],
+ "distance_over_2kpc_region": 126,
+ "distance_over_4kpc_region": 86,
+ "spice_within_1p5deg_median": 28.0,
+ "with_10_or_more": 193
+}

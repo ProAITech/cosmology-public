@@ -127,7 +127,7 @@ Every variant lies between 1.83 and 2.51 μG. In round numbers: **B = 2.0 ± 0.3
 
 **Source sizes, and pairs of components** (`coherence2.py`, `coherence2.json`). One more pass over the catalogue kept each component's identifier, size and rotation measure (246,508 components; the beam is 14″).
 
-- *Sizes.* Sources at 0.5–1 R500 have deconvolved major axes of 4.5″, 7.1″ and 14.5″ at the quartiles (12% unresolved), the same as field sources: 8, 17 and 40 kpc at their clusters. If the polarized emission fills the component, the bound above becomes Λ ≥ 16–18 kpc for the median source. The data do not confirm that it does: the larger half of the sources is not more depolarized than the smaller half (0.98 ± 0.05 against 0.90 ± 0.04 of the field value), so the polarized emission may be more compact than the component.
+- *Sizes.* Sources at 0.5–1 R500 have deconvolved major axes of 4.5″, 7.1″ and 14.5″ at the quartiles (12% unresolved), the same as field sources: 8, 17 and 40 kpc at their clusters. If the polarized emission fills the component, the bound above becomes Λ ≥ 13–15 kpc for the median source. (Corrected 8 December 2026: this line and `coherence2.json` gave 16–18 kpc, computed with the factors `coherence.json` had before the band correction of 22 November. The reproduction (`reproduce.py`) found the stale file, and `coherence2.py` was rerun. The draft already gave 13–15 kpc; nothing else changes.) The data do not confirm that it does: the larger half of the sources is not more depolarized than the smaller half (0.98 ± 0.05 against 0.90 ± 0.04 of the field value), so the polarized emission may be more compact than the component.
 - *Pairs.* 9,649 sources have two components at least 30″ apart, each with its own rotation measure. Their difference cancels the Galactic foreground: away from clusters its noise-removed variance is 12 rad²/m⁴, against 71 for single sight lines.
 
 | range | pairs (expected without members) | separation | variance of the difference | rotated clusters | t |
@@ -222,3 +222,30 @@ Not clipping the tail costs most of the significance: about half in range A, thr
 - `sharma.py`: the frozen rule (`synthetic` tests the code on random ΔRM at the real positions; `run` writes `sharma.json`, about 2 minutes).
 - `sharma_posthoc.py` writes `sharma_posthoc.json`.
 - `sharma_figure.py` makes `figure2.svg`: ξ(R), and the significance of each statistic.
+
+## Reproduce the manuscript in one command
+
+`reproduce.py` (engine `code/reproduce_kit.py`) reproduces the manuscript from the raw catalogues:
+
+1. Checks the seven raw files the analyses read (path, size, SHA-256).
+2. With `--from-raw`, rebuilds the SPICE-RACS cache from the 4.97 GB table and compares it, array by array, with the cache the analyses used.
+3. Reruns the 19 analyses behind the manuscript in their documented order (Entries 176, 178, 179, 180 and 193), after setting the committed result files aside.
+4. Compares every number of each regenerated file with the committed one.
+5. Prints the manuscript's headline numbers, each with the file and key it comes from.
+6. Puts the committed files back.
+
+Run from the repository root:
+
+```
+python3 -I entries/176-cluster-faraday-profile/reproduce.py --from-raw   # about an hour
+python3 -I entries/176-cluster-faraday-profile/reproduce.py --quick      # data checks and the headline table only
+python3 -I entries/176-cluster-faraday-profile/reproduce.py --only 179,180
+```
+
+The report goes to `work/reproduce_report.json`, which is git-ignored.
+
+**First full run, 8 December 2026** (numpy 2.5.4, scipy 1.18.1, astropy 8.0.2; with `--from-raw`; 46 minutes):
+- All seven raw files match their recorded checksums.
+- The SPICE-RACS cache rebuilt from the raw table equals the one the analyses used, array by array.
+- 18 of the 19 result files came back identical, and every headline number matches the draft.
+- `coherence2.json` differed in four values, its size-based bounds on the reversal length. It had been written before the band correction of 22 November, with the factors `coherence.json` then held. The draft already quoted the corrected values (Λ ≥ 13–15 kpc for the median source), but this README said 16–18 kpc. The file has been regenerated and the README corrected.

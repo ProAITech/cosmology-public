@@ -1,0 +1,36 @@
+{
+ "dr20_quasars": 295305,
+ "dr20_within_10arcsec_sources": 2410,
+ "sources_used_before": {
+  "milliquas": 6614,
+  "plus_desi": 8364,
+  "plus_quaia": 13361
+ },
+ "on_unused_sources": 436,
+ "new_and_latitude": 402,
+ "new_sight_lines": 402,
+ "new_after_jun2023": 373,
+ "new_dec_below_minus10": 282,
+ "new_z_quantiles": [
+  0.40964954000000003,
+  0.6532470499999999,
+  0.92987805,
+  1.46316325,
+  1.9781468000000002
+ ],
+ "new_by_program": {
+  "AQMES-Wide": 3,
+  "bhm_csc": 8,
+  "bhm_filler": 39,
+  "bhm_spiders": 336,
+  "eFEDS3": 1,
+  "open_fiber": 15
+ },
+ "new_e_median": 1.406511395688764,
+ "dr20_vs_milliquas": {
+  "n": 1042,
+  "share_dz_lt_0p01": 0.9625719769673704,
+  "share_dz_gt_0p1": 0.028790786948176585
+ },
+ "expected_t_if_union_rate": 0.6943507740443735
+}

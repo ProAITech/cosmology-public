@@ -1,0 +1,54 @@
+{
+ "none": {
+  "outcomes": {
+   "not aligned on the sky": 6
+  },
+  "t_LF_mean": 0.5789462984706204,
+  "t_LF_sd": 0.820772068983329,
+  "t_LL_mean": -0.4279971276806341,
+  "t_FF_mean": 0.44796133520648046,
+  "xi_expected_note": "xi ~ A^2 x field correlation at 0.75-4 deg"
+ },
+ "sky A=0.03": {
+  "outcomes": {
+   "not aligned on the sky": 6
+  },
+  "t_LF_mean": 0.7084983050520526,
+  "t_LF_sd": 1.0671148903883687,
+  "t_LL_mean": 0.8533676945291367,
+  "t_FF_mean": -0.11872271846689324,
+  "xi_expected_note": "xi ~ A^2 x field correlation at 0.75-4 deg"
+ },
+ "sky A=0.06": {
+  "outcomes": {
+   "unresolved (2 <= |t| < 3, or t <= -3)": 2,
+   "not aligned on the sky": 3,
+   "aligned on the sky": 1
+  },
+  "t_LF_mean": 2.090377007325933,
+  "t_LF_sd": 0.797422892071148,
+  "t_LL_mean": 2.4294890228247006,
+  "t_FF_mean": 1.484691972255883,
+  "xi_expected_note": "xi ~ A^2 x field correlation at 0.75-4 deg"
+ },
+ "sky A=0.10": {
+  "outcomes": {
+   "aligned on the sky": 6
+  },
+  "t_LF_mean": 3.906713129671416,
+  "t_LF_sd": 0.7583217437322373,
+  "t_LL_mean": 7.886239196351593,
+  "t_FF_mean": 4.714270222937998,
+  "xi_expected_note": "xi ~ A^2 x field correlation at 0.75-4 deg"
+ },
+ "instrumental A=0.10, separate fields": {
+  "outcomes": {
+   "not aligned on the sky": 6
+  },
+  "t_LF_mean": 0.5885411949913458,
+  "t_LF_sd": 0.7816120786328644,
+  "t_LL_mean": 8.02460712471728,
+  "t_FF_mean": 3.591635985645155,
+  "xi_expected_note": "xi ~ A^2 x field correlation at 0.75-4 deg"
+ }
+}

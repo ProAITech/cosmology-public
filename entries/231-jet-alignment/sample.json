@@ -1,0 +1,45 @@
+{
+ "files": {
+  "lotss": {
+   "path": "data/lotss-dr2/LoTSS_DR2_v110_masked.srl.fits",
+   "bytes": 949599360,
+   "sha256": "f5a9e7e93a35892fe5ab3b3fcfdd6574e1730a35e6ffeaa7dc5691bf7f752eae"
+  },
+  "first": {
+   "path": "data/first-14dec17/first14.tsv",
+   "bytes": 93699562,
+   "sha256": "55a584d97b7a8e07c7ceacb338fbaa7777e733bf2b150c47dc14bb37b18b3e99"
+  }
+ },
+ "lotss": {
+  "rows": 4396228,
+  "selected": 139869,
+  "maj_median": 17.310625442879726
+ },
+ "first": {
+  "rows": 946432,
+  "selected": 91994,
+  "maj_median": 6.34
+ },
+ "pixels": {
+  "lotss": 26919,
+  "first": 40567,
+  "overlap": 14181,
+  "overlap_deg2": 2975.505795684889
+ },
+ "pairs": {
+  "LF": {
+   "pixel_pairs_primary": 3264227,
+   "source_pairs_primary": 41892125.0
+  },
+  "LL": {
+   "pixel_pairs_primary": 5658562,
+   "source_pairs_primary": 162726270.0
+  },
+  "FF": {
+   "pixel_pairs_primary": 7029670,
+   "source_pairs_primary": 36522188.0
+  }
+ },
+ "bearing_east_check_deg": 90.0
+}

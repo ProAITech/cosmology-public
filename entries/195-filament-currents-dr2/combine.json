@@ -1,0 +1,61 @@
+{
+ "response_correction_entry68": 1.0726,
+ "dr1_corrected": {
+  "I17": -1.56,
+  "sd": 1.388,
+  "lim17": 2.776,
+  "step_rf": 0.4586,
+  "share": 0.646,
+  "lim17_ne4e6": 6.94
+ },
+ "dr1_as_published": {
+  "I17": -1.454,
+  "sd": 1.294,
+  "lim17": 2.588,
+  "step_rf": 0.4276,
+  "share": 0.6022,
+  "lim17_ne4e6": 6.47
+ },
+ "dr2": {
+  "I17": 0.218,
+  "sd": 0.28,
+  "lim17": 0.778,
+  "step_rf": 0.1285,
+  "share": 0.181,
+  "lim17_ne4e6": 1.94
+ },
+ "all_lotss_half_lost": {
+  "I17": 0.193,
+  "sd": 0.26,
+  "lim17": 0.712,
+  "step_rf": 0.1176,
+  "share": 0.1656,
+  "lim17_ne4e6": 1.78
+ },
+ "all_lotss_none_lost": {
+  "I17": 0.192,
+  "sd": 0.226,
+  "lim17": 0.644,
+  "step_rf": 0.1065,
+  "share": 0.1499,
+  "lim17_ne4e6": 1.61
+ },
+ "entry69_both_grids_corrected": {
+  "lotss_half": {
+   "I17": 0.037,
+   "sd": 0.693,
+   "lim17": 1.424,
+   "step_rf": 0.2352,
+   "share": 0.3312,
+   "lim17_ne4e6": 3.56
+  },
+  "lotss_none": {
+   "I17": 0.143,
+   "sd": 0.384,
+   "lim17": 0.911,
+   "step_rf": 0.1505,
+   "share": 0.212,
+   "lim17_ne4e6": 2.28
+  }
+ }
+}

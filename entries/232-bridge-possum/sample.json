@@ -1,0 +1,14 @@
+{
+ "n_box": 872,
+ "n_box_hp": 870,
+ "n_ctrl": 18225,
+ "n_ctrl_hp": 18188,
+ "s_LMC_deg": 20.83436792915691,
+ "T_box_sd": 0.4123423891229951,
+ "T_box_hp_sd": 0.15437207896215713,
+ "T_ctrl_hp_sd": 0.02745397270476196,
+ "median_neighbours_box": 73.0,
+ "e_median_box": 1.2091778139884921,
+ "k_claim": -25.449240014511883,
+ "k_claim_note": "Entry 208: -7 rad/m2 over the on-minus-off column difference 0.275e21"
+}

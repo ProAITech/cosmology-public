@@ -1,0 +1,136 @@
+{
+ "config": {
+  "seed": 20261209,
+  "block": 15.0,
+  "min_bq": 20,
+  "nsyn": 6,
+  "wim_amp": 10.0
+ },
+ "n_sources": 82760,
+ "synthetic": {
+  "inject_0": [
+   {
+    "A_clean": -0.00605238470130589,
+    "null_sd_clean": 1.9717935670599307,
+    "t_clean": -0.19424880264219388,
+    "dec_clean": "unresolved",
+    "A_raw": -1.5506510554493842,
+    "null_sd_raw": 1.7759143767768362,
+    "t_raw": -0.9278861180920418,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": -0.7941514096765387,
+    "null_sd_clean": 1.5659919147474914,
+    "t_clean": -0.4844465068664694,
+    "dec_clean": "unresolved",
+    "A_raw": -1.9720196425191945,
+    "null_sd_raw": 1.9885915753009022,
+    "t_raw": -1.066618154131206,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": 0.24277917080759617,
+    "null_sd_clean": 1.314818300173978,
+    "t_clean": 0.47585068906653344,
+    "dec_clean": "unresolved",
+    "A_raw": -0.9342875330106852,
+    "null_sd_raw": 1.0761802130815363,
+    "t_raw": -0.7251528844893825,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": -0.9575011843473746,
+    "null_sd_clean": 0.6599193648416585,
+    "t_clean": -1.2448343796461887,
+    "dec_clean": "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd",
+    "A_raw": -2.1203452711127,
+    "null_sd_raw": 1.5954365313092995,
+    "t_raw": -1.2785133646498867,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": -0.05766965591650303,
+    "null_sd_clean": 1.022707626981914,
+    "t_clean": 0.054743395890562103,
+    "dec_clean": "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd",
+    "A_raw": -1.4653930651992761,
+    "null_sd_raw": 1.5608173907239353,
+    "t_raw": -0.9674516774284524,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": -0.27036279769912086,
+    "null_sd_clean": 0.819337376759259,
+    "t_clean": -0.06898448931172646,
+    "dec_clean": "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd",
+    "A_raw": -1.8960950169979116,
+    "null_sd_raw": 0.8082021474029262,
+    "t_raw": -2.279928848584885,
+    "dec_raw": "unresolved"
+   }
+  ],
+  "inject_2.6": [
+   {
+    "A_clean": 2.4486870294254497,
+    "null_sd_clean": 1.1887315226117245,
+    "t_clean": 1.6669007383494867,
+    "dec_clean": "unresolved",
+    "A_raw": 1.4170722182375568,
+    "null_sd_raw": 1.3749221601215926,
+    "t_raw": 0.8674793315641959,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": 1.568392779518056,
+    "null_sd_clean": 0.7488835123016916,
+    "t_clean": 2.2261287968896353,
+    "dec_clean": "unresolved",
+    "A_raw": 0.07956670876137352,
+    "null_sd_raw": 1.5994009491004844,
+    "t_raw": -0.019140776952434373,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": 3.3387546695423094,
+    "null_sd_clean": 1.165913872107594,
+    "t_clean": 2.7973011676573774,
+    "dec_clean": "unresolved",
+    "A_raw": 1.8393182720421528,
+    "null_sd_raw": 1.7737056808974647,
+    "t_raw": 0.9738430111524573,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": 2.3938658882226793,
+    "null_sd_clean": 0.9846791776060619,
+    "t_clean": 2.518526807155961,
+    "dec_clean": "unresolved",
+    "A_raw": 1.0641095895828052,
+    "null_sd_raw": 1.2526361396589458,
+    "t_raw": 0.7237694756844402,
+    "dec_raw": "unresolved"
+   },
+   {
+    "A_clean": 1.7318748157890633,
+    "null_sd_clean": 1.3992251706692644,
+    "t_clean": 1.4716041272072578,
+    "dec_clean": "unresolved",
+    "A_raw": 0.44687306036296903,
+    "null_sd_raw": 0.7482165519393318,
+    "t_raw": 0.757839955576063,
+    "dec_raw": "no Bennett current: the 2.6e17 A a pinch needs is excluded at 2 sd"
+   },
+   {
+    "A_clean": 1.4880900079610355,
+    "null_sd_clean": 1.2284160212432789,
+    "t_clean": 1.2995038311384572,
+    "dec_clean": "unresolved",
+    "A_raw": 0.054407253438508496,
+    "null_sd_raw": 1.8799830305593843,
+    "t_raw": -0.13801540461214704,
+    "dec_raw": "unresolved"
+   }
+  ]
+ }
+}
