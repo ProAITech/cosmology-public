@@ -192,7 +192,7 @@ def footer(root):
     return f"""<footer class="foot"><div>
 <p><strong>A Pro AI Technology project.</strong> Papers by Tony Tong, who chooses the questions and answers for the results. The work is done with an AI system, Claude, which searches the literature, writes and runs the analysis and drafts the text.</p>
 <p>Found a mistake? Please <a href="{REPO}/issues">open an issue</a>. Follow new papers and versions through the <a href="{root}feed.xml">feed</a>.</p>
-<p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Pro AI Technology. Papers and figures: <a href="{CC}">CC BY-NC-ND 4.0</a>. Code: <a href="{REPO}/blob/main/LICENSE">MITNC-1.0</a>.</p>
+<p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Pro AI Technology, LLC. Papers and figures: <a href="{CC}">CC BY-NC-ND 4.0</a>. Code: <a href="{REPO}/blob/main/LICENSE">MITNC-1.0</a>.</p>
 </div></footer>"""
 
 
@@ -318,7 +318,7 @@ def paper(key, p, md, versions, method, questions):
 <h3>Run it yourself</h3><p><code>{esc(p["rerun"])}</code></p><p>The inputs are public catalogues. <a href="{REPO}/blob/main/DATA.md">DATA.md</a> gives each file’s source, size and checksum.</p>
 <h3>Versions</h3><ul>{"".join(f"<li>Version {n}, {esc(d)}. {esc(t)}</li>" for n, (d, t) in reversed(list(enumerate(versions, 1))))}</ul>
 <h3>Cite this version</h3><p>{esc(cite)}</p><pre id="bib" tabindex="0">{esc(bib)}</pre><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
-<h3>Licence</h3><p>© {year} Pro AI Technology. The text and figures of this paper are under <a href="{CC}">CC BY-NC-ND 4.0</a>: share them with credit, unchanged and not for commercial use. The code has <a href="{REPO}#licence">its own licence</a>.</p>
+<h3>Licence</h3><p>© {year} Pro AI Technology, LLC. The text and figures of this paper are under <a href="{CC}">CC BY-NC-ND 4.0</a>: share them with credit, unchanged and not for commercial use. The code has <a href="{REPO}#licence">its own licence</a>.</p>
 <p>Read the plain-text source <a href="{REPO}/blob/main/papers/{key}/README.md">on GitHub</a>, or <a href="{REPO}/issues">report a mistake</a>.</p></section></article></div></div></main>
 {footer("../../")}
 <script>document.getElementById('copy').addEventListener('click',function(){{var p=document.getElementById('bib'),s=document.getElementById('copied');navigator.clipboard.writeText(p.textContent).then(function(){{s.textContent='Copied'}},function(){{getSelection().selectAllChildren(p);s.textContent='Selected: press Ctrl or Cmd and C'}})}});</script>"""

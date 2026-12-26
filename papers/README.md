@@ -2,7 +2,7 @@
 
 Working papers by Tony Tong (Pro AI Technology), version of 25 December 2026. None has been peer reviewed and none is on arXiv yet. Each states which tests were fixed in advance, which checks came after the result, and what part an AI system played. The code and results behind them are in [`code/`](../code) and [`entries/`](../entries). Corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
-The papers and their figures are © 2026 Pro AI Technology, under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) ([full text](LICENSE)): anyone may share them with credit, unchanged and not for commercial use. The code has [its own licence](../LICENSE).
+The papers and their figures are © 2026 Pro AI Technology, LLC, under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) ([full text](LICENSE)): anyone may share them with credit, unchanged and not for commercial use. The code has [its own licence](../LICENSE).
 
 | Paper | State |
 |---|---|
