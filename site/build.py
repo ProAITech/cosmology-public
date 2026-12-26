@@ -299,19 +299,25 @@ def paper(key, p, md, versions, method, questions):
     cite = f"Tong, T. ({year}). {title}. Working paper, version {v}, {date}. {url}"
     bib = (f"@techreport{{tong{year}{key.replace('-', '')},\n  author      = {{Tong, Tony}},\n  title       = {{{{{title}}}}},\n  institution = {{Pro AI Technology}},\n"
            f"  type        = {{Working paper, version {v}}},\n  year        = {{{year}}},\n  url         = {{{url}}}\n}}")
+    # two dates: when the text was first drafted (papers.json) and when this version was made
+    dates, first = f'<span class="nb">{esc(date)}</span>', ""
+    if p.get("drafted"):
+        iso(p["drafted"])  # stops the build on a mistyped date
+        dates = f'First drafted <span class="nb">{esc(p["drafted"])}</span>, updated {dates}'
+        first = f'<li>First draft, {esc(p["drafted"])}.</li>'
     tests = "".join(f'<tr><td>{esc(n)}</td><td>{esc(q)}</td><td>{esc(o)}</td><td><a href="{REPO}/{"blob" if pathlib.Path(c).suffix else "tree"}/main/{esc(c)}">code</a></td></tr>' for n, q, o, c in p["tests"])
     contents = "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for lv, t, i in toc if lv == 2)
     meta = (f'<meta name="citation_title" content="{esc(title)}">\n<meta name="citation_author" content="Tong, Tony">\n<meta name="citation_publication_date" content="{iso(date).replace("-", "/")}">\n'
             f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
-<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}, <span class="nb">{esc(date)}</span></p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
+<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}<br>{dates}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
 <div class="sheet"><div class="wrap cols"><nav class="contents" aria-label="Contents"><h2>In this paper</h2><ol>{contents}<li><a href="#record">Tests, code and citation</a></li></ol></nav>
 <article class="text">{body}
 <section id="record" class="record"><h2>Tests, code and citation</h2>
 <h3>Tests behind this paper</h3><div class="table"><table><thead><tr><th>Entry</th><th>Question</th><th>Outcome</th><th></th></tr></thead><tbody>{tests}</tbody></table></div>
 <h3>Run it yourself</h3><p><code>{esc(p["rerun"])}</code></p><p>The inputs are public catalogues. <a href="{REPO}/blob/main/DATA.md">DATA.md</a> gives each file’s source, size and checksum.</p>
-<h3>Versions</h3><ul>{"".join(f"<li>Version {n}, {esc(d)}. {esc(t)}</li>" for n, (d, t) in reversed(list(enumerate(versions, 1))))}</ul>
+<h3>Versions</h3><ul>{"".join(f"<li>Version {n}, {esc(d)}. {esc(t)}</li>" for n, (d, t) in reversed(list(enumerate(versions, 1))))}{first}</ul>
 <h3>Cite this version</h3><p>{esc(cite)}</p><pre id="bib" tabindex="0">{esc(bib)}</pre><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
 <h3>Licence</h3><p>© {year} Pro AI Technology, LLC. The text and figures of this paper are under <a href="{CC}">CC BY-NC-ND 4.0</a>: share them with credit, unchanged and not for commercial use. The code has <a href="{REPO}#licence">its own licence</a>.</p>
 <p>Read the plain-text source <a href="{REPO}/blob/main/papers/{key}/README.md">on GitHub</a>, or <a href="{REPO}/issues">report a mistake</a>.</p></section></article></div></div></main>

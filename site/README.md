@@ -19,7 +19,7 @@ If a word is mistyped the build stops with a message under the Actions tab, and 
 ## Adding or updating a paper
 
 1. Put its text in `papers/<key>/README.md` with its figures beside it.
-2. Give it a record in [`papers.json`](papers.json): question, answer, finding, tests, how to rerun it. When a paper goes on arXiv add `"arxiv": "2601.01234"`; when a journal accepts it add `"journal": "name, volume, page"`.
+2. Give it a record in [`papers.json`](papers.json): question, answer, finding, tests, how to rerun it, and `drafted`, the date of its first draft. When a paper goes on arXiv add `"arxiv": "2601.01234"`; when a journal accepts it add `"journal": "name, volume, page"`.
 3. For a new version, add a line under `versions`, for example `"giant-arc": [["25 December 2026", "First public version."], ["3 January 2027", "What changed."]]`.
 4. Add the key to `control.json`.
 
