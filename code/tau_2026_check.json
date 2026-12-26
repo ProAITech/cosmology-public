@@ -1,0 +1,30 @@
+{
+ "CLASS x Planck": {
+  "sigma below 0.09": 2.06,
+  "sigma below 0.11": 3.17
+ },
+ "astrophysical, no low-l polarization": {
+  "sigma below 0.09": 2.09,
+  "sigma below 0.11": 3.91
+ },
+ "early tau needed (z > 15)": {
+  "0.09": [
+   0.04,
+   0.043
+  ],
+  "0.11": [
+   0.06,
+   0.063
+  ]
+ },
+ "times Planck cap": {
+  "0.09": [
+   2.0,
+   2.1
+  ],
+  "0.11": [
+   3.0,
+   3.1
+  ]
+ }
+}

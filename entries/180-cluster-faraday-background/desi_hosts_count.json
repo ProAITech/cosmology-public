@@ -1,0 +1,82 @@
+{
+ "config": {
+  "match_arcsec": 5.0,
+  "dz_behind": 0.1,
+  "dz_front": 0.1,
+  "dz_member": 0.02,
+  "nrot": 100,
+  "seed": 20261241
+ },
+ "sources": 92169,
+ "galaxies": 6096492,
+ "3arcsec": {
+  "identified": 1282,
+  "lrg": 773,
+  "median_z": 0.5638925938954296,
+  "behind": {
+   "x_lt_1": 3,
+   "x_1_2": 10,
+   "rotated_x_lt_1": 5.9
+  },
+  "front": {
+   "x_lt_1": 0,
+   "x_1_2": 1,
+   "rotated_x_lt_1": 0.47
+  },
+  "member": {
+   "x_lt_1": 1,
+   "x_1_2": 1,
+   "rotated_x_lt_1": 0.31
+  },
+  "inside_R500_identified": 5,
+  "median_cluster_z_inside": 0.0843
+ },
+ "5arcsec": {
+  "identified": 1827,
+  "lrg": 1091,
+  "median_z": 0.5507027696155513,
+  "behind": {
+   "x_lt_1": 4,
+   "x_1_2": 18,
+   "rotated_x_lt_1": 8.44
+  },
+  "front": {
+   "x_lt_1": 0,
+   "x_1_2": 1,
+   "rotated_x_lt_1": 0.64
+  },
+  "member": {
+   "x_lt_1": 1,
+   "x_1_2": 2,
+   "rotated_x_lt_1": 0.37
+  },
+  "inside_R500_identified": 6,
+  "median_cluster_z_inside": 0.11365
+ },
+ "10arcsec": {
+  "identified": 2966,
+  "lrg": 1752,
+  "median_z": 0.5485309136966887,
+  "behind": {
+   "x_lt_1": 6,
+   "x_1_2": 27,
+   "rotated_x_lt_1": 13.83
+  },
+  "front": {
+   "x_lt_1": 0,
+   "x_1_2": 3,
+   "rotated_x_lt_1": 1.1
+  },
+  "member": {
+   "x_lt_1": 2,
+   "x_1_2": 3,
+   "rotated_x_lt_1": 0.57
+  },
+  "inside_R500_identified": 11,
+  "median_cluster_z_inside": 0.143
+ },
+ "chance_3arcsec": 63,
+ "chance_5arcsec": 178,
+ "chance_10arcsec": 609,
+ "seconds": 138
+}

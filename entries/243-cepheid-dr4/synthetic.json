@@ -1,0 +1,29 @@
+{
+ "truth H0 = 73.0": {
+  "M_true": -5.914000000000159,
+  "M4_mean": -5.908487500000162,
+  "M4_sd": 0.01949518770747229,
+  "M4_err_mean": 0.019548124999989164,
+  "dM_sd": 0.011308784679944978,
+  "dM_mean": 0.013396249999992576,
+  "n_sigma_median": 3.9740379726865043,
+  "verdicts": {
+   "the DR4 anchor keeps the tension": 0.9825,
+   "the DR4 anchor weakens the tension": 0.0175
+  }
+ },
+ "truth H0 = 67.4 (Planck)": {
+  "M_true": -6.087314817925839,
+  "M4_mean": -6.082001250000065,
+  "M4_sd": 0.020400842468806003,
+  "M4_err_mean": 0.020211874999988798,
+  "dM_sd": 0.012582310933899405,
+  "dM_mean": 0.012271249999993199,
+  "n_sigma_median": 0.09352281745560553,
+  "verdicts": {
+   "the DR4 anchor removes the tension": 0.9975,
+   "the DR4 anchor weakens the tension": 0.0025
+  }
+ },
+ "nsim": 400
+}

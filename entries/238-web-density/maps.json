@@ -1,0 +1,9 @@
+{
+ "NGC_dat_rows": 1737500,
+ "NGC_ran_rows": 7878497,
+ "SGC_dat_rows": 615417,
+ "SGC_ran_rows": 3229370,
+ "full_pixel_random": 56.76913861299715,
+ "pixels_with_randoms": 190272,
+ "area_deg2": 9980.880028851196
+}

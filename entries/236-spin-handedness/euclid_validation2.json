@@ -1,0 +1,14 @@
+{
+ "tiles": 120,
+ "clear": 68,
+ "clear_wrong": 0,
+ "eps_clear": 0.0,
+ "lean": 30,
+ "lean_wrong": 2,
+ "unclear": 22,
+ "called": 75,
+ "k_with_my_readings": 0.7333333333333333,
+ "k_with_votes": 0.7333333333333333,
+ "bias": 0.0,
+ "passed": false
+}

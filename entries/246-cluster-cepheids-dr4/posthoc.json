@@ -1,0 +1,43 @@
+{
+ "dr4": {
+  "n": 15,
+  "mean_uas": -5.296137051927162,
+  "err_uas": 3.1940927799166183,
+  "chi2_formal": 24.859230354899346,
+  "dof": 14,
+  "cepheid_error_scale_for_chi2_eq_dof": 1.4954065313805853,
+  "worst": "V340-NOR",
+  "worst_z": 3.549061940511059
+ },
+ "dr4_without_V340_Nor": {
+  "n": 14,
+  "mean_uas": -3.0893564718534563,
+  "err_uas": 3.2642868526352125,
+  "chi2_formal": 14.1170040888322,
+  "dof": 13,
+  "cepheid_error_scale_for_chi2_eq_dof": 1.0751937647350331,
+  "worst": "WX-PUP",
+  "worst_z": 2.4809314049238904
+ },
+ "dr3": {
+  "n": 16,
+  "mean_uas": 2.022147163768755,
+  "err_uas": 5.073092566156588,
+  "chi2_formal": 42.94495077815608,
+  "dof": 15,
+  "cepheid_error_scale_for_chi2_eq_dof": 1.787974127305951,
+  "worst": "V-CEN",
+  "worst_z": 3.3506232204843696
+ },
+ "dr3_without_V340_Nor": {
+  "n": 15,
+  "mean_uas": 2.8691094645507516,
+  "err_uas": 5.17146462143438,
+  "chi2_formal": 42.23314219029795,
+  "dof": 14,
+  "cepheid_error_scale_for_chi2_eq_dof": 1.8396086287032865,
+  "worst": "V-CEN",
+  "worst_z": 3.3506232204843696
+ },
+ "note": "Entry 243 inferred, after its result, DR4 errors 1.75-2.15 times formal for its field Cepheids from the PL fit"
+}

@@ -1,0 +1,67 @@
+{
+ "clusters": {
+  "n_e_0p75R500": 0.000163850622406639,
+  "n_mean_z": 4.781165503789401e-07,
+  "density_ratio": 342.70016856094225,
+  "compression_factor": 48.971440462982216,
+  "B_compressed_G": [
+   4.1082192579551074e-10,
+   8.216438515910215e-10
+  ],
+  "B_measured_uG": {
+   "central": 2.02e-06,
+   "lo68": 1.7e-06,
+   "hi68": 2.35e-06,
+   "lam_lo": 6e-07,
+   "lam_hi": 2.4e-06
+  },
+  "amplification_beyond_compression": {
+   "central": [
+    2458.4861142555815,
+    4916.972228511163
+   ],
+   "range": [
+    730.2434002739351,
+    5841.947202191481
+   ]
+  },
+  "comoving_B0_needed_by_compression_alone_G": {
+   "central": 2.4584861142555814e-08,
+   "lam_lo": 7.30243400273935e-09
+  },
+  "times_above_CMB_limits": {
+   "central_vs_scale_invariant": 523.0821519692727,
+   "lam_lo_vs_scale_invariant": 155.37093622849682
+  }
+ },
+ "voids": {
+  "B_void_G": {
+   "lo": 1.7099759466766971e-12,
+   "hi": 1e-11
+  },
+  "halo_measured_G": {
+   "best": 2.8e-16,
+   "lo99": 9e-17,
+   "hi99": 8.9e-16
+  },
+  "halo_read_for_small_coherence_G": {
+   "best_max": 1.608477541030648e-14,
+   "hi99_max": 5.112660755418846e-14,
+   "hi99_min": 8.9e-16
+  },
+  "sqrt_De_over_lambda_max": 57.445626465380286,
+  "conflict_factor_most_forgiving": 33.445910622258964,
+  "conflict_factor_typical": 1662.7291924263973,
+  "isotropic_above_G": 1e-12
+ },
+ "faraday_growth": {
+  "needed_G": [
+   1.8e-10,
+   5.9e-10
+  ],
+  "variance_share_of_growth": {
+   "max": 0.0030864197530864196,
+   "min": 7.181844297615624e-05
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "mean_chord_Mpc_h": 26.365703859045862,
+ "share_of_slab": 0.03892191298943883,
+ "variance_removed_at_1+delta_0.2": {
+  "share": 0.03736503646986128,
+  "rad2m4_if_all_25_inside": 0.9341259117465319
+ },
+ "variance_removed_at_1+delta_0.3": {
+  "share": 0.035418940820389336,
+  "rad2m4_if_all_25_inside": 0.8854735205097334
+ },
+ "observed": {
+  "deficit": 6.3,
+  "sd": 2.7,
+  "max_void_share": 0.14827395424548126,
+  "sigma_beyond_void_max": 1.9873607734272103
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "sight_lines": 16674,
+ "with_z": 6277,
+ "quasars": 512,
+ "spec_hosts": 145,
+ "phot_hosts": 5620,
+ "0-1": {
+  "all": 329,
+  "with_z": 113,
+  "background": 47,
+  "background_quasars": 2
+ },
+ "1-2": {
+  "all": 640,
+  "with_z": 235,
+  "background": 177,
+  "background_quasars": 16
+ },
+ "2-4": {
+  "all": 2215,
+  "with_z": 842,
+  "background": 710,
+  "background_quasars": 51
+ }
+}

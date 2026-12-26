@@ -1,0 +1,20 @@
+background A: n 47 V 116.5 null 50.7 +- 22.7 t +2.90
+background B: n 177 V 51.1 null 50.3 +- 10.8 t +0.07
+background C: n 710 V 54.3 null 49.9 +- 5.2 t +0.85
+decision {"A": "unresolved (2 <= t < 3)", "B": "no excess at 1 to 2 R500 (|t| < 2)", "C": "no excess at 2 to 4 R500 (|t| < 2)"}
+background rotation null x 0-1: n 47 (rotated 33), V 116.5, null 56.8 +- 38.5, t +1.55, excess +59.7
+background rotation null x 1-2: n 177 (rotated 94), V 51.1, null 54.1 +- 20.2, t -0.15, excess -3.0
+background rotation null x 2-4: n 710 (rotated 343), V 54.3, null 53.7 +- 10.9, t +0.06, excess +0.6
+quasars A: n 2 V nan null nan +- nan t +nan
+quasars B: n 16 V nan null nan +- nan t +nan
+quasars C: n 51 V 74.3 null 46.8 +- 19.3 t +1.42
+hosts A: n 45 V 116.5 null 51.2 +- 23.1 t +2.82
+hosts B: n 161 V 43.3 null 50.0 +- 11.3 t -0.60
+hosts C: n 659 V 52.7 null 50.3 +- 5.5 t +0.43
+plain A: n 56 V 135.9 null 51.4 +- 21.1 t +4.01
+plain B: n 187 V 46.8 null 51.0 +- 10.7 t -0.39
+plain C: n 743 V 53.8 null 49.7 +- 5.0 t +0.81
+members A: n 52 V 514.9 null 52.3 +- 22.1 t +20.95
+members B: n 34 V 71.9 null 51.0 +- 25.0 t +0.84
+members C: n 62 V 30.8 null 51.3 +- 19.1 t -1.07
+written results.json 35 s

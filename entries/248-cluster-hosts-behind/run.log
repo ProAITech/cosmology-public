@@ -1,0 +1,16 @@
+sample {"sources": 92169, "with_host": 16334, "spectroscopic": 2091, "lotss": 3724, "legacy": 12610, "clusters": {"erass1": 9050, "other_half": 1101, "total": 10151}}
+background hosts x 0-1: n 68 (rotated 80), V 123.4, null 72.7 +- 24.2, t +2.10, excess +50.7
+background hosts x 1-2: n 264 (rotated 230), V 78.5, null 69.6 +- 13.6, t +0.66, excess +9.0
+background hosts x 2-4: n 953 (rotated 828), V 85.9, null 69.1 +- 7.5, t +2.23, excess +16.8
+decision {"A": "unresolved inside R500 (2 <= t < 3)", "B": "no excess at 1 to 2 R500 (|t| < 2)", "C": "unresolved at 2 to 4 R500"}
+plain margin x 0-1: n 72 (rotated 85), V 126.4, null 69.2 +- 23.3, t +2.46, excess +57.2
+plain margin x 1-2: n 281 (rotated 244), V 85.3, null 70.7 +- 13.6, t +1.08, excess +14.6
+plain margin x 2-4: n 1020 (rotated 877), V 84.9, null 69.5 +- 6.9, t +2.24, excess +15.5
+spectroscopic hosts x 0-1: n 3 (rotated 8), V nan, null 78.3 +- 48.7, t +nan, excess +nan
+spectroscopic hosts x 1-2: n 18 (rotated 24), V 29.4, null 54.7 +- 32.9, t -0.77, excess -25.3
+spectroscopic hosts x 2-4: n 66 (rotated 88), V 44.7, null 48.7 +- 15.0, t -0.27, excess -4.1
+members inside R500: {"n": 45, "V": 433.27289863255913, "null_mean": NaN, "null_sd": NaN, "t": NaN, "excess_variance": NaN}
+hosts + Entry 180 quasars x 0-1: n 142 (rotated 144), V 168.4, null 75.4 +- 18.5, t +5.03, excess +93.0
+hosts + Entry 180 quasars x 1-2: n 435 (rotated 412), V 80.2, null 74.2 +- 10.0, t +0.60, excess +6.0
+hosts + Entry 180 quasars x 2-4: n 1641 (rotated 1495), V 80.8, null 73.9 +- 6.1, t +1.14, excess +6.9
+written results.json 887 s

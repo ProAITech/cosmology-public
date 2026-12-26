@@ -1,0 +1,101 @@
+{
+ "global_share": {
+  "1-3": [
+   716167,
+   15,
+   2.0944835492280433e-05
+  ],
+  "3-10": [
+   244535,
+   82,
+   0.00033533032081297157
+  ],
+  "10-30": [
+   90149,
+   288,
+   0.0031947109784911647
+  ],
+  "30-100": [
+   44449,
+   575,
+   0.012936174042160678
+  ],
+  "100-300": [
+   16330,
+   488,
+   0.029883649724433557
+  ],
+  "300-1000000.0": [
+   7222,
+   352,
+   0.048739961229576294
+  ]
+ },
+ "rm_rows": 2461,
+ "matched": 1800,
+ "vac_rows": 4167359,
+ "with_good_z": 2013052,
+ "clusters_with_vac_source_inside": 744,
+ "ranges": {
+  "0-1": {
+   "all": {
+    "n": 5064,
+    "expected_polarized": 11.009877747272288,
+    "sigma_full_deficit": 3.318113582635816,
+    "sigma_half_deficit": 1.659056791317908
+   },
+   "behind": {
+    "n": 1146,
+    "expected_polarized": 2.064827960184542,
+    "sigma_full_deficit": 1.4369509247655403,
+    "sigma_half_deficit": 0.7184754623827702
+   },
+   "behind_peak_ge_30": {
+    "n": 82,
+    "expected_polarized": 1.6503422954145426,
+    "sigma_full_deficit": 1.284656489266505,
+    "sigma_half_deficit": 0.6423282446332526
+   }
+  },
+  "1-2": {
+   "all": {
+    "n": 10226,
+    "expected_polarized": 15.870162180890297,
+    "sigma_full_deficit": 3.983737212830472,
+    "sigma_half_deficit": 1.991868606415236
+   },
+   "behind": {
+    "n": 3246,
+    "expected_polarized": 5.582288088899339,
+    "sigma_full_deficit": 2.3626866252000793,
+    "sigma_half_deficit": 1.1813433126000397
+   },
+   "behind_peak_ge_30": {
+    "n": 208,
+    "expected_polarized": 4.376623730053028,
+    "sigma_full_deficit": 2.0920381760505777,
+    "sigma_half_deficit": 1.0460190880252889
+   }
+  },
+  "2-4": {
+   "all": {
+    "n": 37364,
+    "expected_polarized": 58.722895332892634,
+    "sigma_full_deficit": 7.663086540871937,
+    "sigma_half_deficit": 3.8315432704359687
+   },
+   "behind": {
+    "n": 12346,
+    "expected_polarized": 22.717657214114304,
+    "sigma_full_deficit": 4.766304356009413,
+    "sigma_half_deficit": 2.3831521780047065
+   },
+   "behind_peak_ge_30": {
+    "n": 830,
+    "expected_polarized": 18.217463463204115,
+    "sigma_full_deficit": 4.268192060252692,
+    "sigma_half_deficit": 2.134096030126346
+   }
+  }
+ }
+}

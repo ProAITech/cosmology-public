@@ -1,0 +1,8 @@
+members {"n": 45, "V": 433.27289863255913, "pooled_rotations": 200, "pooled_n": 1136, "null_mean": 75.7496652114242, "null_sd": 33.88820024561216, "t": 10.55008028841623, "excess_variance": 357.52323342113493}
+compact x 0-1: n 40 (rotated 42), V 157.0, null 88.4 +- 42.5, t +1.61, excess +68.5
+compact x 1-2: n 150 (rotated 121), V 110.3, null 86.1 +- 24.6, t +0.98, excess +24.2
+compact x 2-4: n 528 (rotated 435), V 114.1, null 84.5 +- 12.4, t +2.39, excess +29.6
+extended x 0-1: n 28 (rotated 39), V 82.9, null 60.9 +- 29.0, t +0.76, excess +22.1
+extended x 1-2: n 114 (rotated 108), V 40.8, null 57.8 +- 16.3, t -1.04, excess -16.9
+extended x 2-4: n 425 (rotated 397), V 68.1, null 56.8 +- 8.9, t +1.28, excess +11.4
+{"difference": 86.18317850496226, "sd": 37.472357479994564, "sigma": 2.2999134375512145} written posthoc.json

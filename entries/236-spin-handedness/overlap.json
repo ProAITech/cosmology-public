@@ -1,0 +1,10 @@
+{
+ "galaxies_with_both_images": 4448,
+ "called_in_both": 2752,
+ "agreement": 0.998546511627907,
+ "k_from_agreement": 0.9985454537755475,
+ "k_rule": 0.78,
+ "north_minus_south_clockwise": -0.002922661870503597,
+ "its_sd": 0.0022980698524847905,
+ "score_correlation": 0.9742660571968853
+}

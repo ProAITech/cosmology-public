@@ -1,0 +1,30 @@
+{
+ "counts": {
+  "spice_sources": 134400,
+  "lotss_usable": 2013031,
+  "matched": 5221,
+  "dropped_union_catalogue_quasar": 1467,
+  "dropped_latitude": 30,
+  "dropped_neighbours": 0,
+  "near_cluster": 52,
+  "kept_primary": 3672
+ },
+ "beta": 0.9795679982491543,
+ "beta_n": 411252,
+ "n_primary": 3672,
+ "spec_share": 0.3730936819172113,
+ "z_quantiles": [
+  0.188,
+  0.463,
+  0.739,
+  0.974,
+  1.211
+ ],
+ "sd_log1pz": 0.08689077103720311,
+ "e_median": 1.7671439893067464,
+ "dec_range": [
+  16.232696045207337,
+  48.98848989645331
+ ],
+ "note": "positions, errors and redshifts only; no rotation measure set beside a redshift"
+}

@@ -1,0 +1,48 @@
+{
+ "HugeLQG": {
+  "footprint_deg2": 103.4429417722763,
+  "pixels": 493,
+  "pixels_with_desi_sightlines": 353,
+  "sightlines": 4749,
+  "mean_depth_Mpc": 250.04725869520308,
+  "slice_depth_Mpc": 533.1054954449792,
+  "f_depth": 0.4690389816493835,
+  "predicted_E": {
+   "dq_0.4": [
+    0.11256935559585204,
+    0.1594732537607904
+   ],
+   "dq_1.12": [
+    0.31519419566838575,
+    0.44652511053021315
+   ]
+  },
+  "expected_slice_absorbers_for_dNdz": [
+   237,
+   355
+  ]
+ },
+ "CCLQG": {
+  "footprint_deg2": 36.71909697798855,
+  "pixels": 175,
+  "pixels_with_desi_sightlines": 172,
+  "sightlines": 4782,
+  "mean_depth_Mpc": 222.52172118622073,
+  "slice_depth_Mpc": 533.1054954449792,
+  "f_depth": 0.41740654164610236,
+  "predicted_E": {
+   "dq_0.4": [
+    0.10017756999506455,
+    0.14191822415967478
+   ],
+   "dq_1.12": [
+    0.2804971959861808,
+    0.3973710276470894
+   ]
+  },
+  "expected_slice_absorbers_for_dNdz": [
+   238,
+   357
+  ]
+ }
+}

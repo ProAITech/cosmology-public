@@ -1,0 +1,89 @@
+{
+ "0.0": [
+  {
+   "Delta": -0.011020506734170432,
+   "null_mean": -0.0034231448045925076,
+   "null_sd": 0.01030268159042975,
+   "t": -0.7374159691235319,
+   "rho": -0.00421821685815303,
+   "rho_upper95": 0.0051916237504103565,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  },
+  {
+   "Delta": -0.00308506934336239,
+   "null_mean": -0.0028452329936995238,
+   "null_sd": 0.012681569691912536,
+   "t": -0.018912197424252448,
+   "rho": -0.00013316224009377836,
+   "rho_upper95": 0.011449409580638153,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  },
+  {
+   "Delta": -0.01955620821124071,
+   "null_mean": -0.002558563550798117,
+   "null_sd": 0.011466391510633257,
+   "t": -1.4823883036507153,
+   "rho": -0.009437453674075141,
+   "rho_upper95": 0.00103524855625193,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  }
+ ],
+ "0.1": [
+  {
+   "Delta": 0.18932306440118207,
+   "null_mean": 7.14015570256632e-05,
+   "null_sd": 0.01010636923681625,
+   "t": 18.725979469930316,
+   "rho": 0.10507654657530106,
+   "rho_upper95": 0.11430708746070199,
+   "decision": "overdense beyond the standard model, weaker than SDSS shows"
+  },
+  {
+   "Delta": 0.19239867506394548,
+   "null_mean": 0.004826300786026129,
+   "null_sd": 0.010206805957504101,
+   "t": 18.377186267562486,
+   "rho": 0.10414416986277049,
+   "rho_upper95": 0.11346644351935571,
+   "decision": "overdense beyond the standard model, weaker than SDSS shows"
+  },
+  {
+   "Delta": 0.16416588261219078,
+   "null_mean": 0.0018058262757635428,
+   "null_sd": 0.009722089977364727,
+   "t": 16.70011866938477,
+   "rho": 0.09014575494457738,
+   "rho_upper95": 0.09902531860634223,
+   "decision": "overdense beyond the standard model, weaker than SDSS shows"
+  }
+ ],
+ "0.5": [
+  {
+   "Delta": 0.9242769727395981,
+   "null_mean": 0.012515884122384194,
+   "null_sd": 0.013292981536185092,
+   "t": 68.58966035086189,
+   "rho": 0.5062291398333786,
+   "rho_upper95": 0.5183701379191847,
+   "decision": "real structures at the SDSS contrast"
+  },
+  {
+   "Delta": 0.8995138635981339,
+   "null_mean": 0.014840139248454605,
+   "null_sd": 0.014186954485468964,
+   "t": 62.35825492044888,
+   "rho": 0.49118965933273145,
+   "rho_upper95": 0.504147157752678,
+   "decision": "overdense beyond the standard model, weaker than SDSS shows"
+  },
+  {
+   "Delta": 0.9262766473749346,
+   "null_mean": 0.012235673869084624,
+   "null_sd": 0.01552682455149087,
+   "t": 58.8685065948069,
+   "rho": 0.5074949803923827,
+   "rho_upper95": 0.5216762343605124,
+   "decision": "real structures at the SDSS contrast"
+  }
+ ]
+}

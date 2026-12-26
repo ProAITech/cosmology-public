@@ -1,0 +1,133 @@
+0 73 0.57 300 19
+10 37 0.0 0 65
+20 31 0.26 0 127
+30 27 0.0 0 187
+40 26 1.0 300 226
+50 24 0.0 0 268
+60 23 1.0 300 302
+70 21 1.0 300 340
+80 20 0.03 0 369
+{
+ "rule": "Workbench section 240 (lqgdesi), frozen before any DESI quasar was counted in a group volume",
+ "config": {
+  "nside": 64,
+  "cov_desi": 0.3,
+  "cov_dr7": 0.8,
+  "nmc": 2000,
+  "nplace": 300,
+  "seed": 20261240,
+  "zmin": 0.8,
+  "zmax": 2.1,
+  "match_arcsec": 2.0,
+  "dr7_area_deg2": 9380.0
+ },
+ "desi_removed": 11633,
+ "alpha": 0.06511411524267553,
+ "stack": {
+  "groups": 57,
+  "N": 9774.738570183215,
+  "E": 9443.565558215041,
+  "Delta": 0.0350686411744221,
+  "null_mean": -0.00693935613101505,
+  "null_sd": 0.01384989091980532,
+  "t": 3.033092285612574,
+  "delta_sdss": 1.8010837719008292,
+  "rho": 0.02332373316600522,
+  "rho_upper95": 0.03597337829552351,
+  "rho_lower95": 0.010674088036486933,
+  "Delta_LCDM": 0.048390673784670664,
+  "rho_LCDM": 0.026867530838723883,
+  "t_beyond_2LCDM": -3.954785678895014,
+  "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+ },
+ "key": {
+  "HugeLQG": {
+   "groups": 1,
+   "N": 411.4938168124288,
+   "E": 424.975704389551,
+   "Delta": -0.0317239019498492,
+   "null_mean": -0.012867216082643787,
+   "null_sd": 0.06017739054412143,
+   "t": -0.3133516707305526,
+   "delta_sdss": 1.0898874734956747,
+   "rho": -0.017301497930538645,
+   "rho_upper95": 0.07352605064892725,
+   "rho_lower95": -0.10812904651000456,
+   "Delta_LCDM": 0.03105092448747626,
+   "rho_LCDM": 0.028490027863045705,
+   "t_beyond_2LCDM": -1.3453314294643597,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  },
+  "CCLQG": {
+   "groups": 1,
+   "N": 341.8930914650683,
+   "E": 354.4125935234668,
+   "Delta": -0.035324653489124724,
+   "null_mean": -0.0018778091045749067,
+   "null_sd": 0.09655097986584145,
+   "t": -0.34641641577355864,
+   "delta_sdss": 1.3708799644160714,
+   "rho": -0.024398083897007393,
+   "rho_upper95": 0.09145915087333338,
+   "rho_lower95": -0.14025531866734817,
+   "Delta_LCDM": 0.038809105213429534,
+   "rho_LCDM": 0.028309630471520048,
+   "t_beyond_2LCDM": -1.1503255064395501,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  },
+  "U1.11": {
+   "groups": 1,
+   "N": 506.412619967843,
+   "E": 457.1635985826999,
+   "Delta": 0.10772734648564564,
+   "null_mean": -0.006646831106308133,
+   "null_sd": 0.09302565785298127,
+   "t": 1.229490661304561,
+   "delta_sdss": 1.2579234675824984,
+   "rho": 0.0909230017083315,
+   "rho_upper95": 0.21257365145910273,
+   "rho_lower95": -0.030727648042439777,
+   "Delta_LCDM": 0.032651542079964055,
+   "rho_LCDM": 0.02595670000712716,
+   "t_beyond_2LCDM": 0.5275006333153606,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  }
+ },
+ "reported": {
+  "large_ge30": {
+   "groups": 17,
+   "N": 3926.905424496527,
+   "E": 3900.1131372476157,
+   "Delta": 0.006869617958780383,
+   "null_mean": -0.008026769158386337,
+   "null_sd": 0.02062073062839445,
+   "t": 0.7223986087405947,
+   "delta_sdss": 1.4959527468228795,
+   "rho": 0.009957792549800672,
+   "rho_upper95": 0.03263304212285762,
+   "rho_lower95": -0.012717457023256282,
+   "Delta_LCDM": 0.04138216423595852,
+   "rho_LCDM": 0.027662748254479567,
+   "t_beyond_2LCDM": -3.2912481413872476,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  },
+  "small_20_29": {
+   "groups": 40,
+   "N": 5847.833145686689,
+   "E": 5543.452420967425,
+   "Delta": 0.05490815138378058,
+   "null_mean": -0.005714768944173652,
+   "null_sd": 0.020777600195288303,
+   "t": 2.917705594397835,
+   "delta_sdss": 2.0858652296067546,
+   "rho": 0.029063680369888226,
+   "rho_upper95": 0.045449759315023625,
+   "rho_lower95": 0.012677601424752825,
+   "Delta_LCDM": 0.05493177711927344,
+   "rho_LCDM": 0.026335247522022147,
+   "t_beyond_2LCDM": -2.3698903361206676,
+   "decision": "as the standard model expects: the SDSS contrast is mostly sampling noise"
+  }
+ },
+ "seconds": 394.7
+}

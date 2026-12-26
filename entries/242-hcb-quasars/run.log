@@ -1,0 +1,3 @@
+22.3 {"circles": 205, "max_Delta": 0.0173, "at_ra": 149.0625, "at_dec": 19.4712, "at_b": 49.2571, "delta_H_at_max": 0.0051, "delta_L_at_max": -0.0121, "mean_Delta": 0.0016, "sd_Delta": 0.0054, "max_delta_H": 0.0098, "min_Delta": -0.0099, "control_max": 0.0264, "control_sd": 0.0117}
+34.4 {"circles": 76, "max_Delta": 0.0056, "at_ra": 149.0625, "at_dec": 19.4712, "at_b": 49.2571, "delta_H_at_max": 0.0038, "delta_L_at_max": -0.0017, "mean_Delta": 0.0013, "sd_Delta": 0.0023, "max_delta_H": 0.0038, "min_Delta": -0.0037, "control_max": 0.0103, "control_sd": 0.0044}
+excluded as a matter overdensity: no circle of either radius exceeds +0.10

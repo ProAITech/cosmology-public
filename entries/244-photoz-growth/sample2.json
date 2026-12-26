@@ -1,0 +1,32 @@
+{
+ "spice_sources": 134400,
+ "lotss_usable": 2013031,
+ "matched": 5221,
+ "dropped_union_catalogue_quasar": 1467,
+ "dropped_latitude": 30,
+ "dropped_neighbours": 0,
+ "near_cluster": 459,
+ "kept_primary": 3672,
+ "ls_hosts": 13185,
+ "combined": 16334,
+ "kept_cuts": 16334,
+ "primary": 15875,
+ "beta": 0.9893580532319789,
+ "beta_ls": 0.989416006519197,
+ "beta_ls_n": 813,
+ "beta_lotss": 0.9795679982491543,
+ "f_spec": 0.1294488188976378,
+ "f_lotss_phot": 0.14500787401574802,
+ "f_ls_phot": 0.7255433070866142,
+ "z_quantiles": [
+  0.174,
+  0.474,
+  0.748,
+  0.981,
+  1.22
+ ],
+ "sd_log1pz": 0.08606859991353218,
+ "e_median": 2.026947643259286,
+ "n_dec_ge_35": 1437,
+ "note": "positions, errors and redshifts only; no rotation measure set beside a redshift"
+}

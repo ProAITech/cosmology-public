@@ -1,0 +1,37 @@
+{
+ "n_used": 61,
+ "missing": [
+  "AP-PUP",
+  "AP-SGR",
+  "R-MUS",
+  "RV-SCO"
+ ],
+ "primary": {
+  "M": -5.9415000000001434,
+  "M_err": 0.019499999999989193,
+  "zp_uas": -8.538963053744322,
+  "chi2": 94.15282953230265,
+  "chi2_data": 93.42369063197054,
+  "n": 61,
+  "zp_prior_uas": 10.0,
+  "zp_err_uas": 3.799999999999977
+ },
+ "verdict": {
+  "H0": 72.0813414095217,
+  "anchor_err": 0.6472724255217938,
+  "rest_err": 1.1887163534800889,
+  "n_sigma": 3.2443604718210013,
+  "verdict": "the DR4 anchor keeps the tension"
+ },
+ "dM": -0.02749999999998476,
+ "dM_sd_synthetic": 0.011308784679944978,
+ "z_dM": -3.616325817265124
+}
+inflate 1.0 -5.9415 0.019 -8.6 72.08 61
+inflate 1.3 -5.941 0.0202 -8.4 72.1 61
+no prior on zp -5.948 0.0205 -10.0 71.87 61
+one parameter (zp = 0) -5.905 0.01 0.0 73.3 61
+raw DR4 parallax, zp free, no prior -5.935 0.0205 51.5 72.3 61
+with S Vul and SV Vul -5.94 0.0192 -6.9 72.13 63
+DR4 own selection (all 74, DR4 GOF <= 12.5) -5.9545 0.0187 -9.9 71.65 66
+primary with DR4 RUWE < 1.4 -5.9425 0.0202 -9.2 72.05 54

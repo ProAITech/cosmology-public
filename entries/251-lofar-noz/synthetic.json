@@ -1,0 +1,78 @@
+{
+ "null": {
+  "A": {
+   "mean_t": 0.0025070262762831538,
+   "sd_t": 0.958992420487438,
+   "frac_t_le_m2": 0.01
+  },
+  "B": {
+   "mean_t": 0.031504512934260244,
+   "sd_t": 1.0071221876049665,
+   "frac_t_le_m2": 0.02666666666666667
+  },
+  "C": {
+   "mean_t": 0.013130140217862211,
+   "sd_t": 0.9822237355481167,
+   "frac_t_le_m2": 0.02
+  },
+  "AB": {
+   "mean_t": 0.025766069788487625,
+   "sd_t": 0.9351203206862967,
+   "frac_t_le_m2": 0.013333333333333334
+  },
+  "frac_excluded": {
+   "A": 0.89,
+   "B": 0.6766666666666666
+  },
+  "decisions": {
+   "A": {
+    "unresolved inside R500": 30,
+    "replicated inside R500: sources with no redshift lose polarization behind clusters (t <= -2)": 3,
+    "not replicated inside R500: kept fraction above Entry 250's 0.37 at 95%": 267
+   },
+   "B": {
+    "replicated at 1-2 R500: sources with no redshift lose polarization behind clusters (t <= -2)": 8,
+    "not replicated at 1-2 R500: kept fraction above Entry 250's 0.66 at 95%": 203,
+    "unresolved at 1-2 R500": 89
+   }
+  }
+ },
+ "entry250": {
+  "A": {
+   "mean_t": -2.7264433938796935,
+   "sd_t": 0.6478462601779753,
+   "frac_t_le_m2": 0.8666666666666667
+  },
+  "B": {
+   "mean_t": -2.0521339247971504,
+   "sd_t": 0.82405090495788,
+   "frac_t_le_m2": 0.5233333333333333
+  },
+  "C": {
+   "mean_t": 0.010791883993655679,
+   "sd_t": 0.9959283316129227,
+   "frac_t_le_m2": 0.016666666666666666
+  },
+  "AB": {
+   "mean_t": -3.0286838469067803,
+   "sd_t": 0.7765108830677081,
+   "frac_t_le_m2": 0.9033333333333333
+  },
+  "frac_excluded": {
+   "A": 0.013333333333333334,
+   "B": 0.03
+  },
+  "decisions": {
+   "A": {
+    "not replicated inside R500: kept fraction above Entry 250's 0.37 at 95%": 4,
+    "replicated inside R500: sources with no redshift lose polarization behind clusters (t <= -2)": 260,
+    "unresolved inside R500": 36
+   },
+   "B": {
+    "replicated at 1-2 R500: sources with no redshift lose polarization behind clusters (t <= -2)": 157,
+    "not replicated at 1-2 R500: kept fraction above Entry 250's 0.66 at 95%": 9,
+    "unresolved at 1-2 R500": 134
+   }
+  }
+ }
+}

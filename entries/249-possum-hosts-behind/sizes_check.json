@@ -1,0 +1,30 @@
+{
+ "quasars_behind_R500": {
+  "n": 74,
+  "median_arcsec": 6.740090278736186,
+  "q75_arcsec": 13.486988749980766,
+  "unresolved_share": 0.16216216216216217
+ },
+ "hosts_behind_R500": {
+  "n": 68,
+  "median_arcsec": 5.66980240153941,
+  "q75_arcsec": 12.103700721367352,
+  "unresolved_share": 0.11764705882352941
+ },
+ "all_quasars": {
+  "n": 11554,
+  "median_arcsec": 5.721152565926168,
+  "q75_arcsec": 11.801834021462664,
+  "unresolved_share": 0.11433269863250822
+ },
+ "all_hosts": {
+  "n": 16334,
+  "median_arcsec": 7.2132400836178014,
+  "q75_arcsec": 12.905814025408748,
+  "unresolved_share": 0.11001591771764417
+ },
+ "median_z": {
+  "quasars_behind": 1.2765292525291443,
+  "hosts_behind": 0.8700633596672521
+ }
+}

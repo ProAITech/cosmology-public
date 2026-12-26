@@ -1,0 +1,12 @@
+sources 172191 polarized 1154 clusters 475510
+background A: n 5599 polarized 15 expected 33.7 +- 5.6 t -3.36 deficit 0.56
+background B: n 14660 polarized 68 expected 86.0 +- 8.6 t -2.09 deficit 0.21
+background C: n 35933 polarized 246 expected 212.2 +- 12.2 t +2.76 deficit -0.16
+decision {"A": "depolarized inside R500: background sources lose their 144 MHz polarization (t <= -3)", "B": "unresolved at 1-2 R500 (-3 < t <= -2)", "C": "no deficit at 2-4 R500 (t > -2)"}
+all_sources: A n 27224 pol 77 exp 216.5 t -11.34; B n 26047 pol 146 exp 166.0 t -1.70; C n 60736 pol 466 exp 390.3 t +5.09
+members: A n 17883 pol 39 exp 156.4 t -11.09; B n 4732 pol 26 exp 33.5 t -1.35; C n 8783 pol 64 exp 62.2 t +0.23
+foreground: A n 2841 pol 19 exp 21.2 t -0.49; B n 4914 pol 47 exp 34.0 t +2.32; C n 11831 pol 115 exp 85.9 t +3.43
+xray_sz_background: A n 420 pol 0 exp 2.8 t -1.74; B n 1203 pol 1 exp 7.3 t -2.49; C n 4718 pol 26 exp 30.3 t -0.81
+xray_sz_all: A n 1106 pol 0 exp 13.9 t -4.06; B n 1601 pol 3 exp 10.3 t -2.40; C n 5881 pol 32 exp 39.7 t -1.28
+rotation null: {"A": {"share_obs": 0.002679049830326844, "share_null_mean": 0.006395453058496456, "share_null_sd": 0.001028833802943788, "t": -3.61224837047142}, "B": {"share_obs": 0.004638472032742156, "share_null_mean": 0.006522927140959035, "share_null_sd": 0.0005489616605741741, "t": -3.432762692837011}, "C": {"share_obs": 0.006846074638911307, "share_null_mean": 0.006334494436579967, "share_null_sd": 0.00039077095674311564, "t": 1.3091561527374256}}
+written results.json 175 s

@@ -1,19 +1,19 @@
 # A cosmology inquiry: analysis code and derived results
 
-This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164 onward) is the basis of nine working papers, readable on [the website](https://proaitech.github.io/cosmology-public/) or in [`papers/`](papers/README.md). It is a snapshot taken on 22 November 2026 from the working repository, which is private; its history is not included.
+This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164 onward) is the basis of nine working papers, readable on [the website](https://proaitech.github.io/cosmology-public/) or in [`papers/`](papers/README.md). It is a copy of the working repository's code and results, which stays private; first made on 22 November 2026 and last brought up to date on 26 December 2026. The working repository's history is not included.
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| `entries/NNN-<slug>/` | One folder per larger test (Entries 164–193): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
+| `entries/NNN-<slug>/` | One folder per larger test (from Entry 164 on): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
 | `code/` | Scripts and small data tables of the earlier entries (1–163) and of the smaller later ones (for example Entry 170, `code/neutron_li*.py`). `code/INDEX.md` lists them by entry. |
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
 | `papers/` | Working papers on these tests, readable here. |
 | `site/` | The website: its builder, its look and [`control.json`](site/control.json), which turns the site and each paper on or off. |
 | `requirements.txt` | The Python packages used. |
 
-## Entries 164–234
+## Entries 164–251
 
 | Entry | Question | Outcome | Code | Manuscript |
 |---|---|---|---|---|
@@ -84,8 +84,24 @@ This repository holds the analysis scripts, the derived results and the small da
 | 232 | Does the Magellanic Bridge's rotation follow its gas clump by clump? | does not follow the Bridge's gas clump by clump | `entries/232-bridge-possum/` |  |
 | 233 | Do star-forming clouds carry currents along their spines as a rule? | not seen | `entries/233-cloud-currents-stack/` |  |
 | 234 | Does the Faraday growth with redshift (Entries 171–174; G = 62.8 ± 20.6 rad² m⁻⁴ per unit log10(1+z)) appear on POSSUM's survey sight lines that SPICE-RACS DR2 never measured (540 EMU-field pipeline polarisation catalogues in CASDA, project AS203, 943 MHz)? | rule frozen | `entries/234-possum-survey-growth/` |  |
+| 235 | Does Gaia DR4 give the Milky Way's escape speed once every correction found after Entries 189 and 220 is fixed before the fit? | undecided: 582 (−62, +57) km/s, both halo and MOND within 2σ | `entries/235-vesc-dr4-checked/` |  |
+| 236 | Do spiral galaxies spin one way more often toward RA 63°, Dec −39° (Shamir 2022), when classified by a classifier that cannot prefer a hand? | the claimed dipole is excluded at 3.1σ by the rule, 2.4–2.9σ on a realistic dilution; neighbours do not share their hand | `entries/236-spin-handedness/` |  |
+| 237 | Do the walls of cosmic voids hold magnetized plasma strong enough to matter (Alfvén's cells)? | not seen | `entries/237-void-walls/` |  |
+| 238 | Can the projected density of the nearby cosmic web test Entry 237's void-interior lean? | not with projected density | `entries/238-web-density/` |  |
+| 239 | Can one primordial field of 5–10 pG ease the Hubble tension, make the cluster fields without a dynamo, fill the voids and make the Faraday growth? | no | `code/pmf_three_ways.py` |  |
+| 240 | Are the large quasar groups of SDSS DR7 (Clowes et al.; the Huge-LQG) real structures? Independent DESI DR1 quasars counted in each group's volume. | as the standard model expects: +4% where SDSS shows +180%; the Huge-LQG shows nothing | `entries/240-quasar-groups/` |  |
+| 241 | Do DESI DR1's Mg II absorbers corroborate the Huge-LQG? | not seen at the contrast of its main and branch sets; the conservative contrast is not excluded | `entries/241-lqg-absorbers/` |  |
+| 242 | Is the Hercules–Corona Borealis Great Wall (gamma-ray bursts crowding at z = 1.6–2.1) a matter overdensity? | excluded as a matter overdensity | `entries/242-hcb-quasars/` |  |
+| 243 | Does Gaia DR4 move the Milky Way Cepheid anchor of the Hubble constant (Riess et al. 2021)? | the tension stays: H0 = 72.1 from this anchor, 1.4% below EDR3 | `entries/243-cepheid-dr4/` |  |
+| 244 | Does the Faraday growth with redshift appear behind radio galaxies, on SPICE-RACS sight lines the quasar sample never used? | replicated by the rule at exactly t = 2.00, but fragile: carried by one bin of photometric redshifts | `entries/244-photoz-growth/` |  |
+| 246 | Does Gaia DR4 move the open-cluster Cepheid anchor of the Hubble constant (Riess et al. 2022)? | the tension stays: H0 = 72.5 from this anchor, 0.6% below EDR3 | `entries/246-cluster-cepheids-dr4/` |  |
+| 247 | Does MOND predict the flattened lensing haloes Euclid DR1 measures around early-type galaxies? | not decisive | `code/mond_halo_flattening.py` |  |
+| 248 | Is the cluster Faraday rotation of Entries 176–180 seen on radio galaxies that lie behind the cluster? | unresolved by the rule on radio galaxies alone (t = +2.10); with Entry 180's quasars t = +5.03 | `entries/248-cluster-hosts-behind/` |  |
+| 249 | Do POSSUM pilot sources that lie behind their cluster show the cluster Faraday excess? | unresolved by the rule (t = +2.90) | `entries/249-possum-hosts-behind/` |  |
+| 250 | Do galaxy clusters depolarize background radio sources at 144 MHz, and how far out? | depolarized inside R500; unresolved at 1–2 R500 | `entries/250-lofar-depolarization/` |  |
+| 251 | Do clusters depolarize, at 144 MHz, the LoTSS sources that have no redshift (a replication of Entry 250)? | replicated inside R500; unresolved at 1–2 R500 | `entries/251-lofar-noz/` |  |
 
-Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entry 185 is a summary table and has no code. Entry 189 is `code/vesc_dr4.js` with its rehearsal on Gaia DR3 and synthetic data, `code/vesc_dr4_rehearsal.json`; it runs when Gaia DR4 is released (Entry 151’s DR3 query is `code/gaia_vesc.js`).
+Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entries 185, 203, 216, 229 and 245 are summary tables and have no code. Smaller checks from December 2026 are in `code/`: `cluster_field_motions_2026.py` (a follow-up of Entry 219), `tau_2026_check.py` (Entry 95), `void_halo_mkn501.py` (Entry 239) and `mond_halo_flattening_*` (Entry 247). Entry 189 is `code/vesc_dr4.js` with its rehearsal on Gaia DR3 and synthetic data, `code/vesc_dr4_rehearsal.json`; its run on DR4 is `code/vesc_dr4_result.json` (Entry 151’s DR3 query is `code/gaia_vesc.js`).
 
 ## Running
 
