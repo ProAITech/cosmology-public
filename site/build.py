@@ -281,7 +281,7 @@ def state(p):
         return f'Published: {esc(p["journal"])}'
     if p.get("arxiv"):
         return f'Preprint, <a href="https://arxiv.org/abs/{esc(p["arxiv"])}">arXiv:{esc(p["arxiv"])}</a>'
-    return "Working paper, not peer reviewed"
+    return "Working paper"
 
 
 def iso(d):
@@ -305,7 +305,7 @@ def paper(key, p, md, versions, method, questions):
             f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
-<p class="by">Tony Tong, Pro AI Technology. Version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
+<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
 <div class="sheet"><div class="wrap cols"><nav class="contents" aria-label="Contents"><h2>In this paper</h2><ol>{contents}<li><a href="#record">Tests, code and citation</a></li></ol></nav>
 <article class="text">{body}
 <section id="record" class="record"><h2>Tests, code and citation</h2>
@@ -328,7 +328,7 @@ METHOD = f"""<div class="band"><div class="wrap"><h1>How we work</h1><p class="l
 <h2>What came after is marked</h2><p>Checks thought of once the answer is known are useful, but they are weaker evidence. The papers label them as made after the result.</p>
 <h2>Negative answers are published</h2><p>Most of the claims tested here did not show up. That is reported as plainly as a detection, with the size of effect the data can rule out.</p>
 <h2>An AI system does much of the work</h2><p>Claude, made by Anthropic, searches the literature, writes and runs the analysis code, makes the figures and drafts the text. It also writes each test’s decision rule. Tony Tong chooses the questions, directs the work and takes responsibility for it. The AI system is not an author, because it cannot take responsibility. Anthropic took no part. In the papers the author calls the system Kristy AI Birkeland, after Kristian Birkeland, who explained the northern lights.</p>
-<h2>What the labels mean</h2><ul><li><strong>Working paper:</strong> written up and public, not peer reviewed. Its declaration of AI use says whether the author has finished reviewing it.</li><li><strong>Preprint:</strong> also posted on arXiv.</li><li><strong>Published:</strong> accepted by a journal after peer review.</li></ul><p>Each paper keeps one address for good. When it changes, the version number goes up and the change is listed at the end of the paper.</p>
+<h2>What the labels mean</h2><ul><li><strong>Working paper:</strong> written up and public here, not yet on arXiv or in a journal. Its declaration of AI use says whether the author has finished reviewing it.</li><li><strong>Preprint:</strong> also posted on arXiv.</li><li><strong>Published:</strong> accepted by a journal after peer review.</li></ul><p>Each paper keeps one address for good. When it changes, the version number goes up and the change is listed at the end of the paper.</p>
 <h2>Check us</h2><p>The <a href="{REPO}">code, results and data list</a> are public, and several papers can be rerun with one command. If you find a mistake, please <a href="{REPO}/issues">open an issue</a>.</p>
 </article></div></div>"""
 
