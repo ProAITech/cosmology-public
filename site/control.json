@@ -1,0 +1,23 @@
+{
+  "_how_to_use": "Edit this file on GitHub (pencil icon), then Commit. The site rebuilds itself in a minute or two. Use only the words shown here: site is on or off; sections and papers are show or hide.",
+  "site": "on",
+  "closed_message": "The site is closed for now. Please come back later.",
+  "sections": {
+    "sky": "show",
+    "claimed_and_measured": "show",
+    "questions": "show",
+    "still_open": "show",
+    "method": "show"
+  },
+  "papers": {
+    "wide-binaries": "show",
+    "giant-arc": "show",
+    "cmb-spirals": "show",
+    "alignments": "show",
+    "lithium": "show",
+    "cgm-faraday": "show",
+    "hvc-faraday": "show",
+    "cluster-field": "show",
+    "faraday-growth": "show"
+  }
+}
