@@ -55,7 +55,7 @@
    "group": "claims", "question": "Are the clouds falling onto the Milky Way magnetized?",
    "answer": "Not strongly, as a rule",
    "finding": "The 585 clouds with sources behind them add no magnetic twist beyond chance. Typical fields above about 3 millionths of a gauss are ruled out; weaker ones are still possible.",
-   "chart": [{"label": "Halo clouds as magnetic as the best-known one", "sub": "585 clouds; 6 μG was reported for one", "claimed": "4.4 rad/m²", "measured": "0.6 ± 0.6 rad/m²", "v": 0.131, "lo": -0.003, "hi": 0.265}],
+   "chart": [{"label": "Fields of 6 μG in halo clouds generally", "sub": "reported for one cloud; 585 tested", "claimed": "4.4 rad/m²", "word": "6 μG would give", "measured": "0.6 ± 0.6 rad/m²", "v": 0.131, "lo": -0.003, "hi": 0.265}],
    "tests": [["191", "Do the Milky Way’s high-velocity clouds carry magnetic fields?", "not seen", "entries/191-hvc-faraday"]],
    "rerun": "steps in entries/191-hvc-faraday/README.md"
   },

@@ -206,13 +206,13 @@ def chart(papers, shown):
             rows.append(f'<div class="row{"" if r["label"] else " again"}"><div class="what">{name}<span>{esc(r["sub"])}</span></div>'
                         f'<div class="track" aria-hidden="true"><i class="zero" style="left:{x(0)}"></i><i class="one" style="left:{x(1)}"></i>'
                         f'<i class="bar" style="left:{x(r["lo"])};right:calc(100% - {x(r["hi"])})"></i><i class="dot" style="left:{x(r["v"])}"></i><i class="ring" style="left:{x(1)}"></i></div>'
-                        f'<div class="num"><b>{esc(r["measured"])}</b><span>claimed {esc(r["claimed"])}</span></div></div>')
+                        f'<div class="num"><b>{esc(r["measured"])}</b><span>{esc(r.get("word", "claimed"))} {esc(r["claimed"])}</span></div></div>')
             table.append(f'<tr><th scope="row">{esc(label)} ({esc(r["sub"])})</th><td>{esc(r["claimed"])}</td><td>{esc(r["measured"])}</td><td>{num(r["v"])} ({num(r["lo"])} to {num(r["hi"])})</td></tr>')
     if not rows:
         return ""
     return f"""<section class="claims wrap" id="claims" aria-labelledby="claims-h">
 <h2 id="claims-h">What was claimed, and what the sky said</h2>
-<p class="lead">Each row is one claim put to a fresh test. The hollow ring is the size of the effect as it was reported. The solid dot is what we measured, with its 68% range. If a claim held up, the dot would sit on the ring.</p>
+<p class="lead">Each row is one claim put to a fresh test. The hollow ring is the size of the effect as it was reported, or, for the halo clouds, what one cloud’s reported field would give if all had it. The solid dot is what we measured, with its 68% range. If a claim held up, the dot would sit on the ring.</p>
 <div class="chart"><div class="row axis" aria-hidden="true"><div class="what"></div><div class="track"><span style="left:{x(0)}">nothing there</span><span style="left:{x(1)}">as claimed</span></div><div class="num"></div></div>
 {"".join(rows)}</div>
 <details><summary>See these as a table</summary><div class="table"><table><thead><tr><th>Claim</th><th>Claimed</th><th>Measured</th><th>Measured ÷ claimed</th></tr></thead><tbody>{"".join(table)}</tbody></table></div></details>
