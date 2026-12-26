@@ -1,6 +1,6 @@
 # A cosmology inquiry: analysis code and derived results
 
-This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164–187) is the basis of six manuscripts in preparation. It is a snapshot taken on 22 November 2026 from the working repository, which is private; its history is not included.
+This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164 onward) is the basis of nine manuscripts in preparation, readable in [`papers/`](papers/README.md). It is a snapshot taken on 22 November 2026 from the working repository, which is private; its history is not included.
 
 ## Layout
 
@@ -9,6 +9,7 @@ This repository holds the analysis scripts, the derived results and the small da
 | `entries/NNN-<slug>/` | One folder per larger test (Entries 164–193): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
 | `code/` | Scripts and small data tables of the earlier entries (1–163) and of the smaller later ones (for example Entry 170, `code/neutron_li*.py`). `code/INDEX.md` lists them by entry. |
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
+| `papers/` | Working papers on these tests, readable here. Not peer reviewed and not yet on arXiv. |
 | `requirements.txt` | The Python packages used. |
 
 ## Entries 164–234
