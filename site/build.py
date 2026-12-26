@@ -190,7 +190,7 @@ def masthead(root, method, questions):
 
 def footer(root):
     return f"""<footer class="foot"><div>
-<p>By Tony Tong, Pro AI Technology. The work is done with an AI system, Claude, which searches the literature, writes and runs the analysis and drafts the text. Tony Tong chooses the questions and answers for the results.</p>
+<p><strong>A Pro AI Technology project.</strong> Papers by Tony Tong, who chooses the questions and answers for the results. The work is done with an AI system, Claude, which searches the literature, writes and runs the analysis and drafts the text.</p>
 <p>Found a mistake? Please <a href="{REPO}/issues">open an issue</a>. Follow new papers and versions through the <a href="{root}feed.xml">feed</a>.</p>
 <p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Tony Tong. Papers and figures: <a href="{CC}">CC BY-NC-ND 4.0</a>. Code: <a href="{REPO}/blob/main/LICENSE">MITNC-1.0</a>.</p>
 </div></footer>"""
