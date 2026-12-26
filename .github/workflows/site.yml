@@ -1,28 +1,30 @@
 name: Website
+# Builds the site from papers/ and site/ and commits the result to the gh-pages branch, which GitHub Pages serves.
 on:
   push:
     branches: [main]
     paths: ["papers/**", "site/**", ".github/workflows/site.yml"]
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
-  group: pages
+  group: website
   cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/configure-pages@v6
-      - run: python3 site/build.py
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v5
+      - name: Build (stops here if control.json has a mistake)
+        run: python3 site/build.py --out "$RUNNER_TEMP/live"
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin gh-pages
+          git checkout -q -B gh-pages FETCH_HEAD
+          rsync -a --delete --exclude .git "$RUNNER_TEMP/live/" ./
+          git add -A
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -q -m "Site built from ${GITHUB_SHA::7}"
+          git push origin gh-pages

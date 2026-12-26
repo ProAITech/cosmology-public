@@ -45,7 +45,7 @@ a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px
 .pin.flip { padding: .35em 16px .35em 0; margin-left: 4px; } .pin.flip::before { left: auto; right: 0; }
 a.pin { pointer-events: auto; text-decoration: underline; } .pin.off { opacity: 0; pointer-events: none; }
 .legend { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; align-items: center; justify-content: center; font: 400 .9375rem/1.4 var(--sans); color: var(--dim); margin-top: .8rem; }
-.legend p { margin: 0; } #readout { min-width: 21em; font-variant-numeric: tabular-nums; }
+.legend p { margin: 0; } #readout { flex-basis: 100%; order: 3; text-align: center; min-height: 1.4em; font-variant-numeric: tabular-nums; }
 .legend button, .record button { font: 600 .875rem/1 var(--sans); color: inherit; background: none; border: 1px solid currentColor; border-radius: 3px; padding: .55em .9em; cursor: pointer; }
 .key { display: inline-block; width: .6em; height: .6em; border-radius: 50%; margin-right: .3em; } .key.to { background: var(--towards); } .key.away { background: var(--away); margin-left: .9em; }
 .skynote { margin-top: 2.2rem; margin-bottom: 0; font: 400 .9375rem/1.55 var(--sans); color: var(--dim); }
@@ -99,6 +99,6 @@ figcaption, .caption { font: 400 .9375rem/1.55 var(--sans); color: var(--muted);
   .row { grid-template-columns: minmax(0, 1fr) auto; gap: .2rem 1rem; } .row .track { grid-column: 1 / -1; grid-row: 2; } .num { text-align: right; } .row.axis .what, .row.axis .num { display: none; } .row.again { padding-top: .4rem; } .row .zero, .row .one { top: 0; bottom: 0; }
 }
 @media (max-width: 640px) {
-  body { font-size: 1.0625rem; } .q, .open dl, .steps ol { grid-template-columns: minmax(0, 1fr); } .claims, .questions { padding-top: 4.5rem; } .legend { justify-content: flex-start; } #readout { min-width: 0; width: 100%; } .contents ol { columns: 1; } .pin { font-size: .8125rem; }
+  body { font-size: 1.0625rem; } .q, .open dl, .steps ol { grid-template-columns: minmax(0, 1fr); } .claims, .questions { padding-top: 4.5rem; } .legend { justify-content: flex-start; } #readout { text-align: left; min-height: 2.8em; } .contents ol { columns: 1; } .pin { font-size: .8125rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
