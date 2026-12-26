@@ -103,9 +103,9 @@ Most tests from Entry 164 on were decided by a rule (the statistic, the null tes
 
 ## Licence
 
-The code is under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright 2026 Tony Tong. It gives everyone the MIT License's permissions except Anthropic, PBC, its affiliates and the systems run for their benefit. Copies and derived works must keep the notice and the exclusion. That makes the code source-available, not open source. It covers the scripts, the results files and the READMEs in `code/` and `entries/`, and the website's code in `site/`.
+The code is under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright 2026 Pro AI Technology. It gives everyone the MIT License's permissions except Anthropic, PBC, its affiliates and the systems run for their benefit. Copies and derived works must keep the notice and the exclusion. That makes the code source-available, not open source. It covers the scripts, the results files and the READMEs in `code/` and `entries/`, and the website's code in `site/`.
 
-The papers in `papers/` and the figures in `papers/`, `code/` and `entries/` are under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0, [full text](papers/LICENSE)), copyright 2026 Tony Tong. Anyone may copy and share them with credit, unchanged and not for commercial use. For anything else, please ask in an [issue](https://github.com/ProAITech/cosmology-public/issues).
+The papers in `papers/` and the figures in `papers/`, `code/` and `entries/` are under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0, [full text](papers/LICENSE)), copyright 2026 Pro AI Technology. Anyone may copy and share them with credit, unchanged and not for commercial use. For anything else, please ask in an [issue](https://github.com/ProAITech/cosmology-public/issues).
 
 Neither licence covers:
 

@@ -4,7 +4,7 @@ Tony Tong (Pro AI Technology)
 
 > **Working paper, version of 25 December 2026.** Not peer reviewed and not yet on arXiv. The author has not finished reviewing it. Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
-© 2026 Tony Tong. Text and figures: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Share them with credit, unchanged and not for commercial use.
+© 2026 Pro AI Technology. Text and figures: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Share them with credit, unchanged and not for commercial use.
 
 ## Abstract
 
