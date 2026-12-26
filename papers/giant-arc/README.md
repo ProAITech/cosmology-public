@@ -1,7 +1,7 @@
 # A pre-registered test of the Giant Arc with DESI DR1 Mg II absorbers
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 20 November 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 20 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -135,8 +135,8 @@ The DESI DR1 Mg II absorber catalogue is public. The analysis code and the deriv
 
 1. Lopez, A. M., Clowes, R. G. & Williger, G. M. (2022). A Giant Arc on the Sky. *Mon. Not. R. Astron. Soc.* 516, 1557. doi:10.1093/mnras/stac2204. arXiv:2201.06875.
 2. Lopez, A. M., Clowes, R. G. & Williger, G. M. (2024). A Big Ring on the Sky. *J. Cosmol. Astropart. Phys.* 2024(07), 055. doi:10.1088/1475-7516/2024/07/055. arXiv:2402.07591.
-3. Lopez, A. M. & Clowes, R. G. (2026). A Giant Ring on the sky. arXiv:2604.17534.
-4. Sawala, T. & Teeriaho, M. (2025). The Giant Arc – filament or figment? arXiv:2505.11072.
+3. Lopez, A. M. & Clowes, R. G. (2026). Evidence for a Giant Ring enveloping the Big Ring. *Mon. Not. R. Astron. Soc.*, stag2450. doi:10.1093/mnras/stag2450. arXiv:2604.17534.
+4. Sawala, T. & Teeriaho, M. (2025). The Giant Arc – filament or figment? *Open J. Astrophys.* 8. doi:10.33232/001c.145931. arXiv:2505.11072.
 5. DESI Collaboration (2025). Data Release 1 of the Dark Energy Spectroscopic Instrument. arXiv:2503.14745; Mg II absorber catalogue v1.0, https://data.desi.lbl.gov/doc/releases/dr1/vac/mgii-absorber/.
 6. Seyffert, E. N. et al. (2013). Precious metals in SDSS quasar spectra II: tracking the evolution of strong, 0.4 < z < 2.3 Mg II absorbers with thousands of systems. *Astrophys. J.* 779, 161.
 7. Sawala, T. et al. (2025). The Emperor's New Arc: gigaparsec patterns abound in a ΛCDM universe. *Mon. Not. R. Astron. Soc. Lett.* 541, L22. arXiv:2502.03515.

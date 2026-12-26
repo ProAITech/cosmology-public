@@ -1,7 +1,7 @@
 # The minor-axis Faraday excess around nearby galaxies at 0.9 GHz: absent in the south, not specific to the minor axis in the north
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 1 December 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 1 December 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -104,7 +104,7 @@ SPICE-RACS DR2, RC3 and Cosmicflows-4 are public and were read from VizieR; the 
 2. O'Sullivan, S. P. et al. (2023). The Faraday rotation measure grid of the LOFAR Two-metre Sky Survey: data release 2. *Mon. Not. R. Astron. Soc.* 519, 5723. arXiv:2301.07697.
 3. Ramesh, R., Nelson, D., Heesen, V. & Brüggen, M. (2023). Azimuthal anisotropy of magnetic fields in the circumgalactic medium driven by galactic feedback processes. *Mon. Not. R. Astron. Soc.* arXiv:2305.11214.
 4. Böckmann, K. et al. (2023). Probing magnetic fields in the circumgalactic medium using polarization data from MIGHTEE. *Astron. Astrophys.* 678, A56. arXiv:2308.11391.
-5. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. arXiv:2605.16917.
+5. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. *Publ. Astron. Soc. Aust.* 43, e089. arXiv:2605.16917.
 6. de Vaucouleurs, G. et al. (1991). *Third Reference Catalogue of Bright Galaxies*. Springer, New York.
 7. Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophys. J.* 944, 94. arXiv:2209.11238.
 8. Gaensler, B. M. et al. (2025). The Polarisation Sky Survey of the Universe's Magnetism (POSSUM): science goals and survey description. *Publ. Astron. Soc. Aust.* 42, e091. arXiv:2505.08272.

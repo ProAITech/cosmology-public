@@ -1,7 +1,7 @@
 # Faraday rotation by the gas of 10,000 galaxy clusters: a field of two microgauss at 0.75 R500, in step with the gas pressure
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 21 November 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 21 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -150,7 +150,7 @@ SPICE-RACS DR2, the eRASS1 cluster catalogue, MCXC, Planck PSZ2, Milliquas, DESI
 1. Clarke, T. E., Kronberg, P. P. & Böhringer, H. (2001). A new radio–X-ray probe of galaxy cluster magnetic fields. *Astrophys. J.* 547, L111.
 2. Böhringer, H., Chon, G. & Kronberg, P. P. (2016). The Cosmic Large-Scale Structure in X-rays (CLASSIX) cluster survey. I. Probing galaxy cluster magnetic fields with line of sight rotation measures. *Astron. Astrophys.* 596, A22.
 3. Osinga, E. et al. (2022). The detection of cluster magnetic fields via radio source depolarisation. *Astron. Astrophys.* 665, A71.
-4. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. arXiv:2605.16917.
+4. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. *Publ. Astron. Soc. Aust.* 43, e089. arXiv:2605.16917.
 5. Sharma, K., Ravi, V. & Krause, E. (2026). Measuring the magnetization profiles of galaxy groups and clusters. arXiv:2610.37646.
 6. Bulbul, E. et al. (2024). The SRG/eROSITA All-Sky Survey: the first catalog of galaxy clusters and groups in the western Galactic hemisphere. *Astron. Astrophys.* 685, A106. arXiv:2402.08452.
 7. Bonafede, A. et al. (2010). The Coma cluster magnetic field from Faraday rotation measures. *Astron. Astrophys.* 513, A30. arXiv:1002.0594.

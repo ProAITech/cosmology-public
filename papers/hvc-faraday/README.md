@@ -1,7 +1,7 @@
 # A stacked Faraday rotation limit on magnetic fields in the Milky Way's high-velocity clouds
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 1 December 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 1 December 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -13,9 +13,9 @@ Magnetic fields of several microgauss have been reported in individual high-velo
 
 ## 1. Introduction
 
-High-velocity clouds (HVCs) are neutral hydrogen clouds in the Galactic halo moving at velocities the disc's rotation cannot give them. The largest system, the Magellanic Stream, trails the Magellanic Clouds across more than 100° of sky and holds more than twice as much ionized gas as neutral [1]. The clouds are thought to feed the disc with fresh gas, and whether they survive the journey through the hot halo depends partly on magnetic fields: simulations of clouds moving through a magnetized halo find a field draped around them that slows their destruction, and which should show mostly as added scatter in Faraday rotation rather than as a rotation of one sign [2].
+High-velocity clouds (HVCs) are neutral hydrogen clouds in the Galactic halo moving at velocities the disc's rotation cannot give them. The largest system, the Magellanic Stream, trails the Magellanic Clouds across more than 100° of sky; the gas pulled out of the Clouds holds, as a whole, more than twice as much ionized mass as neutral [1]. The clouds are thought to feed the disc with fresh gas, and whether they survive the journey through the hot halo depends partly on magnetic fields: simulations of clouds moving through a magnetized halo find a field draped around them that suppresses the instabilities which break them up, and suggest that a clumpy cloud's field may show as added scatter in Faraday rotation rather than as a rotation of one sign [2].
 
-Faraday rotation of background sources has found fields in a few clouds, one at a time: about 6 μG along the line of sight in a cloud of the Leading Arm, from 48 NVSS rotation measures [3], a value a later study attributed instead to the foreground Antlia supernova remnant [4]; several microgauss in the Smith Cloud [5, 6]; and a coherent 0.3 μG across the Magellanic Bridge [7]. A study of the Faraday sky of TNG50 expects the POSSUM survey to raise the number of magnetized halo clouds from about four to about forty [8].
+Faraday rotation of background sources has found fields in a few clouds, one at a time: more than 6 μG along the line of sight in a cloud of the Leading Arm, from 48 NVSS rotation measures [3], a value a later study attributed instead to the foreground Antlia supernova remnant [4]; several microgauss in the Smith Cloud [5, 6]; and a coherent 0.3 μG across the Magellanic Bridge [7]. A study of the Faraday sky of TNG50 expects the POSSUM survey to raise the number of magnetized halo clouds from about four to about forty [8].
 
 Each of these clouds was studied because it showed rotation, so the results say little about the clouds in general. We found no test that stacks rotation measures over a catalogue of clouds. A field of 1 μG along a sight line through a cloud of the HIPASS catalogue's median peak column, 8 × 10¹⁸ cm⁻², ionized to the same column, adds 2.1 rad m⁻². One sight line cannot show that against SPICE-RACS's scatter of 7–8 rad m⁻²; a stack of a few thousand can.
 
@@ -77,11 +77,11 @@ None of these reaches 2σ. They share sources and are not independent; all lean 
 
 **What the bound means physically.** A field matters to a cloud when its pressure is comparable to the gas pressure. At the clouds' median column and a depth of a few hundred parsecs, gas at 10⁴ K has the pressure of a field of about 0.5–0.8 μG. The bound of about 3 μG lies above that. The stack therefore rules out fields of several microgauss as the rule, but neither confirms nor excludes fields strong enough to shape the clouds.
 
-**The conversion is illustrative.** It assumes one column for all clouds and an ionized column equal to the neutral one. The Stream's ionized gas exceeds its neutral gas [1], which would lower the field for a given rotation; ionized gas extending beyond the H I would also reach the control sources and reduce E. The bound on the rotation, 6.8 rad m⁻² rms, does not depend on these assumptions.
+**The conversion is illustrative.** It assumes one column for all clouds and an ionized column equal to the neutral one. The Magellanic gas is mostly ionized [1], which would lower the field for a given rotation; ionized gas extending beyond the H I would also reach the control sources and reduce E. The bound on the rotation, 6.8 rad m⁻² rms, does not depend on these assumptions.
 
 **The null was wider than planned.** The real null scatter, 0.59 rad m⁻², is three times the synthetic sky's 0.20. The SPICE-RACS foreground has more structure on scales of a few degrees than the synthetic one did, so the bound is about 3 μG rather than the 1.5 μG the power study predicted. Future stacks of this kind should draw their synthetic foregrounds from the measured structure function.
 
-**What would decide it.** The full POSSUM survey, at about 25 sources per square degree [12], would place about seven times more sight lines on these clouds and bring the bound near 1 μG, in the range where fields would matter for the clouds' survival.
+**What would decide it.** The full POSSUM survey expects 30–50 sources per square degree [12], against about four in the sample used here. That would place about ten times more sight lines on these clouds. If the scatter between rotated skies falls as the square root of their number, the bound would come down to about 1.5 μG, close to the range where fields would matter for the clouds' survival.
 
 ## 6. Conclusions
 
@@ -102,12 +102,12 @@ The HIPASS high-velocity cloud catalogue and SPICE-RACS DR2 are public and were 
 1. Fox, A. J. et al. (2014). The COS/UVES absorption survey of the Magellanic Stream. III. Ionization, total mass, and inflow rate onto the Milky Way. *Astrophys. J.* 787, 147. arXiv:1404.5514.
 2. Jung, S. L., Grønnow, A. & McClure-Griffiths, N. M. (2023). Magnetic field draping around clumpy high-velocity clouds in galactic halo. *Mon. Not. R. Astron. Soc.* 521, 4161. arXiv:2210.09722.
 3. McClure-Griffiths, N. M. et al. (2010). Measurement of a magnetic field in a Leading Arm high-velocity cloud. *Astrophys. J.* 725, 275. arXiv:1009.5849.
-4. Jung, S. L., McClure-Griffiths, N. M. & Hill, A. S. (2021). Distant probes of RM structure: where is the Faraday rotation towards the Magellanic Leading Arm? arXiv:2109.14037.
-5. Hill, A. S. et al. (2013). Magnetized gas in the Smith high velocity cloud. arXiv:1309.2553.
+4. Jung, S. L., McClure-Griffiths, N. M. & Hill, A. S. (2021). Distant probes of RM structure: where is the Faraday rotation towards the Magellanic Leading Arm? *Mon. Not. R. Astron. Soc.* 508, 3921. arXiv:2109.14037.
+5. Hill, A. S. et al. (2013). Magnetized gas in the Smith high velocity cloud. *Astrophys. J.* 777, 55. arXiv:1309.2553.
 6. Betti, S. K. et al. (2019). Constraining the magnetic field of the Smith high-velocity cloud using Faraday rotation. *Astrophys. J.* 871, 215. arXiv:1812.06133.
 7. Kaczmarek, J. F., Purcell, C. R., Gaensler, B. M., McClure-Griffiths, N. M. & Stevens, J. (2017). Detection of a coherent magnetic field in the Magellanic Bridge through Faraday rotation. *Mon. Not. R. Astron. Soc.* 467, 1776. arXiv:1701.05962.
 8. Jung, S. L. et al. (2023). Sampling the Faraday rotation sky of TNG50: imprint of the magnetized circumgalactic medium around Milky Way-like galaxies. *Mon. Not. R. Astron. Soc.* 526, 836. arXiv:2307.05808.
 9. Putman, M. E. et al. (2002). HIPASS high-velocity clouds: properties of the compact and extended populations. *Astron. J.* 123, 873. arXiv:astro-ph/0110416.
 10. Nidever, D. L., Majewski, S. R. & Burton, W. B. (2008). The origin of the Magellanic Stream and its Leading Arm. *Astrophys. J.* 679, 432. arXiv:0706.1578.
-11. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. arXiv:2605.16917.
+11. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. *Publ. Astron. Soc. Aust.* 43, e089. arXiv:2605.16917.
 12. Gaensler, B. M. et al. (2025). The Polarisation Sky Survey of the Universe's Magnetism (POSSUM): science goals and survey description. *Publ. Astron. Soc. Aust.* 42, e091. arXiv:2505.08272.

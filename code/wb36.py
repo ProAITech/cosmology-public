@@ -1,7 +1,7 @@
 """Workbench Entry 114: why 36 wide binaries with 3D velocities can give a 60% gravity boost or none.
 
 Two 2026 analyses of the same 36 nearby wide binaries (radial velocities to < 100 m/s, hidden companions screened) disagree:
-Chae et al. find G_eff/G = gamma = 1.60 (+0.17, -0.14); Saad & Ting, with the semi-major axis free, find 1.12 (0.90-1.38), and recover 1.56 when
+Chae et al. find G_eff/G = gamma = 1.60 (+0.17, -0.14); Saad & Ting, with the semi-major axis free, find 1.12 (0.90-1.38) in their first version, 1.00 (0.81-1.24) as published, and recover 1.56 when
 the semi-major axis is replaced by a geometric de-projection of the projected separation.
 This script asks how much a choice of that kind can move gamma when gravity is exactly Newtonian.
 

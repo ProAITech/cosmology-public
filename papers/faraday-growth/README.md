@@ -1,7 +1,7 @@
 # Does the scatter of quasar rotation measures grow with redshift? Three pre-registered tests with SPICE-RACS DR2
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 20 November 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 20 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -179,8 +179,8 @@ SPICE-RACS DR2, Milliquas v8, the DESI DR1 quasar and Mg II absorber catalogues 
 3. Xu, J. & Han, J. L. (2014). Redshift evolution of extragalactic rotation measures. *Mon. Not. R. Astron. Soc.* 442, 3329. arXiv:1405.5087.
 4. Taylor, A. R., Stil, J. M. & Sunstrum, C. (2009). A rotation measure image of the sky. *Astrophys. J.* 702, 1230.
 5. Akahori, T. & Ryu, D. (2011). Faraday rotation measure due to the intergalactic magnetic field. II. The cosmological contribution. *Astrophys. J.* 738, 134. arXiv:1107.0142.
-6. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. arXiv:2605.16917.
-7. Malik, S. et al. (2026). Magnetised CGM gas at z ∼ 1 revealed by SPICE-RACS. arXiv:2605.16924.
+6. Thomson, A. J. M. et al. (2026). The Rapid ASKAP Continuum Survey VII: SPICE-RACS second data release. *Publ. Astron. Soc. Aust.* 43, e089. arXiv:2605.16917.
+7. Malik, S. et al. (2026). Magnetised CGM gas at z ∼ 1 revealed by SPICE-RACS. *Astron. Astrophys.* 710, L32. arXiv:2605.16924.
 8. Flesch, E. W. (2023). The Million Quasars (Milliquas) catalogue, v8. *Open J. Astrophys.* 6, 49. arXiv:2308.01505.
 9. DESI Collaboration (2025). Data Release 1 of the Dark Energy Spectroscopic Instrument. arXiv:2503.14745.
 10. Napolitano, L. et al. (2023). Detecting and characterizing Mg II absorption in DESI survey validation quasar spectra. *Astron. J.* 166, 99. arXiv:2305.20016.

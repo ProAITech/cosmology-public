@@ -5,10 +5,10 @@
    "drafted": "8 December 2026", "group": "claims", "question": "Does gravity change between stars that are far apart?",
    "tease": "Gravity that leaves Newton behind between distant stars.",
    "answer": "Not by the amount MOND predicts",
-   "finding": "MOND changes gravity instead of adding dark matter, and predicts that such pairs orbit 17% faster. Tens of thousands of pairs measured by the Gaia satellite rule that out at 8 to 10σ. A boost of a few per cent is still possible.",
+   "finding": "MOND changes gravity instead of adding dark matter, and predicts that such pairs orbit 17% faster. Tens of thousands of pairs measured by the Gaia satellite rule that out at 8 to 10σ, and a recheck with published star masses agrees. A boost of a few per cent is still possible.",
    "chart": [{"label": "MOND’s speed-up of wide star pairs", "sub": "quieter 36,050 pairs", "claimed": "+16.8%", "measured": "0.0% (0.0 to 0.9)", "v": 0.0, "lo": 0.0, "hi": 0.056},
              {"label": "", "sub": "30,899 pairs, noise below 50 m/s", "claimed": "+16.8%", "measured": "+2.1% (0.7 to 3.5)", "v": 0.122, "lo": 0.044, "hi": 0.208}],
-   "tests": [["114", "Do Gaia DR4 wide binaries show MOND’s boost?", "excluded for galaxy-calibrated MOND", "code/wb_dr4.js"]],
+   "tests": [["114", "Do Gaia DR4 wide binaries show MOND’s boost?", "excluded for galaxy-calibrated MOND", "code/wb_dr4.js"], ["114", "Does that hold with published star masses and a wider velocity scale?", "stands, at 8.9 and 7.9σ (a check made after the result)", "code/wb_refit.js"]],
    "rerun": "code/wb_dr4.js, in a browser tab on the Gaia archive (steps in its header)"
   },
   "giant-arc": {
@@ -80,5 +80,12 @@
   {"paper": "cluster-field", "q": "Were cluster fields weaker four billion years ago?", "why": "The farther clusters lean that way, at 1.8σ. That is a hint, not a result."},
   {"paper": "giant-arc", "q": "Is the Big Ring there?", "why": "The Arc’s companion lies outside the part of the sky DESI has released. It cannot be tested yet."}
  ],
- "versions": {"default": [["25 December 2026", "First public version."]]}
+ "versions": {"default": [["25 December 2026", "First public version."]],
+  "wide-binaries": [["25 December 2026", "First public version."], ["26 December 2026", "The fit is repeated with published star masses and a wider velocity scale: the exclusion stands, at 8.9 and 7.9σ. Four references corrected."]],
+  "giant-arc": [["25 December 2026", "First public version."], ["26 December 2026", "References corrected: the title of the Giant Ring paper, and two journal entries. No result changed."]],
+  "lithium": [["25 December 2026", "First public version."], ["26 December 2026", "One page number corrected in the references. No result changed."]],
+  "cgm-faraday": [["25 December 2026", "First public version."], ["26 December 2026", "One journal entry added to the references. No result changed."]],
+  "hvc-faraday": [["25 December 2026", "First public version."], ["26 December 2026", "What four cited papers say is stated more exactly: a lower limit of 6 μG for one cloud, and what future data would reach. No result changed."]],
+  "cluster-field": [["25 December 2026", "First public version."], ["26 December 2026", "One journal entry added to the references. No result changed."]],
+  "faraday-growth": [["25 December 2026", "First public version."], ["26 December 2026", "Two journal entries added to the references. No result changed."]]}
 }

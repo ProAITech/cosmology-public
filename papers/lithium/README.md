@@ -1,7 +1,7 @@
 # Comment on "Possible explanation of primordial ⁷Li deficit": nucleons from evaporating black holes cannot deplete lithium
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
-First drafted 20 November 2026, updated 25 December 2026
+Tony Tong, Pro AI Technology. Working paper, version 2\
+First drafted 20 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
 
@@ -144,7 +144,7 @@ The nuclear rate tables used are those distributed with PRyMordial and PRIMAT. T
 3. Cooke, R. J., Pettini, M. & Steidel, C. C. (2018). One percent determination of the primordial deuterium abundance. *Astrophys. J.* 855, 102.
 4. Coc, A., Pospelov, M., Uzan, J.-P. & Vangioni, E. (2014). Modified big bang nucleosynthesis with nonstandard neutron sources. *Phys. Rev. D* 90, 085018. arXiv:1405.1718.
 5. Jedamzik, K. (2004). Did something decay, evaporate, or annihilate during big bang nucleosynthesis? *Phys. Rev. D* 70, 063524. arXiv:astro-ph/0402344.
-6. Sears, V. F. (1992). Neutron scattering lengths and cross sections. *Neutron News* 3(3), 29–37 (thermal values as tabulated by NIST); Koehler, P. E. et al. (1988). ⁷Be(n,p)⁷Li total cross section from 25 meV to 13.5 keV. *Phys. Rev. C* 37, 917.
+6. Sears, V. F. (1992). Neutron scattering lengths and cross sections. *Neutron News* 3(3), 26–37 (thermal values as tabulated by NIST); Koehler, P. E. et al. (1988). ⁷Be(n,p)⁷Li total cross section from 25 meV to 13.5 keV. *Phys. Rev. C* 37, 917.
 7. Pitrou, C., Coc, A., Uzan, J.-P. & Vangioni, E. (2018). Precision big bang nucleosynthesis with improved helium-4 predictions. *Phys. Rep.* 754, 1. arXiv:1801.08023.
 8. Burns, A.-K., Tait, T. M. P. & Valli, M. (2024). PRyMordial: the first three minutes, within and beyond the standard model. arXiv:2307.07061; code at github.com/vallima/PRyMordial.
 9. Xu, Y. et al. (2013). NACRE II: an update of the NACRE compilation of charged-particle-induced thermonuclear reaction rates for nuclei with mass number A < 16. *Nucl. Phys. A* 918, 61.
