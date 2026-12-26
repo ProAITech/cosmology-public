@@ -228,9 +228,10 @@ def home(data, shown, c, titles):
     papers, on = data["papers"], {s for s in SECTIONS if c["sections"][s] == "show"}
     pins = ([["Giant Arc", 215.4, 38.4, "papers/giant-arc/"]] if "giant-arc" in shown else []) + [
             ["Magellanic Clouds", 70.0, -70.5, ""], ["Centre of our galaxy", 266.4, -28.9, ""], ["Gas lit by the star Zeta Ophiuchi", 249.3, -10.6, ""], ["Hidden from this telescope", 60.0, 72.0, ""]]
-    sky = f"""<div class="globe" id="globe"><canvas id="sky" tabindex="0" role="img" aria-label="A turning globe of the sky, drawn from 90,000 measured radio sources"></canvas><div id="pins"></div><img id="poster" src="assets/sky.jpg" alt="The sky drawn from 90,000 radio sources, coloured by the direction of the magnetic field" hidden>
+    sky = f"""<p class="skycap" id="skycap"><strong>The sky’s magnetic fields, seen from Earth.</strong> Each dot is a distant radio source. Its colour shows which way the field between us and it points: <span class="nb"><span class="key to"></span>orange towards us</span>, <span class="nb"><span class="key away"></span>blue away from us</span>.</p>
+<div class="globe" id="globe"><canvas id="sky" tabindex="0" role="img" aria-describedby="skycap" aria-label="A turning globe of the sky, drawn from 90,000 measured radio sources"></canvas><div id="pins"></div><img id="poster" src="assets/sky.jpg" alt="The sky drawn from 90,000 radio sources, coloured by the direction of the magnetic field" hidden>
 <noscript><img src="assets/sky.jpg" alt="The sky drawn from 90,000 radio sources, coloured by the direction of the magnetic field"></noscript></div>
-<div class="legend"><p><span class="key to"></span>field points towards us <span class="key away"></span>away from us</p><p id="readout">Drag to turn the sky.</p><button id="spin" type="button" hidden>Pause</button></div>""" if "sky" in on else ""
+<div class="legend"><p id="readout">Drag to turn the sky.</p><button id="spin" type="button" hidden>Pause</button></div>""" if "sky" in on else ""
     n = len(shown)
     tz = [papers[k]["tease"] for k in shown if "tease" in papers[k]]
     tease = " ".join(tz) + (" Each has been reported by serious researchers. " if len(tz) > 1 else " It was reported by serious researchers. ") if tz else ""
@@ -239,7 +240,7 @@ def home(data, shown, c, titles):
 <p class="lead">{tease}We write down what would count as an answer, then look, and publish what we find either way.</p>
 {f'<p><a class="go" href="#questions">See the {n} questions</a></p>' if "questions" in on and n else ""}</div>"""
     note = ("<p class=\"skynote wrap\">Every point is a real radio source, 90,000 of the 333,174 usable ones in SPICE-RACS DR2. Magnetic fields along the way twist the source’s light, "
-            f"and the direction of the twist gives the colour.{f' {reads} of the papers here read their answers from this map.' if reads else ''}</p>") if sky else ""
+            f"and the direction of the twist gives the colour. The large patches are mostly the Milky Way’s own field, which we look out through.{f' {reads} of the papers here read their answers from this map.' if reads else ''}</p>") if sky else ""
     out = [masthead("", "method" in on, bool("questions" in on and shown)), f'<main id="main"><section class="hero{"" if sky else " plain"}">{intro}<div class="skybox">{sky}</div></section>{note}']
     if "claimed_and_measured" in on:
         out.append(chart(papers, shown))
