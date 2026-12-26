@@ -35,7 +35,7 @@ a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px
 .intro { padding-left: max(0px, calc((min(100vw, 1400px) - 1180px) / 2)); }
 .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.9rem); letter-spacing: -.02em; line-height: 1.02; margin-bottom: 1.4rem; }
 .skybox { min-width: 0; }
-.globe { position: relative; width: min(100%, 84vh); aspect-ratio: 1; margin-inline: auto; overflow: visible; }
+.globe { position: relative; width: min(100%, 74vh); aspect-ratio: 1; margin-inline: auto; overflow: visible; }
 .globe::before { content: ""; position: absolute; inset: 3%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #0d1529 60%, #142044 100%); }
 .globe canvas { position: relative; display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity 1.2s; border-radius: 50%; }
 .globe.ready canvas { opacity: 1; } .globe.held canvas { cursor: grabbing; } .globe img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
@@ -44,10 +44,11 @@ a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px
 .pin::before { content: ""; position: absolute; left: 0; top: calc(50% - 5px); width: 6px; height: 6px; border: 2px solid var(--star); border-radius: 50%; background: var(--night); }
 .pin.flip { padding: .35em 16px .35em 0; margin-left: 4px; } .pin.flip::before { left: auto; right: 0; }
 a.pin { pointer-events: auto; text-decoration: underline; } .pin.off { opacity: 0; pointer-events: none; }
+.skycap { max-width: 34rem; margin: 0 auto .9rem; font: 400 1rem/1.5 var(--sans); color: var(--dim); text-wrap: pretty; } .skycap strong { color: var(--star); font-weight: 600; } .nb { white-space: nowrap; }
 .legend { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; align-items: center; justify-content: center; font: 400 .9375rem/1.4 var(--sans); color: var(--dim); margin-top: .8rem; }
-.legend p { margin: 0; } #readout { flex-basis: 100%; order: 3; text-align: center; min-height: 1.4em; font-variant-numeric: tabular-nums; }
+.legend p { margin: 0; } #readout { flex-basis: 100%; text-align: center; min-height: 1.4em; font-variant-numeric: tabular-nums; }
 .legend button, .record button { font: 600 .875rem/1 var(--sans); color: inherit; background: none; border: 1px solid currentColor; border-radius: 3px; padding: .55em .9em; cursor: pointer; }
-.key { display: inline-block; width: .6em; height: .6em; border-radius: 50%; margin-right: .3em; } .key.to { background: var(--towards); } .key.away { background: var(--away); margin-left: .9em; }
+.key { display: inline-block; width: .6em; height: .6em; border-radius: 50%; margin-right: .3em; } .key.to { background: var(--towards); } .key.away { background: var(--away); }
 .skynote { margin-top: 2.2rem; margin-bottom: 0; font: 400 .9375rem/1.55 var(--sans); color: var(--dim); }
 
 section > h2, .open h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); letter-spacing: -.01em; margin-bottom: .8rem; }
