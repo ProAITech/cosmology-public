@@ -305,7 +305,7 @@ def paper(key, p, md, versions, method, questions):
             f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
-<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
+<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}, <span class="nb">{esc(date)}</span></p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
 <div class="sheet"><div class="wrap cols"><nav class="contents" aria-label="Contents"><h2>In this paper</h2><ol>{contents}<li><a href="#record">Tests, code and citation</a></li></ol></nav>
 <article class="text">{body}
 <section id="record" class="record"><h2>Tests, code and citation</h2>
