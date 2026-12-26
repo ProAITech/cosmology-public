@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="12" y="22" fill="#222" font-size="13" font-weight="bold">a  Cooling inside 0.2 Mpc, 3,583 spirals at z = 0.02–0.05</text>
+<line x1="175.0" x2="175.0" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="175.0" y="364" text-anchor="middle" fill="#333">−35</text>
+<line x1="206.9" x2="206.9" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="206.9" y="364" text-anchor="middle" fill="#333">−30</text>
+<line x1="238.8" x2="238.8" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="238.8" y="364" text-anchor="middle" fill="#333">−25</text>
+<line x1="270.7" x2="270.7" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="270.7" y="364" text-anchor="middle" fill="#333">−20</text>
+<line x1="302.7" x2="302.7" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="302.7" y="364" text-anchor="middle" fill="#333">−15</text>
+<line x1="334.6" x2="334.6" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="334.6" y="364" text-anchor="middle" fill="#333">−10</text>
+<line x1="366.5" x2="366.5" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="366.5" y="364" text-anchor="middle" fill="#333">−5</text>
+<line x1="398.4" x2="398.4" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="398.4" y="364" text-anchor="middle" fill="#333">0</text>
+<line x1="430.3" x2="430.3" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="430.3" y="364" text-anchor="middle" fill="#333">+5</text>
+<line x1="462.2" x2="462.2" y1="52" y2="348" stroke="#e3e3e3"/>
+<text x="462.2" y="364" text-anchor="middle" fill="#333">+10</text>
+<line x1="398.4" x2="398.4" y1="52" y2="348" stroke="#888"/>
+<line x1="302.7" x2="302.7" y1="52" y2="348" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="302.7" y="44" text-anchor="middle" fill="#b5462f" font-size="11">−15 μK</text>
+<line x1="226.1" x2="226.1" y1="52" y2="348" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="226.1" y="44" text-anchor="middle" fill="#b5462f" font-size="11">−27 μK</text>
+<line x1="379.6" x2="417.7" y1="73.6" y2="73.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="398.6" cy="73.6" r="6" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="77.6" text-anchor="end" fill="#222" font-weight="bold">SMICA (decides)</text>
+<line x1="377.9" x2="416.0" y1="109.6" y2="109.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="397.0" cy="109.6" r="4.5" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="113.6" text-anchor="end" fill="#222">NILC</text>
+<line x1="381.6" x2="419.8" y1="145.6" y2="145.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="400.7" cy="145.6" r="4.5" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="149.6" text-anchor="end" fill="#222">SEVEM</text>
+<line x1="380.2" x2="418.3" y1="181.6" y2="181.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="399.3" cy="181.6" r="4.5" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="185.6" text-anchor="end" fill="#222">Commander</text>
+<line x1="377.9" x2="426.0" y1="217.6" y2="217.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="402.0" cy="217.6" r="4.5" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="221.6" text-anchor="end" fill="#222">larger half</text>
+<line x1="369.8" x2="428.9" y1="253.6" y2="253.6" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="399.4" cy="253.6" r="4.5" fill="#2f5bb7" stroke="#2f5bb7" stroke-width="1.5"/>
+<text x="165" y="257.6" text-anchor="end" fill="#222">denser half</text>
+<line x1="351.3" x2="412.5" y1="289.6" y2="289.6" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="381.9" cy="289.6" r="4.5" fill="#7a7a7a" stroke="#7a7a7a" stroke-width="1.5"/>
+<text x="165" y="293.6" text-anchor="end" fill="#222">2MRS, z &lt; 0.02 (control)</text>
+<line x1="287.7" x2="329.3" y1="325.6" y2="325.6" stroke="#9a9a9a" stroke-width="2"/>
+<circle cx="308.5" cy="325.6" r="4.5" fill="#fff" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="165" y="329.6" text-anchor="end" fill="#222">injected −15 μK (test)</text>
+<text x="325.0" y="384" text-anchor="middle" fill="#333">δ, top hat (μK, ±1σ)</text>
+<text x="540" y="22" fill="#222" font-size="13" font-weight="bold">b  Radial profile (after the result)</text>
+<line x1="600" x2="950" y1="348.0" y2="348.0" stroke="#e3e3e3"/>
+<text x="592" y="352.0" text-anchor="end" fill="#333">−20</text>
+<line x1="600" x2="950" y1="301.8" y2="301.8" stroke="#e3e3e3"/>
+<text x="592" y="305.8" text-anchor="end" fill="#333">−15</text>
+<line x1="600" x2="950" y1="255.5" y2="255.5" stroke="#e3e3e3"/>
+<text x="592" y="259.5" text-anchor="end" fill="#333">−10</text>
+<line x1="600" x2="950" y1="209.2" y2="209.2" stroke="#e3e3e3"/>
+<text x="592" y="213.2" text-anchor="end" fill="#333">−5</text>
+<line x1="600" x2="950" y1="163.0" y2="163.0" stroke="#888"/>
+<text x="592" y="167.0" text-anchor="end" fill="#333">0</text>
+<line x1="600" x2="950" y1="116.8" y2="116.8" stroke="#e3e3e3"/>
+<text x="592" y="120.8" text-anchor="end" fill="#333">+5</text>
+<line x1="600" x2="950" y1="70.5" y2="70.5" stroke="#e3e3e3"/>
+<text x="592" y="74.5" text-anchor="end" fill="#333">+10</text>
+<text x="600.0" y="364" text-anchor="middle" fill="#333">0</text>
+<text x="658.3" y="364" text-anchor="middle" fill="#333">0.5</text>
+<text x="716.7" y="364" text-anchor="middle" fill="#333">1</text>
+<text x="775.0" y="364" text-anchor="middle" fill="#333">1.5</text>
+<text x="833.3" y="364" text-anchor="middle" fill="#333">2</text>
+<text x="891.7" y="364" text-anchor="middle" fill="#333">2.5</text>
+<text x="950.0" y="364" text-anchor="middle" fill="#333">3</text>
+<text x="775.0" y="384" text-anchor="middle" fill="#333">projected distance (Mpc)</text>
+<text transform="translate(560,200.0) rotate(-90)" text-anchor="middle" fill="#333">temperature minus rotation mean (μK)</text>
+<polyline points="600.0,256.3 623.3,256.3 623.3,171.7 658.3,171.7 658.3,163.0 716.7,163.0 716.7,163.0 775.0,163.0 775.0,163.0 833.3,163.0 833.3,163.0 950.0,163.0" fill="none" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="3 3"/>
+<polyline points="600.0,299.6 623.3,299.6 623.3,282.0 658.3,282.0 658.3,239.6 716.7,239.6 716.7,188.1 775.0,188.1 775.0,163.3 833.3,163.3 833.3,163.0 950.0,163.0" fill="none" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="8 4"/>
+<line x1="617.5" x2="617.5" y1="259.8" y2="172.8" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="617.5" cy="216.3" r="4.5" fill="#7a7a7a"/>
+<line x1="646.7" x2="646.7" y1="236.6" y2="164.4" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="646.7" cy="200.5" r="4.5" fill="#7a7a7a"/>
+<line x1="693.3" x2="693.3" y1="209.0" y2="148.9" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="693.3" cy="178.9" r="4.5" fill="#7a7a7a"/>
+<line x1="751.7" x2="751.7" y1="203.5" y2="149.4" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="751.7" cy="176.5" r="4.5" fill="#7a7a7a"/>
+<line x1="810.0" x2="810.0" y1="213.4" y2="162.2" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="810.0" cy="187.8" r="4.5" fill="#7a7a7a"/>
+<line x1="897.5" x2="897.5" y1="219.3" y2="173.0" stroke="#7a7a7a" stroke-width="2"/>
+<circle cx="897.5" cy="196.1" r="4.5" fill="#7a7a7a"/>
+<line x1="605.8" x2="605.8" y1="190.8" y2="93.1" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="605.8" cy="141.9" r="4.5" fill="#2f5bb7"/>
+<line x1="635.0" x2="635.0" y1="184.6" y2="88.7" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="635.0" cy="136.7" r="4.5" fill="#2f5bb7"/>
+<line x1="681.7" x2="681.7" y1="185.4" y2="92.2" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="681.7" cy="138.8" r="4.5" fill="#2f5bb7"/>
+<line x1="740.0" x2="740.0" y1="191.0" y2="100.1" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="740.0" cy="145.5" r="4.5" fill="#2f5bb7"/>
+<line x1="798.3" x2="798.3" y1="188.8" y2="99.2" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="798.3" cy="144.0" r="4.5" fill="#2f5bb7"/>
+<line x1="885.8" x2="885.8" y1="185.8" y2="98.2" stroke="#2f5bb7" stroke-width="2"/>
+<circle cx="885.8" cy="142.0" r="4.5" fill="#2f5bb7"/>
+<circle cx="764" cy="276" r="4.5" fill="#2f5bb7"/><text x="774" y="280" fill="#222" font-size="11">sample P, SMICA (3,583 galaxies)</text>
+<circle cx="764" cy="293" r="4.5" fill="#7a7a7a"/><text x="774" y="297" fill="#222" font-size="11">2MRS control, z &lt; 0.02 (630)</text>
+<line x1="754" x2="774" y1="310" y2="310" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="3 3"/><text x="780" y="314" fill="#b5462f" font-size="11">−15 μK top hat, after the beam</text>
+<line x1="754" x2="774" y1="327" y2="327" stroke="#b5462f" stroke-width="1.5" stroke-dasharray="8 4"/><text x="780" y="331" fill="#b5462f" font-size="11">−15 μK published shape</text>
+</svg>
