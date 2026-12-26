@@ -19,6 +19,7 @@ SITE = pathlib.Path(__file__).resolve().parent
 BASE = "https://proaitech.github.io/cosmology-public"
 REPO = "https://github.com/ProAITech/cosmology-public"
 NAME = "A Cosmology Inquiry"
+CC = "https://creativecommons.org/licenses/by-nc-nd/4.0/"   # the papers and figures; the code is under LICENSE
 TAGLINE = "Big claims about the universe, tested against public data by rules fixed before looking."
 SECTIONS = ("sky", "claimed_and_measured", "questions", "still_open", "method")
 MONTHS = {m: i + 1 for i, m in enumerate("January February March April May June July August September October November December".split())}
@@ -191,7 +192,7 @@ def footer(root):
     return f"""<footer class="foot"><div>
 <p>By Tony Tong, Pro AI Technology. The work is done with an AI system, Claude, which searches the literature, writes and runs the analysis and drafts the text. Tony Tong chooses the questions and answers for the results.</p>
 <p>Found a mistake? Please <a href="{REPO}/issues">open an issue</a>. Follow new papers and versions through the <a href="{root}feed.xml">feed</a>.</p>
-<p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Tony Tong.</p>
+<p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Tony Tong. Papers and figures: <a href="{CC}">CC BY-NC-ND 4.0</a>. Code: <a href="{REPO}/blob/main/LICENSE">MITNC-1.0</a>.</p>
 </div></footer>"""
 
 
@@ -305,7 +306,7 @@ def paper(key, p, md, versions, method, questions):
             + ("" if p.get("arxiv") else " and not yet on arXiv") + "."
             + (" The author has not finished reviewing the text or checking its references." if unreviewed else " Reviewed by the author.") + "</p>")
     meta = (f'<meta name="citation_title" content="{esc(title)}">\n<meta name="citation_author" content="Tong, Tony">\n<meta name="citation_publication_date" content="{iso(date).replace("-", "/")}">\n'
-            f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n')
+            f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
 <p class="by">Tony Tong, Pro AI Technology. Version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p>{warn}</div></div>
@@ -316,6 +317,7 @@ def paper(key, p, md, versions, method, questions):
 <h3>Run it yourself</h3><p><code>{esc(p["rerun"])}</code></p><p>The inputs are public catalogues. <a href="{REPO}/blob/main/DATA.md">DATA.md</a> gives each file’s source, size and checksum.</p>
 <h3>Versions</h3><ul>{"".join(f"<li>Version {n}, {esc(d)}. {esc(t)}</li>" for n, (d, t) in reversed(list(enumerate(versions, 1))))}</ul>
 <h3>Cite this version</h3><p>{esc(cite)}</p><pre id="bib" tabindex="0">{esc(bib)}</pre><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
+<h3>Licence</h3><p>© {year} Tony Tong. The text and figures of this paper are under <a href="{CC}">CC BY-NC-ND 4.0</a>: share them with credit, unchanged and not for commercial use. The code has <a href="{REPO}#licence">its own licence</a>.</p>
 <p>Read the plain-text source <a href="{REPO}/blob/main/papers/{key}/README.md">on GitHub</a>, or <a href="{REPO}/issues">report a mistake</a>.</p></section></article></div></div></main>
 {footer("../../")}
 <script>document.getElementById('copy').addEventListener('click',function(){{var p=document.getElementById('bib'),s=document.getElementById('copied');navigator.clipboard.writeText(p.textContent).then(function(){{s.textContent='Copied'}},function(){{getSelection().selectAllChildren(p);s.textContent='Selected: press Ctrl or Cmd and C'}})}});</script>"""

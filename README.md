@@ -105,9 +105,11 @@ Most tests from Entry 164 on were decided by a rule (the statistic, the null tes
 
 The code is under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright 2026 Tony Tong. It gives everyone the MIT License's permissions except Anthropic, PBC, its affiliates and the systems run for their benefit. Copies and derived works must keep the notice and the exclusion. That makes the code source-available, not open source. It covers the scripts, the results files and the READMEs in `code/` and `entries/`, and the website's code in `site/`.
 
-It does not cover:
+The papers in `papers/` and the figures in `papers/`, `code/` and `entries/` are under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0, [full text](papers/LICENSE)), copyright 2026 Tony Tong. Anyone may copy and share them with credit, unchanged and not for commercial use. For anything else, please ask in an [issue](https://github.com/ProAITech/cosmology-public/issues).
 
-- **The papers** in `papers/`, the figures anywhere in this repository, and the website's text. Their licence is not chosen yet. Until it is, please read, link and cite them; other rights are reserved.
+Neither licence covers:
+
+- **The website's own text and pictures**, outside the papers. Please read, link and quote them; other rights are reserved.
 - **Data from other people.** The small tables taken from published catalogues, and the raw files listed in `DATA.md`, keep the terms of their sources. The website's sky data is a sample of SPICE-RACS DR2 (CSIRO, CC BY 4.0).
 - **`code/neutron_li_prymordial.py`**, which edits and runs the source of PRyMordial (GNU GPL, version 3 or later).
 - **The fonts** in `site/fonts/`, under the SIL Open Font License (texts beside them).

@@ -27,4 +27,4 @@ To look at it first: `python3 site/build.py`, then open a local server in `_site
 
 ## Files
 
-`build.py` makes the pages (Python's standard library only). `style.css` and `sky.js` are the look and the turning sky. `assets/sky.bin` holds 90,000 random sources of the SPICE-RACS DR2 catalogue (Thomson et al. 2026, CSIRO, CC BY 4.0), five bytes each: right ascension, sine of declination, and rotation measure compressed to one byte; `make_sky.py` writes it. The fonts are STIX Two Text and Hanken Grotesk, under the SIL Open Font License (`fonts/OFL-*.txt`).
+`build.py` makes the pages (Python's standard library only). `style.css` and `sky.js` are the look and the turning sky. `assets/sky.bin` holds 90,000 random sources of the SPICE-RACS DR2 catalogue (Thomson et al. 2026, CSIRO, CC BY 4.0), five bytes each: right ascension, sine of declination, and rotation measure compressed to one byte; `make_sky.py` writes it. The fonts are STIX Two Text and Hanken Grotesk, under the SIL Open Font License (`fonts/OFL-*.txt`). The licence shown on each paper, CC BY-NC-ND 4.0, is set once at the top of `build.py`.
