@@ -81,7 +81,7 @@ details { margin-top: 1.4rem; font-family: var(--sans); font-size: .9375rem; col
 /* the papers */
 .band { padding-block: 2.6rem 3rem; background: url(assets/south.jpg) no-repeat calc(50% + 39rem) 1.2rem / 42rem; } .ask { font-size: 1.3rem; font-style: italic; color: var(--dim); margin-bottom: .8rem; }
 .band h1 { font-size: clamp(1.8rem, 3.6vw, 3rem); letter-spacing: -.01em; max-width: 17em; margin-bottom: 1rem; } .by { font: 400 1rem/1.5 var(--sans); color: var(--dim); margin-bottom: 1.8rem; }
-.band .answer { font-size: 1.5rem; } .band .lead { color: var(--star); } .status { font: 400 .9375rem/1.55 var(--sans); max-width: 70ch; margin: 1.6rem 0 0; padding: .8rem 1rem; border: 1px solid var(--dim); border-radius: 3px; color: var(--star); }
+.band .answer { font-size: 1.5rem; } .band .lead { color: var(--star); }
 .sheet { background: var(--page); color: var(--ink); padding-block: 3rem 5rem; } .sheet a { color: var(--link); }
 .cols { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 4rem; } .contents { position: sticky; top: 1.5rem; align-self: start; max-height: calc(100vh - 3rem); overflow-y: auto; font: 400 .9375rem/1.4 var(--sans); }
 .contents h2 { font: 600 .9375rem/1.4 var(--sans); color: var(--muted); margin-bottom: .6rem; } .contents ol { list-style: none; margin: 0; padding: 0; } .contents a { display: block; padding: .3rem 0; text-decoration: none; color: var(--ink); } .contents a:hover { text-decoration: underline; }

@@ -291,8 +291,6 @@ def iso(d):
 
 def paper(key, p, md, versions, method, questions):
     title = re.match(r"# (.+)", md).group(1).strip()
-    note = re.search(r"^> (.+)$", md, re.M).group(1)
-    unreviewed = "has not finished reviewing" in note
     body_md = md[md.index("\n## Abstract"):]
     body, toc = markdown(body_md)
     date, year = versions[-1][0], versions[-1][0].split()[-1]
@@ -303,14 +301,11 @@ def paper(key, p, md, versions, method, questions):
            f"  type        = {{Working paper, version {v}}},\n  year        = {{{year}}},\n  url         = {{{url}}}\n}}")
     tests = "".join(f'<tr><td>{esc(n)}</td><td>{esc(q)}</td><td>{esc(o)}</td><td><a href="{REPO}/{"blob" if pathlib.Path(c).suffix else "tree"}/main/{esc(c)}">code</a></td></tr>' for n, q, o, c in p["tests"])
     contents = "".join(f'<li><a href="#{i}">{esc(t)}</a></li>' for lv, t, i in toc if lv == 2)
-    warn = ("<p class=\"status\"><strong>Working paper.</strong> Not peer reviewed"
-            + ("" if p.get("arxiv") else " and not yet on arXiv") + "."
-            + (" The author has not finished reviewing the text or checking its references." if unreviewed else " Reviewed by the author.") + "</p>")
     meta = (f'<meta name="citation_title" content="{esc(title)}">\n<meta name="citation_author" content="Tong, Tony">\n<meta name="citation_publication_date" content="{iso(date).replace("-", "/")}">\n'
             f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
-<p class="by">Tony Tong, Pro AI Technology. Version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p>{warn}</div></div>
+<p class="by">Tony Tong, Pro AI Technology. Version {v}, {esc(date)}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
 <div class="sheet"><div class="wrap cols"><nav class="contents" aria-label="Contents"><h2>In this paper</h2><ol>{contents}<li><a href="#record">Tests, code and citation</a></li></ol></nav>
 <article class="text">{body}
 <section id="record" class="record"><h2>Tests, code and citation</h2>
@@ -333,7 +328,7 @@ METHOD = f"""<div class="band"><div class="wrap"><h1>How we work</h1><p class="l
 <h2>What came after is marked</h2><p>Checks thought of once the answer is known are useful, but they are weaker evidence. The papers label them as made after the result.</p>
 <h2>Negative answers are published</h2><p>Most of the claims tested here did not show up. That is reported as plainly as a detection, with the size of effect the data can rule out.</p>
 <h2>An AI system does much of the work</h2><p>Claude, made by Anthropic, searches the literature, writes and runs the analysis code, makes the figures and drafts the text. It also writes each test’s decision rule. Tony Tong chooses the questions, directs the work and takes responsibility for it. The AI system is not an author, because it cannot take responsibility. Anthropic took no part. In the papers the author calls the system Kristy AI Birkeland, after Kristian Birkeland, who explained the northern lights.</p>
-<h2>What the labels mean</h2><ul><li><strong>Working paper:</strong> written up and public, not peer reviewed. The page says whether the author has finished reviewing it.</li><li><strong>Preprint:</strong> also posted on arXiv.</li><li><strong>Published:</strong> accepted by a journal after peer review.</li></ul><p>Each paper keeps one address for good. When it changes, the version number goes up and the change is listed at the end of the paper.</p>
+<h2>What the labels mean</h2><ul><li><strong>Working paper:</strong> written up and public, not peer reviewed. Its declaration of AI use says whether the author has finished reviewing it.</li><li><strong>Preprint:</strong> also posted on arXiv.</li><li><strong>Published:</strong> accepted by a journal after peer review.</li></ul><p>Each paper keeps one address for good. When it changes, the version number goes up and the change is listed at the end of the paper.</p>
 <h2>Check us</h2><p>The <a href="{REPO}">code, results and data list</a> are public, and several papers can be rerun with one command. If you find a mistake, please <a href="{REPO}/issues">open an issue</a>.</p>
 </article></div></div>"""
 
