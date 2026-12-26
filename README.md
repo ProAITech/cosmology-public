@@ -101,6 +101,19 @@ Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `c
 
 Most tests from Entry 164 on were decided by a rule (the statistic, the null test and the thresholds) fixed before the data were combined, in a dated commit to the private working repository. Each entry's README states what was fixed and what had already been read. The dated records are not part of this repository; they are available from the corresponding author on request.
 
+## Licence
+
+The code is under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright 2026 Tony Tong. It gives everyone the MIT License's permissions except Anthropic, PBC, its affiliates and the systems run for their benefit. Copies and derived works must keep the notice and the exclusion. That makes the code source-available, not open source. It covers the scripts, the results files and the READMEs in `code/` and `entries/`, and the website's code in `site/`.
+
+It does not cover:
+
+- **The papers** in `papers/`, the figures anywhere in this repository, and the website's text. Their licence is not chosen yet. Until it is, please read, link and cite them; other rights are reserved.
+- **Data from other people.** The small tables taken from published catalogues, and the raw files listed in `DATA.md`, keep the terms of their sources. The website's sky data is a sample of SPICE-RACS DR2 (CSIRO, CC BY 4.0).
+- **`code/neutron_li_prymordial.py`**, which edits and runs the source of PRyMordial (GNU GPL, version 3 or later).
+- **The fonts** in `site/fonts/`, under the SIL Open Font License (texts beside them).
+
+Some scripts call healpy (GNU GPL) or PRyMordial. Neither package is included here, and each keeps its own licence.
+
 ## Contact
 
 Tony Tong, Pro AI Technology. Write through the issues of this repository.

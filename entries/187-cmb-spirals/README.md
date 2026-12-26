@@ -19,7 +19,7 @@ The claim (Hansen et al. 2025, A&A; arXiv:2411.15307) is that the CMB is colder 
 
 - `power.py`: noise of the disc stack on random positions, run before the rule.
 - `predict.py`, `predict.json`: the share of a 0.2 Mpc top hat, and of the published profile, that Planck's beam keeps.
-- `healpix.js`: HEALPix ang2pix (RING), checked against healpy on 242,001 points.
+- `healpix.js`: the HEALPix pixel (RING order) that holds a direction, written from the published geometry (Górski et al. 2005). It gives healpy's pixel on 2.4 million points at Nside 1 to 4096. The galaxies were encoded with an earlier port of HEALPix's own routine, checked on 242,001 points; this file replaced it on 25 December 2026 because HEALPix's code is under the GPL. Both give the same pixel on all 2.4 million points, so no result changes.
 - `prep_maps.py`: the maps as int16 files.
 - `stack.py`: the stack, the rotation null, the injection test (`synthetic`) and the decision.
 - `encode.js`, `decode.py`: the browser read-out and its decoding.
