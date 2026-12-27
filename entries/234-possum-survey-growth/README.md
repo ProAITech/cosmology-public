@@ -1,6 +1,13 @@
 # Entry 234: the Faraday growth on POSSUM's survey sight lines
 
-**Status: rule frozen, not run.** Workbench section 234 (`possumgrowth`). The rule was fixed on 8 December 2026 before any POSSUM survey catalogue was downloaded or read. The catalogues sit behind a CASDA login, which the user holds.
+**Status: run on 26 December 2026. Replicated.** Workbench section 234 (`possumgrowth`). The rule was fixed on 8 December 2026 before any POSSUM survey catalogue was downloaded or read. Amendment 1 (26 December, commit 956da4e) added an upper limit of 30% on fractional polarisation, before any rotation measure was read.
+
+**The result.** On 5,836 quasar sight lines no earlier test used, the variance slope is Δ = +94.0 ± 17.6 rad²/m⁴ per unit log₁₀(1+z) above shuffled redshifts, t = +5.33 (the rule asked for 2). Without the amendment t = +5.71 on 6,190.
+
+- **Flux split:** carried by brighter sources (t = −5.57). After the result, the driver is weak polarisation: at equal flux the less polarised half grows by +185 ± 37 and the more polarised half by +66 ± 17.
+- **Leakage:** sources truly at 1% polarisation or more keep +60 ± 14 (t = +4.29).
+- **Sky:** neighbours about 7′ away, given the quasars' redshifts, show +19 ± 13.
+- **With the union of Entries 171–174:** +80.8 ± 13.4 (6.0σ, post hoc). Same telescope and band, so another telescope should check it.
 
 **The question.** Across the 10,449 SPICE-RACS DR2 sight lines of Entries 171–174, the rotation-measure scatter of quasars grows with redshift. Entry 188's variance slope, in Entry 196's configuration, is G = 62.8 ± 20.6 rad²/m⁴ per unit log₁₀(1+z). Two earlier checks:
 
@@ -40,15 +47,19 @@ Mock catalogues run through the whole chain: 5 of 5 replicate with the growth; w
 ## Files
 
 - `footprint.py`: the CASDA listing (`casda_as203.csv`, public TAP, 8 December 2026) and the footprint and quasar counts. It uses positions only and reads no catalogue (`footprint.json`).
-- `possum_growth.py`, with four modes:
+- `fetch_casda.py`: fetches the listed files from CASDA request pages and checks each MD5 (`manifest.json`).
+- `possum_growth.py`, with seven modes:
   - `synthetic`: power on skies built from the union's residuals, and the chain on mock catalogues (`synthetic.json`).
   - `header`: column names and units of one downloaded file, with no values.
   - `sample`: counts and matches, with no rotation measure read (`sample.json`).
-  - `run`: the frozen test (`results.json`).
+  - `prepare`: reads the rule's columns of all files into `work/` (git-ignored), the rotation measures in a file of their own. `check_reader` compares the fast reader with astropy's.
+  - `run`: the frozen test with amendment 1 (`results.json`).
+  - `limits`: the primary test as first frozen, and with a 70% limit (`results_limits.json`).
+- After the result: `posthoc_fraction.py` (bands of polarised fraction, `posthoc_fraction.json`), `extra_columns.py` (more columns into `work/`), `posthoc_sources.py sources | sky | union` (`posthoc_sources.json`, `posthoc_sky.json`, `posthoc_union.json`), `figure.py` (`figure.svg`, Fig. 280).
 
 ## Data
 
-- POSSUM pipeline polarisation catalogues: the 540 EMU-field files in `casda_as203.csv` with quality GOOD or UNCERTAIN, as VOTables (`selavy-image.i.EMU_<tile>.SB<n>.cont.taylor.0.restored.conv.polarisation.xml`) under `data/possum-casda-as203/` (git-ignored). They are downloaded from CASDA (https://data.csiro.au/domain/casdaObservation) with a CASDA account. Sizes and checksums are to be recorded on download.
+- POSSUM pipeline polarisation catalogues: the 540 EMU-field files in `casda_as203.csv` with quality GOOD or UNCERTAIN, as VOTables (`selavy-image.i.EMU_<tile>.SB<n>.cont.taylor.0.restored.conv.polarisation.xml`) under `data/possum-casda-as203/` (git-ignored). They were downloaded from CASDA (https://data.csiro.au/domain/casdaObservation) on 26 December 2026 with the user's account, licence CC BY 4.0: 540 files, 11.63 GB, 11,903,262 rows. Name, size, MD5 (CASDA's own) and SHA-256 of each file are in `manifest.json`. To fetch them again, request the files at CASDA (at most 100 per request) and pass the request pages to `fetch_casda.py`.
 - Redshifts:
   - Milliquas v8, type Q (`data/milliquas-v8/milliquas.zip`)
   - DESI DR1 QSO (`data/desi-dr1-qso/QSO_cat_iron_cumulative_v0.fits`)
@@ -57,4 +68,4 @@ Mock catalogues run through the whole chain: 5 of 5 replicate with the growth; w
   All three come through Entry 174's loaders; sources and checksums are in `entries/174-quaia-replication/README.md`.
 - SPICE-RACS DR2 comes through Entry 171's cache (`entries/171-spice-faraday-redshift/README.md`).
 
-Run from the repository root: `.venv/bin/python -I entries/234-possum-survey-growth/possum_growth.py synthetic | header | sample | run`.
+Run from the repository root: `.venv/bin/python -I entries/234-possum-survey-growth/possum_growth.py synthetic | header | prepare | sample | run | limits`, then `extra_columns.py`, `posthoc_fraction.py`, `posthoc_sources.py` and `figure.py`.

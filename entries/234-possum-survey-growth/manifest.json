@@ -1,0 +1,2702 @@
+{
+"selavy-image.i.EMU_0000-60.SB72946.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21540086,
+"md5": "454648ed193451103f068bd3bbd89045",
+"sha256": "8c50d72e8f6bcc4b50dddfe31e1624b24bd6271cbd93d1ee479dd9b4d1a58aa2"
+},
+"selavy-image.i.EMU_0000-64.SB60335.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24390870,
+"md5": "9c4b5579235b302132bcedbd7a404497",
+"sha256": "cf885535d909b13c215bfe22c74a69425315be3cbf04a13a098620934f9c854a"
+},
+"selavy-image.i.EMU_0000-73.SB70462.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27096864,
+"md5": "2f41a9147e5e53108185071fa0934111",
+"sha256": "2ffa60161e17681330379d814a1ecb30844d5d8eeebb3b0faaa866e56d93be94"
+},
+"selavy-image.i.EMU_0000-87.SB85522.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26846486,
+"md5": "6110477a9db4e576d491e8cc46cd1761",
+"sha256": "a7c282a759e5d003db852ef048671e310da9d457e81c71fbef4ee9cda961e853"
+},
+"selavy-image.i.EMU_0016-51.SB83843.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30067286,
+"md5": "6d039f41e51d539609747f8fa24809f5",
+"sha256": "b345f371ab84b88307e553cce7e65bcb5f2bbde638103a9f343aa8c3c087cb14"
+},
+"selavy-image.i.EMU_0018-55.SB71968.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28167014,
+"md5": "0df1c1fa34db497e9e85a889e5d5131b",
+"sha256": "1c8944780a5ca28266a0dd014eeec7247a20622d19dd6b3896d1cfeb7fb4c4fd"
+},
+"selavy-image.i.EMU_0021-04A.SB62465.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14014315,
+"md5": "17ddba8d4fe6e2065689769f0bf91de0",
+"sha256": "0303dbef5d1502258a6c385585c028524836fa6043077d37a6af24a51bae3a38"
+},
+"selavy-image.i.EMU_0021-04B.SB62618.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13556065,
+"md5": "25125d0466eddec3923150a73eb92222",
+"sha256": "d19f476e5bb69614d96fd2e8ec89a176bbaa47067e0ba35cadc67a1eb3f47655"
+},
+"selavy-image.i.EMU_0021-09A.SB53313.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16106583,
+"md5": "35af92beeddadff96f722f5e70b847ce",
+"sha256": "32bd83b62cf628fee3b8371f9d50702d785aaa78c39a3179fba3c8b66d39462f"
+},
+"selavy-image.i.EMU_0021-09B.SB62559.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15001481,
+"md5": "76f67cc16da32c8918011f6a294754de",
+"sha256": "54a337340153a847555a3d77e1642ef4d9f29421eeab75ea879afc86025f99b9"
+},
+"selavy-image.i.EMU_0026-37.SB62587.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26659044,
+"md5": "083eeab0abca3f65eace4cb4f0d20503",
+"sha256": "f7dcc2f52604a38af37f0b88898b538e578a42d3340b8f89f393397e6c399c79"
+},
+"selavy-image.i.EMU_0027-69.SB60585.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29185958,
+"md5": "e8a3d8210e42446e603d16f394f6b546",
+"sha256": "81a0acb64431e53b173dbb42f1850c8fa9e7fd6e55e7b4331ad4718c0cf70b19"
+},
+"selavy-image.i.EMU_0041-60.SB60329.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26025948,
+"md5": "b0ed31394ecc95b804294d18196aca67",
+"sha256": "beca136b36c56c7e8da471cc363d916a64e8ea58c2ab944c771807b4acf1d3fa"
+},
+"selavy-image.i.EMU_0046-64.SB61060.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30055014,
+"md5": "f29bb87552c9195ade56dc58bf39b588",
+"sha256": "0e79b7f144e617750e47bec4d93fed349df064c06db63c7eb74effc41cb3a690"
+},
+"selavy-image.i.EMU_0049-51.SB46951.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30924214,
+"md5": "7f39deb8831440c4b41a7c3efb6df003",
+"sha256": "e5e9fde786a28a3d75ee16a9d6515954d076236aacd47df43cea149ce52226f9"
+},
+"selavy-image.i.EMU_0052-37.SB46971.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27594033,
+"md5": "ffbf46510be1896f99aae1c5860204ea",
+"sha256": "180fbec958435a4de5622affe8416e80cf3d2bf05079cd880dcf24dd46fa0d69"
+},
+"selavy-image.i.EMU_0054-14.SB54773.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19115590,
+"md5": "f58ab64c3834dcb83bc68b21919e1df0",
+"sha256": "065c65c266ac43d073b0af46167b60b5375e2202cbaeee3ebbee7ca7e3b5f320"
+},
+"selavy-image.i.EMU_0054-55.SB59565.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29930646,
+"md5": "a3a22cdd5d42071a66f04fcfea24b49b",
+"sha256": "2b69061d218b3c71cd234760f80cc55881f81a1b222e6dc55864d3eb469e8743"
+},
+"selavy-image.i.EMU_0104-04A.SB85722.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16070471,
+"md5": "edf43168b342174414118f1ad0bdc039",
+"sha256": "5c20e1ba23e3380adaf870a72d71b0bb6bbe8e7fd9a42028f07275dd39368ad8"
+},
+"selavy-image.i.EMU_0104-04B.SB85737.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16734151,
+"md5": "493512dfd3b71fe8b5f55b3207429df1",
+"sha256": "2bc03ae8d881e4567555ec6aff9477b76ed8ee9685a8f641a72db8523dadfd31"
+},
+"selavy-image.i.EMU_0104-09A.SB62459.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15188215,
+"md5": "f922ef6651b618175e395aeeb5cca622",
+"sha256": "9c5d2aee7ac108d2c13e889151e13e4ec453c70a8a3c8747e2e507e64dc8aff5"
+},
+"selavy-image.i.EMU_0104-09B.SB62584.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16331063,
+"md5": "4f5637e6a370ce0089f30bfe82f08059",
+"sha256": "6adb8dc3ae05175fab111c9019eaf9177fc0a00afa7b694e5db4614d6169ba7e"
+},
+"selavy-image.i.EMU_0109-41.SB73650.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28199222,
+"md5": "d95aa0cf405964efc87d60d074d1fb7f",
+"sha256": "40fe8119368980f6013f0da478f662ef93d982add08969ddb5956e19e57a4985"
+},
+"selavy-image.i.EMU_0113-72.SB72956.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26484391,
+"md5": "90c85c73b7b8c68bed79f9920ecac848",
+"sha256": "070e234ba6189d0e06b67c1a51d76dca7a87e6944c11070460baa2575763c563"
+},
+"selavy-image.i.EMU_0114-46.SB59891.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30670606,
+"md5": "d9eb9097b05e5a57fac9fcfab6528f98",
+"sha256": "988a795e5f3273cec8be41cc82a2c83a0111a4470cbbf210b90f290eb7d1064d"
+},
+"selavy-image.i.EMU_0118-37.SB46986.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27808822,
+"md5": "14eeb82dc9076ea8b1134dd1a2681858",
+"sha256": "317af73411a044849037e9de65e4e90f9c89c226bc4d44df0221184403e9dc66"
+},
+"selavy-image.i.EMU_0121-51.SB60320.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26850390,
+"md5": "649637858e2c229981f7127482b5d4d5",
+"sha256": "85d8a45dfeee0b8367ed087d48cf00e14d8010ee28e4baa4e68a91731e688436"
+},
+"selavy-image.i.EMU_0122-60.SB61065.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30806739,
+"md5": "75e7a9c311d407ae5546f5ab25721f36",
+"sha256": "f1cfb1c49890c56b1bd7a2668f79001eb66911610232a657fc27966e83f3f43a"
+},
+"selavy-image.i.EMU_0124-28.SB74455.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25738710,
+"md5": "377394769d85c397c4daf4205c257e4e",
+"sha256": "02913dafa520ab6f42396efed988c887d5cc3701d8fe5d07fa36f38837abf1c8"
+},
+"selavy-image.i.EMU_0125-04A.SB64392.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15190042,
+"md5": "630938ebf3254fd6f31c1935463e9721",
+"sha256": "1a8071d321d8b14f14179e1b93ac6023a057188a5150d56003a0bd2ebd6facd8"
+},
+"selavy-image.i.EMU_0130-55.SB84261.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30723364,
+"md5": "64c5ae05058bf2625423950fd380e6bb",
+"sha256": "dab8170d81dc279ba439ecfc7a88cf7e3d32657f024cc3786fd9bee4a15b784f"
+},
+"selavy-image.i.EMU_0132-64.SB61082.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29806694,
+"md5": "bbad7865969ee1514b3cecdda4eb63b4",
+"sha256": "de5ab570f4bb5b534b720660947464f0c55855462ce22d0d61464bd11c4037cf"
+},
+"selavy-image.i.EMU_0136-41.SB73772.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27178808,
+"md5": "65274fa6c6a33575f6fa75974c0733a4",
+"sha256": "81938ad557a08064f0fc106b72594574abc718ebcc85cf4427f7799f60a4fc5b"
+},
+"selavy-image.i.EMU_0144-37.SB74312.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28688198,
+"md5": "0332a8fd81ff01b47d99aee5faf419fe",
+"sha256": "4156438f3a11079c3f38ef8c36e19525e3fea8c0cd20865cc1b39a12cca5509c"
+},
+"selavy-image.i.EMU_0144-46.SB46966.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30278102,
+"md5": "2c0ff7feb064adae924763e5271f6a30",
+"sha256": "9ce53ac4aa525571d7bdf174c87cfc7d1c867a9b064c4a06597fd29f6d022952"
+},
+"selavy-image.i.EMU_0147-04A.SB85605.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16307639,
+"md5": "6013aad42045f972f59be1ae5556b1f0",
+"sha256": "605e1518c7246fdddeb22ae835f8da104f57f1fe7ab601ced6fcf1571166b167"
+},
+"selavy-image.i.EMU_0147-04B.SB85672.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15848919,
+"md5": "9243f816c480f578d2df5e01fa5317ee",
+"sha256": "72f24e88ed1810ac1be3e8809a2f5b0058d5baec9b49698e19e9ee92bf518713"
+},
+"selavy-image.i.EMU_0154-51.SB47136.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29077622,
+"md5": "d26c3d99347151f1370515ce51b940ad",
+"sha256": "ff018c621ca82b71a728b7e110b074927ccc45893b38999abf63f9811bfd73da"
+},
+"selavy-image.i.EMU_0203-60.SB62222.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27960102,
+"md5": "0b630b41c72a0a5d476d408312285f0e",
+"sha256": "1e2aed4415c45d1714730b56f71974c5f8f3b0118c96fa328314daf3fea70dd4"
+},
+"selavy-image.i.EMU_0204-41.SB50415.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27894710,
+"md5": "dcfae645c024ed26d5ea3afc63d1a0fa",
+"sha256": "826ea4f03e6cc4f94caef95dd33ff6c10a3cdd41b64b435031dbdee714de1fdd"
+},
+"selavy-image.i.EMU_0205-55.SB46946.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28345346,
+"md5": "359b82d07ad2c86f5a9436d438e3bee0",
+"sha256": "32c689cf7348e92906d919f05e3ae64f8628c77920378ea60e75045212d13031"
+},
+"selavy-image.i.EMU_0208-04A.SB53183.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11050903,
+"md5": "b96ea8dc8e0dddbb57f34504ce32bf1c",
+"sha256": "611fcc834e2e7a4034cf8254a1de139e365c93ec292ff8944c754e5171219947"
+},
+"selavy-image.i.EMU_0208-04B.SB65905.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15911383,
+"md5": "bb5cd1a6a604f3472e4b604004bf45a3",
+"sha256": "dc67aea198c9e50b1afcc8e4ee85e9f53e854125a7214a7b1066fd1384a266d5"
+},
+"selavy-image.i.EMU_0208-09A.SB54807.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14444591,
+"md5": "c59cdb420ddea5ea8e679c28c193d8e9",
+"sha256": "9ff7c3f11f5a9329d59cd4e2a2e98dbd391ce2f32fe1e49f7a22fb38bd8a7f39"
+},
+"selavy-image.i.EMU_0208-09B.SB59253.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15172456,
+"md5": "19807f578c91812c7e378a89f5da0147",
+"sha256": "6783d7a59e31de4f74bbd57ccc6b32a8a64a192db58cacb06054acfc9408fd93"
+},
+"selavy-image.i.EMU_0210-37.SB74458.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27584263,
+"md5": "e9688df035fa704df0658f4582534e18",
+"sha256": "9ec57ef01552b94f10901641b70bf7776ba040447795acb89305683979f55200"
+},
+"selavy-image.i.EMU_0212-28.SB50423.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27396950,
+"md5": "a4301df3bfc91b403694eef0cf6b225c",
+"sha256": "4b174f1ad29c1c7d9aadef4aad085ccb3e0b10fba9c17413436d28480e223c95"
+},
+"selavy-image.i.EMU_0214-46.SB47130.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28522183,
+"md5": "8339ff386e1e60e62d6e871ac7c3ebaf",
+"sha256": "1352519f19de805cf63a00a6c8cf8e8cc1c244695c4bfa4534e4b69cdba5f7fc"
+},
+"selavy-image.i.EMU_0219-64.SB46925.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28849657,
+"md5": "b786d0f3ecc3bc7e8abeb1fdc1247bef",
+"sha256": "ac3b89accf8b9af7134dd35a6288f7831c6556c3e2befb3384b0fd2ab8e9945d"
+},
+"selavy-image.i.EMU_0227-51.SB47034.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28126022,
+"md5": "13673d093e85dbdefc5ec8aa96ab10e2",
+"sha256": "fa2cc7afb0d7611a8104ee4f909f09686298e6079b61dc490b91e8b291609db8"
+},
+"selavy-image.i.EMU_0230-04A.SB55326.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13574084,
+"md5": "fbd3594b7baada5cbd1fd250dcf0fae3",
+"sha256": "8df37a44f36687763a69d3e16e7fa76c4c728cebc0ae4361c711c69ff4fd8881"
+},
+"selavy-image.i.EMU_0230-04B.SB64929.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13408919,
+"md5": "74d032c127835bd8439704cc34f3f90d",
+"sha256": "7a1da40d85cf72f30d365859bfaf7a1ae857e9608390011fe7910ba8e81b2682"
+},
+"selavy-image.i.EMU_0230-09A.SB74272.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15906183,
+"md5": "1725f8c448f909686e688abd2da53be4",
+"sha256": "72212167a5a3bb3b86ab39022487a8dea9b23883fee7a1af841d589526c59b21"
+},
+"selavy-image.i.EMU_0230-09B.SB74411.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16544164,
+"md5": "4c64ac36a8a06c9269d2f3717c070bdd",
+"sha256": "594a75cb796bac1aa40d1ca6bf723a2ebdb3042ae4e6bd7705db2f24f29a0f67"
+},
+"selavy-image.i.EMU_0232-41.SB74304.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30624687,
+"md5": "c795a7fb0814b3e87983da9e8e3736a8",
+"sha256": "dd1be9e5ca10e97c790116c503a285ff332c52af92e98090062a012308a4de18"
+},
+"selavy-image.i.EMU_0237-37.SB74400.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29031750,
+"md5": "1d7f8ad81fcb91820055ded0f68b44d1",
+"sha256": "0197835d3143f11b304c6e4898a36252b78666361638806e7e51aca79af98796"
+},
+"selavy-image.i.EMU_0239-23.SB86614.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21376006,
+"md5": "f7e20a4166aae5f2d55ee7b397a3b765",
+"sha256": "f9b9744097a09512a9872d7f794bf793f262814079ae2f199c881b43f3ad0dc5"
+},
+"selavy-image.i.EMU_0242-55.SB49990.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28439318,
+"md5": "23713e16e65f7855291c7f0882311219",
+"sha256": "6712cf7ae0f8da881dd85f10eccadfee86ba5c25817a441ae824b698b8a4ad85"
+},
+"selavy-image.i.EMU_0244-46.SB49992.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28045990,
+"md5": "150a719cc2d018ea16a4f2066543a56c",
+"sha256": "bd8ed7c819d92d03bcdcc17c5df7e06395183e137840ffcca7019dd5d1c8eff8"
+},
+"selavy-image.i.EMU_0244-60.SB62551.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29062464,
+"md5": "783739b3722fef449d3c301a447dccd8",
+"sha256": "3812d5936fa606d984e2a299b01e9e829efd6b577ea6184d7fd9fb0d9ab365b2"
+},
+"selavy-image.i.EMU_0251+04A.SB87072.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13365006,
+"md5": "dffb9088083e72ea604ee7cd92ccdd15",
+"sha256": "0509d319ae85b7b43e520ddba33dc4a17b642f7957767ac8cae58e01150fcdd3"
+},
+"selavy-image.i.EMU_0259-41.SB85614.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29551958,
+"md5": "721375c7f1f9d091de5d2e4852e352a7",
+"sha256": "fcc7009a574a903ccda551eb02f15cb3ebdf54c58376b5283afe25a15abc9927"
+},
+"selavy-image.i.EMU_0259-51.SB59094.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26478534,
+"md5": "d795f2f76845176e0e97766a7d82ae5e",
+"sha256": "9df492066fcab259474500ecd02899c1e877d1e8128963d3a570f79496338c1a"
+},
+"selavy-image.i.EMU_0303-37.SB85653.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28846310,
+"md5": "bee402ef26889c7c99cf097bf49add42",
+"sha256": "df889061c364e8ed66cfb7cc855589dc082d41609c955db9ca6f0a1ef31edf4a"
+},
+"selavy-image.i.EMU_0305-64.SB61034.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28753590,
+"md5": "53c25f9aa042e126c9074215d0ecc787",
+"sha256": "d0c8940e15b1c53fb6cd58f775b5ca02ffd38f9a8e0d4374cb7c54cec3d5533a"
+},
+"selavy-image.i.EMU_0313-69.SB46982.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24376230,
+"md5": "038f4989f38d640f1b0eac664c0fa72a",
+"sha256": "3ff92493613692866246c46943da2dd2774893f82fb1a57ebc3fd4ccb8cabe25"
+},
+"selavy-image.i.EMU_0314-46.SB59159.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26461690,
+"md5": "5ebf8303fb22db058553f23a94dc3b4a",
+"sha256": "3dd1d6afe4b78c465f1c48ebc1dd5bf2ac627cd41a1dbd4ea8407ec04ca88a58"
+},
+"selavy-image.i.EMU_0315-72.SB70511.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26362036,
+"md5": "c80efb20835b5d08efe37770f37d3989",
+"sha256": "62d4d4213ef702f42242395f2cda0210a9f117db3f3b18c20377570ea3ef0f7f"
+},
+"selavy-image.i.EMU_0317-55.SB50011.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29923814,
+"md5": "33209bec30f06862462a4f6aba5a82f3",
+"sha256": "8df768eacd3bf389e33cae2cdadcba8a89a0cb891ced08f662e0301281d6c9b7"
+},
+"selavy-image.i.EMU_0327-41.SB85695.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 31473702,
+"md5": "a26ab142fe7c22ffe09cbf10d74986e2",
+"sha256": "2a64d39d8bde0b53d72aa44698e4a3c919c05e57c04dc71d94f1dc7f392c8f51"
+},
+"selavy-image.i.EMU_0332-51.SB50787.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30657905,
+"md5": "b3eddfacf4b2fc6d6da67043c64e0eaa",
+"sha256": "2c5b8369d35eef096122a216365feab804c9280d0e1a3249a8e88f3abf23df2a"
+},
+"selavy-image.i.EMU_0334-09A.SB80893.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12277736,
+"md5": "705f236b494b486c380e554687f6f362",
+"sha256": "e3cbbfeb2913719fc186306a25f8deff879f32af436510c8edc4df6242581089"
+},
+"selavy-image.i.EMU_0334-09B.SB80927.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13161016,
+"md5": "d77c392e164ba5e04e226526e5536209",
+"sha256": "cd8532f27dc906c7121c25eff2ef36bfecfadb6688f5ed4e945bdabc772d4c35"
+},
+"selavy-image.i.EMU_0344-46.SB59442.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30015039,
+"md5": "fc87e5d1f9a0a0c221f67dfcd5969391",
+"sha256": "e9d30cc731eaf828933ca451ba35e055f50134d0a145c3bed0a1302268f8ee20"
+},
+"selavy-image.i.EMU_0354-55.SB59481.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30080498,
+"md5": "d6261e0888e8755553f292e42fbf3a7a",
+"sha256": "f905452b48f1da86324f3ac2be8066a6691080bd8ea33811c96668918c20ea66"
+},
+"selavy-image.i.EMU_0355-32.SB75104.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29347748,
+"md5": "3ae86fd3a1832a3704158b25a3cf5a09",
+"sha256": "e3a4d9dba050a8e87e1619468e81f4bc16e9f0bf1a7921c3112c84f54c964e2f"
+},
+"selavy-image.i.EMU_0355-37.SB64183.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25423139,
+"md5": "3bea6146ef6643fc36a9d8cd42adf694",
+"sha256": "c3da9120668a9fd441ea34ad32ae19b1d059a277df3ae903cf0e59da95cde0e6"
+},
+"selavy-image.i.EMU_0355-41.SB73533.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29154726,
+"md5": "764baae08eec8f895d59adeae681abbd",
+"sha256": "3abacb4e66d8b4cfed7961c1dfc97ed870d2ee1d08ab68bf0792ab6e5c88559f"
+},
+"selavy-image.i.EMU_0356-09A.SB64403.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14929183,
+"md5": "62ef55daa0f60479c0079a0044d07e8f",
+"sha256": "b15a4e6787834d179fe592a771c3759dc6328bf850ffd45455717132da2e038b"
+},
+"selavy-image.i.EMU_0405-51.SB71454.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27354982,
+"md5": "2f7eba3e5642c96d1346e35ee2385ac3",
+"sha256": "5f5525819186d247105de949e5431ce95776bd92fb89d458a4db6e723be627e8"
+},
+"selavy-image.i.EMU_0406-60.SB73251.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27525782,
+"md5": "22a6b6ae06df881eeb12187c883cd160",
+"sha256": "9c2e635f83eafe2d0f6fbcf13797481a8b71f094404d30423be7188a5699d187"
+},
+"selavy-image.i.EMU_0409-69.SB46962.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26670768,
+"md5": "68f0ac7800822533b0993e3794673d0c",
+"sha256": "ff8ff537636abca72c3f44974612d9f4e171ba62e079589d9cb900251dc5f5b5"
+},
+"selavy-image.i.EMU_0409-69.SB48567.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24911889,
+"md5": "4626d8ab17855e1e61938d48a702b020",
+"sha256": "e004589c262042918697ca889ee7b3722d61f63e1a9393886675705394f18456"
+},
+"selavy-image.i.EMU_0409-69.SB48589.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24358089,
+"md5": "e8e482c2b18b8cc31921034c4d9a82d5",
+"sha256": "d312a84a7f3b1b15177199822bc97a921dd20ff5fe76debd08463879c8f1a200"
+},
+"selavy-image.i.EMU_0411-23.SB86654.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22377382,
+"md5": "6058e9b1efb2a9a19cf4938f2e5a0a81",
+"sha256": "f8804846b67c8e638857bc52a08ab59211fe26e9b7d868ccafb71a2e547e73ca"
+},
+"selavy-image.i.EMU_0412-28.SB74957.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27389142,
+"md5": "fc557f3c3526bf112e44e0f04a085d0e",
+"sha256": "ad4d1b4bbb125e27660f8a77fc9de66ba65171f9b28161cbed3a6208d1cedea4"
+},
+"selavy-image.i.EMU_0414-46.SB51431.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29070264,
+"md5": "7ac58532e726649bcd41c8a74f2f1532",
+"sha256": "5d379edc37e8bd65dff23835dd05b3cd8c377f85a88451ab9e2e4541e610e38e"
+},
+"selavy-image.i.EMU_0417-09A.SB80727.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16729271,
+"md5": "1ff4129677b4946436fda6d1ee36ea27",
+"sha256": "6014819b19885ea9073dbefddef607ee49ed5009a8600c16022fcf58554aa37e"
+},
+"selavy-image.i.EMU_0417-09B.SB80768.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14977351,
+"md5": "7cb0e91270d8c797affa9a2a4e9e5dfa",
+"sha256": "8c9781c8ed336715139e949be75fc04caeae9329f8ec53823cbbee5c14607c24"
+},
+"selavy-image.i.EMU_0420-32.SB85523.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27652662,
+"md5": "dc9a84872371f227dd4d030a7b2707bf",
+"sha256": "5c5bab6abeafd223d3d42a923896595b12dfff895b2df567350339b4fe4a6d43"
+},
+"selavy-image.i.EMU_0421-37.SB74416.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24872111,
+"md5": "ac97ef992453695337c996e3c9aeccda",
+"sha256": "eeeba877afb2042b772c6943e70635dab44f99b0ce870b63e1d9ceb0f7771a08"
+},
+"selavy-image.i.EMU_0423-41.SB74441.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28572054,
+"md5": "5f34a4fec2f8af76c681072e417c324d",
+"sha256": "918c6d71d7bbbd4500f3ed0b291dd55fb25fac3dc22340169bb33093d57b99c2"
+},
+"selavy-image.i.EMU_0425-72.SB59607.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24269847,
+"md5": "de5ceb4d1018cb1bbf40ba1338a3e52f",
+"sha256": "3ea26dbd8decfcc4f2a2b1a1c778a173d8a51a9d189106ae52db1d0f9b5e70d7"
+},
+"selavy-image.i.EMU_0426-84.SB80683.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27817389,
+"md5": "5bc474272c04e9f547b0e877e1ab77a6",
+"sha256": "1ec867d1a01e61356a791a789234dac742d20fcf57b2dd3a272dc474ab2a23c6"
+},
+"selavy-image.i.EMU_0429-55.SB71683.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27689750,
+"md5": "dec6eac38cd5ff29f5f6c53c59f2f169",
+"sha256": "9bf10ec8759149af4f51c95af68938a61f997ff5475c729e08473e98a7fc56ff"
+},
+"selavy-image.i.EMU_0438-51.SB71743.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28278278,
+"md5": "cfc6ce62880e442d20b677333f2ec445",
+"sha256": "d75851d9263dd51ad79588b8cd7ab94b732cb8e730b26597dc0e884a473be4f7"
+},
+"selavy-image.i.EMU_0439-09A.SB75089.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19248500,
+"md5": "c3cba2cd7e4759c35bc77ef26b47047c",
+"sha256": "1adbeb2a05b3fddff03020be535f7ed59940bd77760c8a579cac89e410fc6a0d"
+},
+"selavy-image.i.EMU_0439-09B.SB80669.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17158697,
+"md5": "71dab689ce779167d056081c6f7f379f",
+"sha256": "958840ed3720b50974966603aed0fe31fad9820521532a743b1bc9641157fb6e"
+},
+"selavy-image.i.EMU_0444-46.SB72004.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28042476,
+"md5": "3c3776616174d333611448072da8b1c2",
+"sha256": "3481e5b2ffcc5ec4129c8338d173b933deeacf9c32a8892a5fff87d9134fa13d"
+},
+"selavy-image.i.EMU_0444-46.SB73465.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29524585,
+"md5": "eb1353d9ba33d88ccd3b559d6881cd95",
+"sha256": "5cf808cfbad800b2b980a5535e033b09b3b74631ec4ec49c8ce69498ba89d3a9"
+},
+"selavy-image.i.EMU_0445-32.SB75074.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26786950,
+"md5": "bee9341060b98c0d9e3810050350a981",
+"sha256": "1d52a07b99441e7ed9f1038a5e6c6be68e44d73c6fd455392447bb9d8124b342"
+},
+"selavy-image.i.EMU_0448-37.SB74787.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26185735,
+"md5": "9cad23ae71404595e9cb371def1bf34e",
+"sha256": "9c1d727318250dc1ac2e8cb8eb15743cfa9fbef8f0e4008929a9699a63abc2d9"
+},
+"selavy-image.i.EMU_0448-60.SB50230.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29893558,
+"md5": "d241772f5feb3a3705cb587063bb0997",
+"sha256": "a4f91183639846ee8e15d05531870ec7bb8e9f015b2aafc51fe902944700d1fb"
+},
+"selavy-image.i.EMU_0450-41.SB51859.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25170096,
+"md5": "aa3e4d55290e8746e6869be3d56301ce",
+"sha256": "8029ad3a08a4073e6bfd9014275551f14b4941e75fb569f5d672819e5f0f85a3"
+},
+"selavy-image.i.EMU_0500-09A.SB59882.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13940459,
+"md5": "cb67527c6d13e574186eabe69e38d3fa",
+"sha256": "42f8561671bba12c767a42d55e06a734dedde4c4708524209ebc4b2c1313c5e3"
+},
+"selavy-image.i.EMU_0500-09B.SB60563.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16359511,
+"md5": "bac6c197e0c2d03e2b0533c35af1c8d8",
+"sha256": "dbc605fc1256335dd24c39919343c1aa0985d365bb3080879609dfb04617c609"
+},
+"selavy-image.i.EMU_0506-55.SB60317.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25968305,
+"md5": "54bca4ce7964dfbb1d0a2946584d70ad",
+"sha256": "c150cf4f0ca19c34274b35888eb4f76ac2c83c192f5c03b4037c388fde896061"
+},
+"selavy-image.i.EMU_0510-32.SB75060.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27627286,
+"md5": "1685e99eef73b860313b0b70e8152868",
+"sha256": "7a3fb39fafbfba286fabbdff5fe5ef40d0be9827864bcc951cb390f7bd590a0b"
+},
+"selavy-image.i.EMU_0510-51.SB74259.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29925766,
+"md5": "37d03311a86e73ee737e7f5f376ad9c2",
+"sha256": "072803a9e519199f083e850a7c1b2dc3d8d84247cbca58d2365648d07b67b589"
+},
+"selavy-image.i.EMU_0510-79.SB80654.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28142614,
+"md5": "208ee2d81afc24d1d7bb0d1d8143e921",
+"sha256": "e05952f7605845d12b0f013219fdbd34c7c83a12d3e59ac10f4f3bde30234aee"
+},
+"selavy-image.i.EMU_0514-37.SB74872.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24197004,
+"md5": "d32aba4f56f31b44ef6162b960b4a0f7",
+"sha256": "d840271ae56cb4f08fc9f4713b003f113ba5efae92a9866d3091c0e248d359fb"
+},
+"selavy-image.i.EMU_0522-09A.SB74881.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19150800,
+"md5": "74f7e540d481369f2517f059bcba8648",
+"sha256": "82a8b6687536418790610de7d7a1f8ef89c45e84ce983945bfe63d661676a967"
+},
+"selavy-image.i.EMU_0522-09B.SB73185.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16527555,
+"md5": "2766145b409978e98d735b52cae06440",
+"sha256": "4061af2b1acb370dfe0b1d3b4d8315c79db6be9fd5efe0046702e7bf83b1fef1"
+},
+"selavy-image.i.EMU_0525-64.SB70136.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24628838,
+"md5": "bf9febfef3c4e3d5bc0305bba0451d81",
+"sha256": "8d6a45cf3bcb1466269c2d5871290ebf39160992cb4f621b9a2b9edeb22d093f"
+},
+"selavy-image.i.EMU_0526-73.SB80425.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25904800,
+"md5": "c4a218735209e5d068a46831e3bd1a74",
+"sha256": "36debe42e11931eeff2d4090cba097d0cccf7196eeff71cb9b37378d90a6921a"
+},
+"selavy-image.i.EMU_0529-60.SB50538.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30672406,
+"md5": "cb39492e718f3d45476c75d53182f424",
+"sha256": "27285faa0da4bc0aecaf3a453202dbc8409cdf0cd98efd045d92fc7d3b54a7f1"
+},
+"selavy-image.i.EMU_0535-32.SB87021.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25826566,
+"md5": "9b4984113a4d6aa770216674343d2288",
+"sha256": "228b8c5bbb234db006430cc842277672659317fda5ffa8f1e1d1dffe8d922e3e"
+},
+"selavy-image.i.EMU_0541-55.SB51931.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30221494,
+"md5": "aebcfcf445e6accc326090bdf695a736",
+"sha256": "23b865755b4bf13b49e23f367bacbb34aa1186260db9cb17452f0f86c517f28b"
+},
+"selavy-image.i.EMU_0543-09A.SB62244.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15379580,
+"md5": "b22da3953d05411c1a58a6e3ffd64e6f",
+"sha256": "9b2b4493807cde40c3b957cca214faeb2b225435be849a0079ebf74b5771bd19"
+},
+"selavy-image.i.EMU_0543-09B.SB64258.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14280455,
+"md5": "4d0d26da9f6ca2efd8d93ad117f2608c",
+"sha256": "04b9fd315ac853e06514cf93589df656e37ee1b58a8ce3465cedc40c5c0bdf04"
+},
+"selavy-image.i.EMU_0543-51.SB73166.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27557014,
+"md5": "d780339dec02ab5507a083300c431d84",
+"sha256": "628a318a26805442c3855454d71886c9cfa7e9af8bbfcabb8a0f14baf8c3d6e9"
+},
+"selavy-image.i.EMU_0546-41.SB85679.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26862102,
+"md5": "170cdb910e50897a8b44d5f118a6f41e",
+"sha256": "10d3327c46153213d3b55979ef04d0b40b70847a98564394904beb6b443e545b"
+},
+"selavy-image.i.EMU_0600-32.SB85689.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25025500,
+"md5": "f524582290412848eb8b59cd4fc0f65d",
+"sha256": "164068fabab8c6f2f32f26e8afc1ea1c3c9b9203e7d3e6d30062430b711758f9"
+},
+"selavy-image.i.EMU_0605-09A.SB73048.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14872919,
+"md5": "6b19bbecda31d6f5c724c60cf4efcc92",
+"sha256": "03c7e1d3b765eb1ebd0d829021f43fe1efd6338f5224b5e80cbc5db75caf892d"
+},
+"selavy-image.i.EMU_0605-09B.SB73077.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15762055,
+"md5": "68f40d689aa2526428e548cf316d5b15",
+"sha256": "cd525c5e734cae53a1c88f04b06b7661a50cdc651af5ec79c3ba3ef0e797ede5"
+},
+"selavy-image.i.EMU_0610-60.SB51853.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28914630,
+"md5": "0329528112cf75802a7c9fce6cc321ca",
+"sha256": "b942ffa6d81d493cd00b27bec847c44403d68611923ac084b7a76c47142da417"
+},
+"selavy-image.i.EMU_0613-41.SB85619.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29706939,
+"md5": "aa7998ca0ff54378f563004b63155d02",
+"sha256": "336768ce12f78d36cc53de39f19252fee05a39ac930f4d40c2f69648066f2be6"
+},
+"selavy-image.i.EMU_0614-46.SB64246.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26532034,
+"md5": "8c2bc0b6800df8849c0d649e8ba40978",
+"sha256": "314c32215970bf24906afbb50e7c544966aba8a9bb21cfddcb563c4079118968"
+},
+"selavy-image.i.EMU_0616-51.SB62619.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26875766,
+"md5": "289f1bd926a10d34ec27ebb1ae510abf",
+"sha256": "dbe1cf26521d2d0a86e81cb249befe8366b4ab7e7f36f78f75882acc3b2b3066"
+},
+"selavy-image.i.EMU_0618-55.SB61949.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27870524,
+"md5": "25574bd2f145d7efe378d9e84784ed28",
+"sha256": "b5138e3b166e3621a027f129dec6c5002ab0f09a8560b284e434b2699753c490"
+},
+"selavy-image.i.EMU_0626-09B.SB61077.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13281064,
+"md5": "ee22a4b6812ddc1dc5adfc9385254fc8",
+"sha256": "14314f15703d8d37a3ae8397a0178b552a7c71e01766e480099ac4aec6a78c3f"
+},
+"selavy-image.i.EMU_0633-73.SB80405.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27411334,
+"md5": "373171e866bef37089772219ddf819ce",
+"sha256": "70efd10dbdafeb88ba51135643314202155692a439c8e4676cf7c1dc14deb280"
+},
+"selavy-image.i.EMU_0644-46.SB53210.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29214876,
+"md5": "8d002e56e5f88aa1a2b5bdbde9cbfdae",
+"sha256": "12d9d2037a4b7a67822f18e8cae37d68f154046eb8b9a7d9d08eaa567c82d20a"
+},
+"selavy-image.i.EMU_0648-09A.SB72947.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16316523,
+"md5": "2e4d8fa2eb60677897714b8299da9571",
+"sha256": "bf0fede1bc9430bdb81978c7c6404a4d039b7aa1271e01191b7ed1c51cce1e35"
+},
+"selavy-image.i.EMU_0648-09B.SB72953.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16808931,
+"md5": "1405fb2ea2fca11fba7df4a863809bef",
+"sha256": "1c1287ec7a01e4828b7dac9177a6841232fee761ed9315c9e406b5a613c88a2e"
+},
+"selavy-image.i.EMU_0649-51.SB62517.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29322346,
+"md5": "2599ddef9578eb71783551384241751b",
+"sha256": "1b3250f0f035e5edf788d580295325dd3af87bfb8e4a9d3b42aae8d13b6ceca8"
+},
+"selavy-image.i.EMU_0649-79.SB80446.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23142566,
+"md5": "b5e18fe1f2a64088f3896f9df78a4fb2",
+"sha256": "f4cdc80c7a09c87a4e0d039449d0f42fbe371a61b4f1fa8461084986d4da6ebc"
+},
+"selavy-image.i.EMU_0651-60.SB51959.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29784939,
+"md5": "b7a3f18a552a4f2ed232d5d81343e83a",
+"sha256": "8a67a125dedec2cc8690f389613c597e77808db8a0931916baa7c5e31effb8e9"
+},
+"selavy-image.i.EMU_0653-55.SB51927.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29794006,
+"md5": "c680eff12beba178be2687a018395ed6",
+"sha256": "454ab885a87d9bfd90870910b871537be6f42b040cbbd41cfd6bbd41487e4106"
+},
+"selavy-image.i.EMU_0655-69.SB53304.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28171314,
+"md5": "a9bfe0ddb2ad9524c030494d07916021",
+"sha256": "6272a6d84c4ae05f0204a142d69442de52b034444d30d55e1473ce633af24490"
+},
+"selavy-image.i.EMU_0658-37.SB87426.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28568971,
+"md5": "4b50ee890fb932676bfc4f8d03cf6e77",
+"sha256": "0ce2a1d6c44fe6ef2523c4714b61a77f2e57565795027f9e19d73fade8687810"
+},
+"selavy-image.i.EMU_0658-64.SB65928.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28098694,
+"md5": "69664d9fc78235508ccba13bca38f299",
+"sha256": "33f441f2f721db37fcb51ce399c8f2d75b47556ff05b3332218ec5d29af303b2"
+},
+"selavy-image.i.EMU_0700-28.SB87146.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24404889,
+"md5": "6407cd30f6f7f5de926e712445196ea7",
+"sha256": "9ae6653d45ac75078927033842259714a770d4be809467e199f668d07b5cbd2d"
+},
+"selavy-image.i.EMU_0709-09A.SB61931.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16202232,
+"md5": "8af6ccef828d80af512c5c4c6ae92014",
+"sha256": "69645a8c7fbd9715ff8066126ba073a971a14e6908341447a0775a8347acdbc2"
+},
+"selavy-image.i.EMU_0709-09B.SB62508.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17267144,
+"md5": "bf9cb9925668eb2240d9598a179ba5ac",
+"sha256": "52d92334e70f6e31e9cedce20dc837d804183232b289c6f61be2da495e1ee582"
+},
+"selavy-image.i.EMU_0709-41.SB86592.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28735169,
+"md5": "c0f493140164c10e08af8b2462b15d94",
+"sha256": "49fb350857871c52f05a287ca93c88c28fb214890324baad36a5a6dcbd446819"
+},
+"selavy-image.i.EMU_0714-32.SB87732.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25110183,
+"md5": "31431c7ef06c1a5c0220384e8f59f9fd",
+"sha256": "9c0f8d1f9eae8e0f8dbf51dda7152c8d0ae64eb600095934b2221e16602244ca"
+},
+"selavy-image.i.EMU_0714-46.SB62466.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27093809,
+"md5": "61fbd63eb6cae99d378b9992503993b8",
+"sha256": "fc037237afe63aa76803ff6a54606b1a05cbbc2ff832ffabb9c24b3863aed3c3"
+},
+"selavy-image.i.EMU_0721-51.SB85521.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29375104,
+"md5": "f9e283f9a38b8a537024b9782d00905c",
+"sha256": "19bb0c2f24d86ca8a85b132f702e031b33aface6c5045d9018d2634ff464b5f0"
+},
+"selavy-image.i.EMU_0724-28.SB88403.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22375431,
+"md5": "60e880a6f7bb2abbd9fba8c9292fdbc6",
+"sha256": "59d9954d6f49601dec5912c7a395643ea59769fd78e935f4e6dd159f8feb336b"
+},
+"selavy-image.i.EMU_0725-37.SB87388.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21577667,
+"md5": "ed6ad3e21b157b398dfd063e2a2c87a4",
+"sha256": "42c4fae503ab6bef7bc9c0f1a640aaf1528dfc86bf14c6d19f7a1f2212fee9cd"
+},
+"selavy-image.i.EMU_0730-55.SB52145.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27097717,
+"md5": "ec76678e3d41e68417860a0f0ac4ff7d",
+"sha256": "a730070fa30673c3bc3300b79860fd339d2a8a62884965417a3e45dcef43d3a7"
+},
+"selavy-image.i.EMU_0731-09A.SB62562.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16283305,
+"md5": "fc7d092a9709a3bc605ca4aed7c57d81",
+"sha256": "7692e09a1cc9390c7b4a95c6b49dab192ccbb53def2812627a64b80e92bf90e8"
+},
+"selavy-image.i.EMU_0731-09B.SB62585.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15857333,
+"md5": "50183d7afff7fc6bd252823f96dec960",
+"sha256": "c981fa52b0182dc22e6f34ec6542b233eb4c01d69adb407d7d6f0b95f6e9a239"
+},
+"selavy-image.i.EMU_0732-60.SB74757.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29144532,
+"md5": "8c7d78f334a4d9f4155780e73cbbcccc",
+"sha256": "57e45c3ba5cda2b7df51e6c4e156cdde7efd65b281c467c589c3d332f1d5fbfc"
+},
+"selavy-image.i.EMU_0733-84.SB80591.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22848790,
+"md5": "c3c4ec01975e196d0bb73a23504ae3a5",
+"sha256": "297413bc074f66ac4ea562e7fd7b21f3bb937f05591f076e4ca21bbcc802486b"
+},
+"selavy-image.i.EMU_0737-23.SB74283.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24498897,
+"md5": "a9bd049220ac3927b4299a888cb5292f",
+"sha256": "095534c7cf8363e3154b40c036945a99dfb8f85780c717f1a409dc11e3381f59"
+},
+"selavy-image.i.EMU_0739-32.SB87784.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24157606,
+"md5": "5e4ddf7527dde2cdcdeff2b3d07a36a3",
+"sha256": "e5b8a08a635543b17b371375b6432410e9eed0d504ef1687ae9613e909bdd0a0"
+},
+"selavy-image.i.EMU_0744-46.SB74256.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27704434,
+"md5": "94959c4de8071d5c61f0955649b56b12",
+"sha256": "d9da401425dd8a2a54cf5f1d45df44daacea6f6a061ba5da40628bcec88d0371"
+},
+"selavy-image.i.EMU_0744-64.SB53314.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28671664,
+"md5": "4421f9c2aa47ff5ecdd7c6d92c38f2cd",
+"sha256": "d2e57098177fb2c33b09b4df1434293b6b2258beb0b9d566da14267be34cfb87"
+},
+"selavy-image.i.EMU_0749-14.SB70007.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20848825,
+"md5": "af349943ad6b3f2efe433a63103298a6",
+"sha256": "175571d2231052db9e014c6f1afbdc3a2781127df92fa252b10b79dbd0076328"
+},
+"selavy-image.i.EMU_0750-69.SB59742.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23592241,
+"md5": "0175be2156307602fa4a38f22f7f8008",
+"sha256": "74dfdb9359245adeef66af898db2a5e941fa9bdaa4233f00a1f648971731d02a"
+},
+"selavy-image.i.EMU_0751-37.SB88136.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22280758,
+"md5": "d6eaf764470147a626de312904442c81",
+"sha256": "22f078f271511f90f425107405c08c281edf7b982cf4f5443a7ed9d9b3c8a61e"
+},
+"selavy-image.i.EMU_0752-09A.SB50530.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15562279,
+"md5": "e044595d3252f96ea2ec52e7d62967d4",
+"sha256": "f85e00babfa503526f00a7e51c701f546b43b3da1c1c0646b8b2089e17d0da93"
+},
+"selavy-image.i.EMU_0752-09B.SB59240.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15839747,
+"md5": "251727dbd2a8450d72e89b5321371873",
+"sha256": "c22aa2ce63415054f92652d62fa4e38986d7aa2da4bf32561d50b0e0ef209c72"
+},
+"selavy-image.i.EMU_0754-51.SB54098.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26882777,
+"md5": "5c24dab56d0aeb69e12b088c0382012e",
+"sha256": "81a67ff2b59bed1e8b9f933c2a45ccd3c57097b41b939521ab63fd1e1c55cd4e"
+},
+"selavy-image.i.EMU_0804-32.SB87712.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27036166,
+"md5": "226cf31b56f474710293cf77f6f5eba7",
+"sha256": "d6b830858444f4ed1d687520422ace45dd8c76ed3fc3386727b2e3cf9fc73e01"
+},
+"selavy-image.i.EMU_0805-55.SB54104.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28861202,
+"md5": "3698d2765f0d46ab21af4f48a0f6655a",
+"sha256": "1719395e5a05bb28f79d849cb4fde1eaf12f0eb387075f9ff48240d2c03c3e1a"
+},
+"selavy-image.i.EMU_0810-14.SB70455.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22370991,
+"md5": "98ae5aafa9174d024af36d69f496c7a6",
+"sha256": "26b0b821baa4ecab8e8691485dc6569f8fa9ce00bddb274f69bf8d4e3bb83ef4"
+},
+"selavy-image.i.EMU_0812-28.SB88163.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23797411,
+"md5": "87dfa9d802472d3dbb570efbe755b355",
+"sha256": "278029c40ae32a48e5797ab029b7504406724b793ba510ed4b8f238080d5b27e"
+},
+"selavy-image.i.EMU_0812-77.SB80563.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24936593,
+"md5": "2691084f974d1ee4a1fca31ba4c30af8",
+"sha256": "b3ce6c3bea2acb7d994761cc690f3297e7ca9d8795ce48984657c69dbbbba9a3"
+},
+"selavy-image.i.EMU_0813-60.SB51403.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28864133,
+"md5": "7fa26d62a351f1402f647ad4c8b10e0e",
+"sha256": "d740a96c83a8029ffbfe09969bac11eaaae6b7a351d01b8a89fcb1cb8d9b4891"
+},
+"selavy-image.i.EMU_0814+00A.SB71508.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14853399,
+"md5": "a4e850efd76c5d84a456aace15017090",
+"sha256": "e1104d89da27ca1a71ff4417ba369fb05fe0d68f6cd8a4382ec4b7811fb6bc11"
+},
+"selavy-image.i.EMU_0814-04A.SB62552.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15011251,
+"md5": "e6f0621c44ac6d0c616429c4eba06231",
+"sha256": "6e2177fd93ea3efa10e6b26706eccf8c0b25fcf170f69d0a0c30cf09c4cb194f"
+},
+"selavy-image.i.EMU_0814-04B.SB60577.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15489004,
+"md5": "2d4025a88a70eea23725ac00c74c0fad",
+"sha256": "334aff8415208874b0e8907005d7724b057d1916d2eaaee8501b2d4e37cc1cb5"
+},
+"selavy-image.i.EMU_0814-09A.SB62588.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15308259,
+"md5": "9ae44e038f6d9889ba70ce5e88a41aeb",
+"sha256": "63d32d65d74e7ba3b484d3ffb3129cda21d85e5fb10dcdbba9aceac20c448bf8"
+},
+"selavy-image.i.EMU_0814-46.SB54799.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21320375,
+"md5": "f56159c94e8823e7d5c3bb46f39b8221",
+"sha256": "7886a7b4260a8e7a6f26b9ef2d1452087157b89fca69f78834b5b342dec57de9"
+},
+"selavy-image.i.EMU_0817-37.SB86639.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23242475,
+"md5": "54a2cfda9074591efbbcf93c1f61247d",
+"sha256": "ffe8c01aadfd2545ceb9951e627e3bc45140962937230a08e37297f2b2b44676"
+},
+"selavy-image.i.EMU_0822-23.SB74263.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25381839,
+"md5": "2bd55f378f9cc3176eefd8577f1db80f",
+"sha256": "f6f250bec72e5e7d71780b8882d6d959f86dbce62118186b11db5f7651e09e8e"
+},
+"selavy-image.i.EMU_0827-51.SB54808.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21248418,
+"md5": "952a8a827b05b7054b256bfd9cf7bcae",
+"sha256": "2992457832167d49f32cc6c8bf0a0c07c66484471238809db42bf7f7f1fcee2f"
+},
+"selavy-image.i.EMU_0835+04A.SB73645.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15865511,
+"md5": "f1c4f7a11cf505f44932297b438def01",
+"sha256": "fd696dac1182f23a9091571af358d533a334a846999553b65fc033346b3c562e"
+},
+"selavy-image.i.EMU_0835+04B.SB73653.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11390551,
+"md5": "16e69cac03f7c173bb985d93df060f24",
+"sha256": "8a243069868253e69ca473f5dfe0fd9a14a708714eae5592c67aad70d071dd0e"
+},
+"selavy-image.i.EMU_0835-04A.SB50416.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16082846,
+"md5": "b36ea5c080cafb829937659313144aee",
+"sha256": "3766d2cd33a9cdbb44b32a2b218251f0a37cc79c3d620c7e8ca869b5aea12a32"
+},
+"selavy-image.i.EMU_0835-04B.SB50425.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16927399,
+"md5": "4ba0e6d05e8436c0e68cc4269733d308",
+"sha256": "7ea28e877430041c7f3f76a46120392752016b5ba4cb888732ee7aa34a097436"
+},
+"selavy-image.i.EMU_0835-09A.SB71675.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18938936,
+"md5": "51ca65d19dbb817df9e5013f6b50b0cd",
+"sha256": "4f8c44e8c1a3738608b1ed3538996cc862300a265fd7309cbe7d42b0376fe02a"
+},
+"selavy-image.i.EMU_0835-09B.SB72089.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14169340,
+"md5": "c182796afeed6e7261b9d7b96568ca25",
+"sha256": "0be3702e22925127b107117a9182065501eda11613c1bc8970f88b69f97499e6"
+},
+"selavy-image.i.EMU_0842-55.SB74825.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25747503,
+"md5": "55cf450ce46549699fd3cc33f481ee79",
+"sha256": "6161d8db5c65d968f6cddbcba6cbf4ad929cb9faf6727fcc6792cfc076a77e07"
+},
+"selavy-image.i.EMU_0843-37.SB88083.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26471703,
+"md5": "3ec0e41e784f33e1f15f7f8ce8e98669",
+"sha256": "0a827ccc72491961eb23ee52b9d60c74e49903f0ab9e087f3c9ddf295751b662"
+},
+"selavy-image.i.EMU_0844-46.SB74878.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 9101378,
+"md5": "bf2c8d58ad1c0b09285505a95385c228",
+"sha256": "b056f6961bec03d20175e10d8ee6ca4627342b456191cbeedae129f45fe3d333"
+},
+"selavy-image.i.EMU_0844-72.SB72044.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23079316,
+"md5": "bd9081e68e790b54f294704af6d8f40f",
+"sha256": "47f1b995c3bb4bccf1102268c1e8ceb85e102ea2c23f635909c0a1167aebdd90"
+},
+"selavy-image.i.EMU_0846-69.SB80578.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28732238,
+"md5": "2fc5ddb70264a2011303bb3f700a5403",
+"sha256": "628007368d8b932e88454276ec41fe01695a287cf1a8fb76f05a1c2df1bb697b"
+},
+"selavy-image.i.EMU_0854-60.SB54101.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27533459,
+"md5": "d229072237de60a751ac56020d05203b",
+"sha256": "8e10624b3bed84483e2a2438f0fe9518b286f7c930bac03b66252439f17dfb22"
+},
+"selavy-image.i.EMU_0857+00B.SB50220.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15021490,
+"md5": "75e09b7b9682b838b9186ae57e476dbb",
+"sha256": "3babe981eb550c84a86c10489821d4920dfdc433ff67b1c90948ee06c7cea276"
+},
+"selavy-image.i.EMU_0857+04A.SB71381.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15674215,
+"md5": "88c92cea5839c4653b2e7f44b854288e",
+"sha256": "59cd9adcdee2718dbe26eba5c18c1bfc135b5e1153779b1775277ffc97615d62"
+},
+"selavy-image.i.EMU_0857+04B.SB72144.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13886183,
+"md5": "505fa20e533241bc6df1657767fe979b",
+"sha256": "8b4fa9c41201a40f2562e9affab82f09ad7a1f8c5f40803f6ed8553513c0a2bb"
+},
+"selavy-image.i.EMU_0857-04A.SB71464.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15186134,
+"md5": "06286655f6ea40cb6a7c729233976663",
+"sha256": "d98002db37e8eb2d15ae97be4eba6bafe8ea12717b097cb400f267826658fdbe"
+},
+"selavy-image.i.EMU_0857-04B.SB74140.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16403287,
+"md5": "41d5a88fd7e32623facd4111b9a821e8",
+"sha256": "3477ea92aa97b7038119cf185fdc308c7572ed7e22f3818e540e403607b4ba70"
+},
+"selavy-image.i.EMU_0857-09A.SB74299.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17927799,
+"md5": "372c382e9a7497c33e2add95d79cd90e",
+"sha256": "e68ea74f1a3fd7d4ed68b499b30c45d1492f2df6855ad014a9a1c4269c77a421"
+},
+"selavy-image.i.EMU_0857-09B.SB74313.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17838983,
+"md5": "8996453be4463ab48242a3416038886a",
+"sha256": "dfcb81374d9875ebe2f64b4a1c9b813034e237256e32453776dc3a2b5e6bf079"
+},
+"selavy-image.i.EMU_0859-41.SB88111.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20987559,
+"md5": "39368e6aef3dc7cf948637d04b2dfeaf",
+"sha256": "4a4d719a102f5bd0788fef4ca4ba01ce60d0ee846980bfdbefd182b64e3bb6db"
+},
+"selavy-image.i.EMU_0859-51.SB87124.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21900077,
+"md5": "abccec1b1cc82d07ad20934c2cec4e32",
+"sha256": "9a03cf74c50acd968c3bbe2b37afcf59e97a1aa8c95f9c3971915af65b409c18"
+},
+"selavy-image.i.EMU_0911-18.SB59804.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22935697,
+"md5": "674b3c08e541b78c826a99aee6405bb8",
+"sha256": "6a03cc853b85fc42ed5fe9835a2405b866c582a455df65ce621f666115588ea6"
+},
+"selavy-image.i.EMU_0914-46.SB87413.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22474076,
+"md5": "c5b53c26f801f50e5b814d7cad3bfec7",
+"sha256": "5a466e79d38f03775b5c746f5183e17922d5bb4fb9a63056cfe205eb2699e8cc"
+},
+"selavy-image.i.EMU_0917-55.SB74712.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26591631,
+"md5": "138bd743eb1e36e0a4f3837757019fa7",
+"sha256": "63572b5098606fcc2e99d120994f0cfd9053d7c4c1fce9679f49efdf24e60ba1"
+},
+"selavy-image.i.EMU_0917-64.SB51845.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28973557,
+"md5": "973b1a0a352b8913a4624745376571a9",
+"sha256": "096eb95c5168283871d19f3f82924468f3cf6e678864c697373141e7ce779b2e"
+},
+"selavy-image.i.EMU_0918+00A.SB62460.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15431965,
+"md5": "17a970d10d886319047a6545c542b082",
+"sha256": "2a25ada832d82e1b671cb89828845930c534cb29cfccbb2a9a4c02b595d7d3f2"
+},
+"selavy-image.i.EMU_0918+00B.SB62482.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14976640,
+"md5": "815a38dc35673d46763e4cc7ef005cc7",
+"sha256": "1fbbfb42f1f90b8b091f7767a7be1349542cb98d63bc5a9fed3081f18076de2e"
+},
+"selavy-image.i.EMU_0918+04A.SB74234.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16415976,
+"md5": "e40c263e6941721faff954d57d583c08",
+"sha256": "ac40265cbcdb6a3e75b3b51be79c0c43bea953cc4720b9fbbffd039570ba1d5c"
+},
+"selavy-image.i.EMU_0918+04B.SB74238.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17252290,
+"md5": "c09fab020494f399bfe4ebe88b805527",
+"sha256": "3d611e34d3a7b40589c3de2a805dcf5fa905d0d73b557242762892fb251b6729"
+},
+"selavy-image.i.EMU_0918-04A.SB50419.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17127480,
+"md5": "a73cb2fa3b7f9ac426eb81c9f366f65f",
+"sha256": "e2ceb42cdb17c0941360233bad890c740684d2d1f74c477538a2674b74122cb5"
+},
+"selavy-image.i.EMU_0918-04B.SB50428.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16381816,
+"md5": "53bf36446e43e8cf7a1dc6ef21607086",
+"sha256": "c010022d6197a0aefbec2be753aeba26e3c1d4adeeea2053d4c855cc12c8d7de"
+},
+"selavy-image.i.EMU_0918-09B.SB80789.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12328409,
+"md5": "337827f99ce948712cc858aff57b85b0",
+"sha256": "279f76318bde9e16a4bb397bd087570b720cbadafea6b9798ae8c3c075ba0a98"
+},
+"selavy-image.i.EMU_0927-41.SB87689.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27057660,
+"md5": "e27e1f154d82a20dc732802978a7842c",
+"sha256": "6cc2d2f7e170dff153750de80302755858a4e76c3a21464198354779a4a7b215"
+},
+"selavy-image.i.EMU_0929-81.SB70463.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23687010,
+"md5": "e8c762399a5c68b9bfa4861db6abdd58",
+"sha256": "bbe46cf5ac09fa17f0ba5fc2396b215ca954a92c58233526c9e754116672a62b"
+},
+"selavy-image.i.EMU_0936-60.SB87471.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27597941,
+"md5": "c9bc7bb2cdcd2fdecf46dc95734d42b4",
+"sha256": "c401b4fca1d4fc9057a95f870d398833abfbc703b9bba1a159b6c102766a7a22"
+},
+"selavy-image.i.EMU_0940+00B.SB74412.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13656152,
+"md5": "95ced919c10cff51a4a7cc102c805f9e",
+"sha256": "106a063aeff4a73b58129532606480014e838252ab562c5dabc1777e8238ceee"
+},
+"selavy-image.i.EMU_0940+04A.SB74274.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14724990,
+"md5": "0e5995b3f35d9e257fb00a6635dc61f1",
+"sha256": "347135562389d84672163b20999245441d52d52f797f50156b8709791d94fbe6"
+},
+"selavy-image.i.EMU_0940-04A.SB74300.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16445965,
+"md5": "af13ddfa6ecf00411cc50c48e7193456",
+"sha256": "910692b9508ca93ca31ee6b7b6914c1fd29633c962bfa4030f178cb9120ec9d5"
+},
+"selavy-image.i.EMU_0940-04B.SB74309.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17213290,
+"md5": "80e7c3371c5864221b0cd0752c8548d7",
+"sha256": "7d6d8e87a367b90a2b23f006dafb7895300a5bf4f71128a1d3466b23d0fcd8d7"
+},
+"selavy-image.i.EMU_0940-09A.SB80809.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15215444,
+"md5": "c23585464cfe37d36b083c7c41bacba2",
+"sha256": "d061afd79deea0d6b7b3c10b260c3a3690093183aaaaf22d54007edcd8a02b75"
+},
+"selavy-image.i.EMU_0940-09B.SB81370.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16127079,
+"md5": "f2e0a3aebf90663e739a80bae0d54fe2",
+"sha256": "149bdb34549cdd9920e32faed0382dff6d56d3b96faf6200e678003fa272f4f1"
+},
+"selavy-image.i.EMU_0941-69.SB69763.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27669255,
+"md5": "a89e00065df18444c55de06a9410e030",
+"sha256": "1f6c91b86bd38e068392ad152cb1a32b427c6359177660d934d067ffe2744b69"
+},
+"selavy-image.i.EMU_0941-75.SB72176.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27035189,
+"md5": "db822a2d3dbb77a335d86a9566685a45",
+"sha256": "ce40d0267ba1f6bb28154a03814263e05211decfff439a39c11a7c89ee4bc037"
+},
+"selavy-image.i.EMU_0946-70.SB71969.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28048919,
+"md5": "1e0f56e0970871709ba84e2831df7eac",
+"sha256": "1dafa1d3df6f23cc009e05d4b7a835caad2469eac277c719f30ffe50e5fe5b62"
+},
+"selavy-image.i.EMU_0954-55.SB51428.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20621744,
+"md5": "f938c12df078523237f004f065a2b5a3",
+"sha256": "33e8cb0c4444e28dc5b6aeef88c8a7c9960b7a1756a7c03c4955043e104363eb"
+},
+"selavy-image.i.EMU_1001+00A.SB74605.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13243858,
+"md5": "fd12025f262288e80475e12d5a613a32",
+"sha256": "b38cf42c0ce77245925d662b4740d9b9e53335cde6b660c78fa167d9d3baf9bc"
+},
+"selavy-image.i.EMU_1001+00B.SB81564.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13096331,
+"md5": "05ee8d870dbdf77fb2f07c854d5c8d64",
+"sha256": "4dae774b2fb02992680d99949af02d45ed989faaf35800c00666cd5a8d485f52"
+},
+"selavy-image.i.EMU_1001+04A.SB74456.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16099751,
+"md5": "80cdf33e504b4c2153303cf0f93ea796",
+"sha256": "3938a6865dbfc5c5cf3a44c48e7352387b54147db4ad13dc3a1909b2787394ff"
+},
+"selavy-image.i.EMU_1001+04B.SB74538.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14332236,
+"md5": "1aba71e5dc560a5a5195ade1cf8c4acb",
+"sha256": "084d02b1f242449bbfa30c401101fb06758088271eab04ae348f1ea582e2a0d7"
+},
+"selavy-image.i.EMU_1001-04A.SB85595.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17630590,
+"md5": "72a90c8b7a78e45f467c6027212d3b44",
+"sha256": "bd3a996cac4d3f49d193c7b3f41326693b23c051f37a62ac599392789dfdf4b7"
+},
+"selavy-image.i.EMU_1001-04B.SB81427.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16428664,
+"md5": "977b498c328fb5a84298fc526f6107e1",
+"sha256": "30f764a9a93c344f6879b2dee73713d37bb9221aef7b034466f2fd591237c54a"
+},
+"selavy-image.i.EMU_1001-09A.SB51432.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18127879,
+"md5": "a0786c0d494c8ab08c5c292a78e73033",
+"sha256": "ba73c84ebd82bdde2e65e9267aa667690e6d610855357fb8c4087925ddd08820"
+},
+"selavy-image.i.EMU_1001-09B.SB59095.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16212967,
+"md5": "1909a725be918b6d94904f50d27d2403",
+"sha256": "9b7f6242ace612a30f3c582edf5753c71e69f2287367725e87307970df29828d"
+},
+"selavy-image.i.EMU_1003-64.SB46974.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29418092,
+"md5": "5eaf5fcd1f93a0da486dd3ac5df44797",
+"sha256": "2c266c697a5a9b4271873d5bc4befad24d3b13e7e132562420eda403050ce69f"
+},
+"selavy-image.i.EMU_1005-51.SB54774.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20801929,
+"md5": "c74841587bf4f72c4ea098022ac9fbc4",
+"sha256": "6c094a220fb160257057ce7291cfa6340395a94c4d251fd40c5a6278b1c6de62"
+},
+"selavy-image.i.EMU_1014-46.SB87627.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25645895,
+"md5": "3d0d4144d6bb48b59732b5632d2c485d",
+"sha256": "9b2745e917f49a1cc40ab21b2002874a59c3da5c5f9b38795e1945af5d4ebddc"
+},
+"selavy-image.i.EMU_1017-60.SB46953.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17542021,
+"md5": "0c2b8dff477488889d731c22db709658",
+"sha256": "51b7f3bd9e21a697854760b246d9e94a21db218848a65cbd6613816b09122e07"
+},
+"selavy-image.i.EMU_1023+00A.SB81159.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13842263,
+"md5": "d9a0189534712a49db7fbb8a69b1ecc0",
+"sha256": "644d0c166b0f7124dc07c94c46652aa689f1daf002d99d72dd334207acc56d6c"
+},
+"selavy-image.i.EMU_1023+00B.SB81186.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14178983,
+"md5": "e9ea87db9750660d519c2b5f86616320",
+"sha256": "ba23be6500fd51fed67408eafa1e386ff43c624f1a5eef80fa03cf7f889f6573"
+},
+"selavy-image.i.EMU_1023+04A.SB81269.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11241985,
+"md5": "25b7879abc5787064b665c487e09507a",
+"sha256": "89b02081cdce7bf6b6ee34c001402a2236400f1017c9b6ffa465f1d23f3389dd"
+},
+"selavy-image.i.EMU_1023+04B.SB81308.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13675692,
+"md5": "59f51a27f527818e58b1d704529197f2",
+"sha256": "a3867e242ef0a1e1b547583e1bc4f631d3d002f1eca8445eb66d75872210d6e9"
+},
+"selavy-image.i.EMU_1023-04A.SB81144.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16054990,
+"md5": "9483575cccfa04901d2b76ca2ac3716f",
+"sha256": "6e68e7869ff3150e5f757aaad455b8b6603d2593b1b6ee39c7150ce0a5b2c815"
+},
+"selavy-image.i.EMU_1023-04B.SB82378.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17652040,
+"md5": "c49ec827f8073dab8cf983e78bac3133",
+"sha256": "539e6332f1f3790614297b9cd7be9d3cc84931cd818113367974a06971eb6642"
+},
+"selavy-image.i.EMU_1023-09A.SB81087.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13689370,
+"md5": "dae8f5d6dcdb19de960bf88ba4150383",
+"sha256": "db19c07728ae5f9c2663b32d8379202d24df1b5f022a91a73311be980479352d"
+},
+"selavy-image.i.EMU_1023-09B.SB81586.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16274455,
+"md5": "c2b4e50b2fef3a02d9b5676dc54d2952",
+"sha256": "78497506f760a2079f485f00d649c8e0321d9d30157bc66f93711d7bed492ade"
+},
+"selavy-image.i.EMU_1029-55.SB46915.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18438112,
+"md5": "0a22a23b9aad9e6776d6df8953a92397",
+"sha256": "693de599564924cb4ea075851f448fc5f7ccd5cfab8063180edd48e8c23e0876"
+},
+"selavy-image.i.EMU_1036-69.SB46968.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28551493,
+"md5": "2918126435482d6d9c8eb33de20702c1",
+"sha256": "a07aee74b32a039fdc2f5d49d036862a7bbcd25288b82ab8ecc14acc9ac718ea"
+},
+"selavy-image.i.EMU_1044+00A.SB82779.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13693911,
+"md5": "e26fe43fe2334eaf09b7c743ff2d3e7c",
+"sha256": "a236bc645fb997de02a3259faa9c29e82a096ca2335398cb63943c54b4cde56d"
+},
+"selavy-image.i.EMU_1044+00B.SB86615.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13214695,
+"md5": "2477757182d05181f8e57b855700ee23",
+"sha256": "818ce29f171001221d2f6b043eac9c35d7282fbb0eb99eb615554ae23e3a09c8"
+},
+"selavy-image.i.EMU_1044+04A.SB81638.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12860407,
+"md5": "86aac8dd44bc258f590bfcd619569bfb",
+"sha256": "c26ea30598acb270fc679e6ce1e4471f4b666a7feb774def10422838fae2e8ee"
+},
+"selavy-image.i.EMU_1044+04B.SB81679.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13946321,
+"md5": "cd2978c8a1dc51a0da27bf02fb190b98",
+"sha256": "92d58d4a66b0be20072c91d22cbf4db5a26014dbef06fc463bf1f5ee4c558a40"
+},
+"selavy-image.i.EMU_1044-04A.SB81341.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14181778,
+"md5": "4102587b0ad0eb1d0af9f3486008e338",
+"sha256": "f35f9328cb0dfb16e1166e11e31864abf206d9d52932a25af16b026866138798"
+},
+"selavy-image.i.EMU_1044-09A.SB85616.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19591427,
+"md5": "699f38ea30f037cbabd31424830ae637",
+"sha256": "b4d6b991af862fa3f396f1799879963d323285c6d480095780bcf9158e049865"
+},
+"selavy-image.i.EMU_1044-09B.SB81230.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15951125,
+"md5": "9341d70cf0426832a7fd3ae92c55c38d",
+"sha256": "ca71111ba227e9dd01967029573f2a1fbd398716c1959d6a69e60df07bd62654"
+},
+"selavy-image.i.EMU_1044-46.SB87644.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25301014,
+"md5": "63ce7f1724a073ac380f41a50dd2f089",
+"sha256": "ab4378ff2594a8c48c6a5374f004da56f7b7665952c9a0c9aaf99de1595583a9"
+},
+"selavy-image.i.EMU_1046-72.SB66742.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28112820,
+"md5": "746455069c19c773384e42a058314f64",
+"sha256": "d75026aba60cbbc855875b430072ba893c480cd4d8c41c6efc55c959a62a288d"
+},
+"selavy-image.i.EMU_1050-41.SB88288.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26833927,
+"md5": "4d38838adf7fcf0d8fcaccfe93ec7bc3",
+"sha256": "e13f70c683ccc2bdf1cc4096341a1e726d8a2aa7ac79631e50ff09f86922c198"
+},
+"selavy-image.i.EMU_1050-64.SB54771.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23975225,
+"md5": "b49323220ba2da0cf61e21942a769cf1",
+"sha256": "fa1c1b7c3892ecdc4202a147fad005795b8c9380e2424a65faade67d6d0282d6"
+},
+"selavy-image.i.EMU_1058-60.SB60336.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 7890875,
+"md5": "0dc284e93bb5f8190a42fd90b09a3c3c",
+"sha256": "358beeb957c04f82a185c82156181249bd0ba08d7ddb22c88f0bef437e61475b"
+},
+"selavy-image.i.EMU_1100-28.SB82432.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26265766,
+"md5": "6e6d6fed37cf2745360aa98a7a6c6a9a",
+"sha256": "2ddbd17f275c54fa398e58f40e766b48fbcfcce64505d822f5409523cd1e0aef"
+},
+"selavy-image.i.EMU_1102-23.SB82309.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25004006,
+"md5": "883cd58d9bc9724a8642bb36530088ec",
+"sha256": "109cec0e892b33bdbb64dd4bb450dcc43b2ed21f3b0bfdad055043bbf1ab6bcf"
+},
+"selavy-image.i.EMU_1106+00A.SB81720.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11369079,
+"md5": "a2d47c13e8d5571f8ff903e50a6bd031",
+"sha256": "689ea8ea5375b30742feb60d52bac39e0582823547d68a9d4b0b18abbd98accd"
+},
+"selavy-image.i.EMU_1106+00B.SB82270.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11710945,
+"md5": "e168bb1a11070107a684f62ce24949f7",
+"sha256": "7f6023f02cf6a35806b7edef71bb0b18ce8fb27f33216a90fcab8246f930fd2b"
+},
+"selavy-image.i.EMU_1106+04A.SB82214.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16093895,
+"md5": "17951ce0304a1f92690b018ffc4fdc7a",
+"sha256": "d6d38281698365ebedca314eecf58664d484dc92d817115e527ca3502dfc6770"
+},
+"selavy-image.i.EMU_1106+04B.SB82256.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14815335,
+"md5": "2ecaf47ec078546738d72fa937b225d3",
+"sha256": "f9c87342b8532980099cc64f2ba06682c9fac23f57225afeb5fea941d63f49d1"
+},
+"selavy-image.i.EMU_1106-04A.SB82295.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14953927,
+"md5": "20946f2eef1a820b76bdf26cc59e43cf",
+"sha256": "cb465a3abd807756ac9b906ad09d84d9c4b3c867e722b3adbecafe5c6cfbb7ac"
+},
+"selavy-image.i.EMU_1106-04B.SB82331.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16725367,
+"md5": "3a49c52d6b3b759ce83625e31b6e2baa",
+"sha256": "049d3d72780eacda09b3489fd2227e4dfeed18d658ed37a12ab90405b4390840"
+},
+"selavy-image.i.EMU_1106-09A.SB81613.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15236938,
+"md5": "a96f6dec88e536afae3d84b2737403f8",
+"sha256": "0496e4f27f3561109a58c439e7bb72ceb5d8750ae24d27c672b49d7cd8777ec2"
+},
+"selavy-image.i.EMU_1106-09B.SB82196.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17577415,
+"md5": "33cdd04b0c7d92088b9c0a696134418b",
+"sha256": "73cdf1deed9280901f9105ae20190ebba133810966c572ff2bc7631724fdd9ef"
+},
+"selavy-image.i.EMU_1106-55.SB64412.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23120350,
+"md5": "3c06cc457e43ab01e9317f698e7bf579",
+"sha256": "bcb83f8ef3debb4c464096adf0638d1029f9be98dd111050e1f10974c9214f90"
+},
+"selavy-image.i.EMU_1107-78.SB70395.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28183164,
+"md5": "0b639e8988579e97ec1a814286ff030f",
+"sha256": "0191889884304374af5a42d54084ce33d2bb6428b46d3780d958be3e382b6752"
+},
+"selavy-image.i.EMU_1107-78.SB70399.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28559366,
+"md5": "e197184134d2922f041f077fa0e33f54",
+"sha256": "db7c2d686a18ed6d87ab6e6de4a9fb04d3fdf347bf098a4df403000d65d01342"
+},
+"selavy-image.i.EMU_1110-51.SB87845.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28090349,
+"md5": "1b8f1b2296c2be101aff4056fab01cf1",
+"sha256": "4e4c5bf89f91c2b99123e4efb882323f4ee1fa8d9830e6efc73d9600d0b6c5ab"
+},
+"selavy-image.i.EMU_1114-46.SB87666.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28626722,
+"md5": "9e0cad75657bf39c8e3c49ba8a2b2bdf",
+"sha256": "8071388e17b3967808adadcdd0d175f739270cfe0cef4d23773cb2e4dc483e87"
+},
+"selavy-image.i.EMU_1118-41.SB88218.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25194521,
+"md5": "f5d3b3aa6fbbbdfa5c9fead88c65d764",
+"sha256": "143ea04628c051996b7ba956c8cb9929b5c726e2fcae85598d02172599893665"
+},
+"selavy-image.i.EMU_1120-37.SB61061.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29252979,
+"md5": "9d1c2f5aa2a163dbb8f6dee27a576d90",
+"sha256": "a2238972cef95d495fa302806816b79b449d3fa5fd934766ead1da954e2737af"
+},
+"selavy-image.i.EMU_1124-28.SB61078.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27462138,
+"md5": "eb06df7f761c762152887f60261a7674",
+"sha256": "f77326ab9ad91a9c8152fa33b8b3ed8ca0a2d468aa1c116a1a750f5766804897"
+},
+"selavy-image.i.EMU_1125-23.SB82358.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26707894,
+"md5": "cea9487f31c4dfeba43d0d6422249e79",
+"sha256": "d2668bb045efcee3808e6bb6f3d87b87f83daa9b00529ab70d94a3cd75f5f2c6"
+},
+"selavy-image.i.EMU_1127+00A.SB50534.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15235961,
+"md5": "a0a295f9966024af1c0bf894d6bd997d",
+"sha256": "5951937b6d7c302ce4127537535b03d21fac3e094daecc9d35c730c4690cff33"
+},
+"selavy-image.i.EMU_1127+00A.SB51572.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13481366,
+"md5": "74eeab2b960db5de3bfb676e690daa83",
+"sha256": "dd9c83d14d8008b54a092cd3d7086ac6dc94c50281d1967dd2595b15aa1f3db6"
+},
+"selavy-image.i.EMU_1127+00B.SB50870.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14541314,
+"md5": "930ec09de26fb99f831faf16acfa8ff5",
+"sha256": "a23b7815bd75eae6dff1c939903faa2a1b00806d2967d516f11be796cbc8f956"
+},
+"selavy-image.i.EMU_1127+04A.SB82457.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14626967,
+"md5": "b7252f3a5ac42d374241fcbb61280c97",
+"sha256": "299e17aa11bbb043445dc0850a9509d9d2f0936461e543642b071e0ff35e3489"
+},
+"selavy-image.i.EMU_1127+04B.SB82474.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12507200,
+"md5": "bae25283f5f3bd37ada321d70b2179e4",
+"sha256": "11aef4554e81364f919105b383cb92366c5653417467f24459f8bf4f3c51a3a2"
+},
+"selavy-image.i.EMU_1127+04B.SB85677.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15363847,
+"md5": "573b8a0d7726dc85911c9f491824ec2a",
+"sha256": "caa358c87ec01590eea44dc1b2e721c8ad6472074d8fc11d21d6495786f20fa0"
+},
+"selavy-image.i.EMU_1127-04A.SB75093.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16919332,
+"md5": "ad0082bf5f26633a9210320ae9a98a95",
+"sha256": "9adb02e45f9eddf3b04babf4643739fbcbbca5ea740612b9ddd87184c3feeccd"
+},
+"selavy-image.i.EMU_1127-09A.SB82618.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18193165,
+"md5": "f9e7de1f6e196043cdc525ec48cd7b36",
+"sha256": "01aff9c65fcf2c006ff6dd753e53204015743ca09cce4dced16999a933de5364"
+},
+"selavy-image.i.EMU_1127-09B.SB82664.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18016690,
+"md5": "bb815372716f2101edd4bc84e79dc25c",
+"sha256": "07b08423463928cdea5b5f2e206b7df3e2c24e97d001f9c594d16c8fe2e78448"
+},
+"selavy-image.i.EMU_1132-69.SB54805.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22979662,
+"md5": "20779a4b860f6d8dfb4d564970566f04",
+"sha256": "4518778bc7d47e97afe7966d93789ffb36790406ef4ee462ef77a30ee162ebe8"
+},
+"selavy-image.i.EMU_1136-64.SB46948.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19812937,
+"md5": "17699a689eb1e5f388a6c61233eab27e",
+"sha256": "36fffbd761c5cdb367d59e720d3fa3b1f4826a8500500b4aa983fc55bc69d480"
+},
+"selavy-image.i.EMU_1139-60.SB60586.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18320509,
+"md5": "1417d2246f26db9b5834872641927067",
+"sha256": "4a8232df147eef209244aadd18cb9cad980364e13936446585d9c242eee42810"
+},
+"selavy-image.i.EMU_1141-55.SB47138.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26747951,
+"md5": "554ccdc75a07aa8dac00bc2a29480c29",
+"sha256": "d9a2c8148252c5d9918230f338945ed8baa3647b6bfd300ee10b025cbf16da65"
+},
+"selavy-image.i.EMU_1143-51.SB87864.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28623791,
+"md5": "b72201f631549d49a7c3e7ef37ddfe7a",
+"sha256": "56e83ce74401fbaddae216d9bb911be2cb4af9e6353cbba70439c355254b2a19"
+},
+"selavy-image.i.EMU_1144-46.SB87950.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26280945,
+"md5": "3736d8dbb6411bb8f2f4d0fcdbca5194",
+"sha256": "68665434d141e7326386960d60031b649b89290ec61260d968ba8e8d230bd550"
+},
+"selavy-image.i.EMU_1146-41.SB88201.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24735331,
+"md5": "5476a0c1a164f98f81e9833ae8552cd9",
+"sha256": "fd7c54c2f851d3a7b5fe60f801045b0bf4041cb415f4f1c4f5cacdb7a0dbcaa9"
+},
+"selavy-image.i.EMU_1149+00A.SB62511.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12338179,
+"md5": "d3008b4c3a1e322f8a77ae7da789bf80",
+"sha256": "bf9a2ca6112a007a557103b936cb22c13b09845becfe47530b67d8da54f52cee"
+},
+"selavy-image.i.EMU_1149+00B.SB59560.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12262950,
+"md5": "5d4342221aaede00326da31254d75c36",
+"sha256": "e29aabbf753deff88ae71e8d1ed6e2f9d1ef1e90dbaf9604f2a3e3ca576670b8"
+},
+"selavy-image.i.EMU_1149+04A.SB82514.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15221351,
+"md5": "30d5a74721b9f647d5527b74466463ba",
+"sha256": "823c79005306a5ab81a1815f5fbbe7ebc9aa8678e0ffb93a9327dc177ac42f0e"
+},
+"selavy-image.i.EMU_1149+04B.SB82572.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15646301,
+"md5": "1235a84a7145c2ee65dd6a9e0c691557",
+"sha256": "3ddf29adae9684c89f56936b85b40dd8fed2f1bb6e060d061bf12cbb92be1a35"
+},
+"selavy-image.i.EMU_1149-04A.SB82539.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17865068,
+"md5": "edd68e752b758e176f3a165d3ecff690",
+"sha256": "a0bc1f00e61fa1b52e5390bd309599c012826a3915b98a2a0e86871b830294f8"
+},
+"selavy-image.i.EMU_1149-04B.SB82595.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14968263,
+"md5": "c660938cb35b913f2b94644f70362930",
+"sha256": "7585ed7f9f6cd038326f5dd53a7caa64a69de8942c66233fbc0f1a507d15a79d"
+},
+"selavy-image.i.EMU_1149-09A.SB82710.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16354487,
+"md5": "d057acc6c5fa76c3895c07a75bfa3574",
+"sha256": "8e0bc71e2ec9e7f3da1c91806918a0c2950333f17fe9ee174a3a3d27b5bf69cf"
+},
+"selavy-image.i.EMU_1149-09B.SB86523.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17218247,
+"md5": "39f3d5abea1c2aa03363cceac01363f1",
+"sha256": "9480098901af0d0d1be545b86601fe3f1c6050ecc4457cbd1e633a06acfdce63"
+},
+"selavy-image.i.EMU_1200-73.SB67157.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25792445,
+"md5": "103d04c3976768cc0edc244e866d1f3d",
+"sha256": "26a6699cdb45d8d0803ee5cf6124dfae3db15cbe05e0a1035a3317f4c6459b9d"
+},
+"selavy-image.i.EMU_1200-83.SB73385.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28952694,
+"md5": "d11d6919865cde51aa961eb57d97ef33",
+"sha256": "595e1f46b337ad44fe11a2535e1a369ca8aab6ddb8cc77e611490e3cb9811cdf"
+},
+"selavy-image.i.EMU_1200-87.SB73778.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26588822,
+"md5": "6d282bdf05bd9235deca11611949ef3c",
+"sha256": "a76a933d90db0e4ddc6105fc4cffd957ccae3f609eb3f6c5ed576427302e8ebf"
+},
+"selavy-image.i.EMU_1210+00A.SB59246.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14715783,
+"md5": "f29321ebb3be41204a5ea6e0a661d18a",
+"sha256": "e76e1bb1334ede72429262e21368fd990ed0b9ff2f99eade935d7fc3c8ec15ce"
+},
+"selavy-image.i.EMU_1210+00B.SB59609.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15663479,
+"md5": "86f8ae67356be27954ea0f507c260602",
+"sha256": "760c40eebef6dafe77f30472adca0e9d761b9def66d2dd5744aa1ae0d6e9c0ed"
+},
+"selavy-image.i.EMU_1210+04A.SB75061.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14682002,
+"md5": "5bc2791a209ebd1d608128ae40bc4cd6",
+"sha256": "ac3cef6b3da7b9d55cf97cd4c0caa40c52887d82124e4245303081fbaa6534a9"
+},
+"selavy-image.i.EMU_1210+04B.SB75075.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14818782,
+"md5": "29c44f4444134898e6e6cee7fa61d409",
+"sha256": "9016a7044b754d7f0ecffc120b905cfb050c9635b805e25857f4269242b199a1"
+},
+"selavy-image.i.EMU_1210-04B.SB73455.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16929351,
+"md5": "e2807e5226e9502de11fb8da92fbb259",
+"sha256": "925232ff0d8650da284c0e4ee1aaec7e66feb70f8bee247eebff81341223c431"
+},
+"selavy-image.i.EMU_1210-09A.SB87002.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16411292,
+"md5": "cdd364ca68a37d7490547d7be3960d4f",
+"sha256": "817a5520dae4d9dec341b128101944be32eb267e2d7137c3a6724758fd038281"
+},
+"selavy-image.i.EMU_1210-09B.SB87023.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15462625,
+"md5": "a58ffe2db044715b64750f02b2584f0b",
+"sha256": "0f37aaa098802de269167b771ff9394b87ec0407a4cb2efef5f23b4cd1e4fcc5"
+},
+"selavy-image.i.EMU_1213-37.SB73297.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28249165,
+"md5": "7c2290540edcacc937672d2a98fb52ac",
+"sha256": "488cc3469c797d4caa763d7cd60a65b906ffbcacb0ac1044bb996b6201e6e894"
+},
+"selavy-image.i.EMU_1213-41.SB88275.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26243819,
+"md5": "e0d56fb7d2a6a2a0241f78fd9df54b60",
+"sha256": "e8f36e0baf1830aaeca175897aece5888eec67d51f011b81c1cc39638a38adc2"
+},
+"selavy-image.i.EMU_1215-46.SB72194.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24246831,
+"md5": "23394674791993c4083c835ca17ae214",
+"sha256": "9db0d451e2efb5785c379cb11fe5547bb2d51e0edd5d566c27844d8e25b4c921"
+},
+"selavy-image.i.EMU_1216-51.SB64419.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24409013,
+"md5": "71684f95a5608ed7a1b7ce5a4af34378",
+"sha256": "607a401260c68283596d2a1abd0bbed1d5446f159b2ac16fbd3223bdfb46b0f5"
+},
+"selavy-image.i.EMU_1218-55.SB47127.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27065111,
+"md5": "714c28a2e28427acf9134e8d9c8cd403",
+"sha256": "769e263636b4ca1a5e9ee2c4d949fb31af7603debd049b8381c6d1aa919fe622"
+},
+"selavy-image.i.EMU_1220-60.SB61083.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21788250,
+"md5": "ab3c967c8fecf2414a1e059d89fa80eb",
+"sha256": "b785e50dd19c9719bdc0669104d5564bc08c28dc744cdd8db4646cdd4c147b37"
+},
+"selavy-image.i.EMU_1223-64.SB55363.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15621875,
+"md5": "afad6afc32db8d576c77932cd387ecd1",
+"sha256": "cd0c9bad0ebd413ae72be86d40ffc22ea6e47f393954ae1d4bdff7ac706ec583"
+},
+"selavy-image.i.EMU_1227-69.SB61103.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28087418,
+"md5": "5391c7d007d40e852d7da54afd56ce66",
+"sha256": "7aa65c114eda58644b83ff2594933f56b49970c89d2c29263c6450396d00ad7a"
+},
+"selavy-image.i.EMU_1232-04A.SB75105.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15276983,
+"md5": "7f67af87b33bbf777e8d2665c513100a",
+"sha256": "cbbede18a149a9a49df4bd6b13873847dcb86cad37116475c742605944866a5f"
+},
+"selavy-image.i.EMU_1232-09B.SB87277.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15399959,
+"md5": "f04035107890b09839a2fda8a67002bc",
+"sha256": "18b5f2e316eca5fb47ac5b99ab19a8f9c047b1a486563a0f8776ebc6de609653"
+},
+"selavy-image.i.EMU_1241-41.SB73186.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25448541,
+"md5": "5280db44e89bb95dc77a5b7185702383",
+"sha256": "b1233dd7c8753872f36f6de797d48f12531c3225a9e5bea78230e536b9a2815a"
+},
+"selavy-image.i.EMU_1245-46.SB47133.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27740583,
+"md5": "16f06519d6d31d6dc0e7996862873495",
+"sha256": "0aa24198ebb9f246307837aeb9a8ba03827ee33badb3c7aeb12520f008937b62"
+},
+"selavy-image.i.EMU_1249-51.SB70283.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22415446,
+"md5": "40f275fb77eeed4288b1935932731eb9",
+"sha256": "4467b274c6386917fa1f3b9c421ebff49f50533e6196a97b5b3ea5d551162a93"
+},
+"selavy-image.i.EMU_1252-78.SB73339.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28281841,
+"md5": "af74d7c5c4a9e23b2d5a7d109adfd636",
+"sha256": "6adcbbb490477f9591fcd74ff6aa8cc2963895c91d25f63595de45343fc6da86"
+},
+"selavy-image.i.EMU_1253+00A.SB72948.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14563240,
+"md5": "f61c1d30152f0063b5f14bcc4803869c",
+"sha256": "33375d378dbb8c27eaee9c3de62604e68d4cee117ad59e6e162322061302f269"
+},
+"selavy-image.i.EMU_1253+00B.SB74314.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15017590,
+"md5": "d0d369a945b519e092ebd92dd516f364",
+"sha256": "737841d2d6beb6e97d342382b25fed39367ae759b45c55e8916e4a9b51f36201"
+},
+"selavy-image.i.EMU_1253+04A.SB64299.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15000775,
+"md5": "d40a0232293574da19089724a561b65f",
+"sha256": "79d97ca5ed6aa19b2f6b5827f0de483ebcfe94281093321b6aad36c533a446a7"
+},
+"selavy-image.i.EMU_1253+04B.SB64399.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15224279,
+"md5": "24c1184729d0ad1907125f28ad40466c",
+"sha256": "f17ad35501dca5b0b7ac623f35c41af01c88c707230bbfeeb09a1554f8f69657"
+},
+"selavy-image.i.EMU_1253-04A.SB74821.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13901379,
+"md5": "073680c561d4589617fb4e383c1a7b99",
+"sha256": "4718cdac7c5dbd7a91aa7c56748a8bfd229b86299f350543b200c46f82996611"
+},
+"selavy-image.i.EMU_1253-04B.SB74856.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14418291,
+"md5": "dbf0926b65093b26f89672bcf5b5bc73",
+"sha256": "3ba21d74bb311064fe234f0de423a1b85601d72438bf14ea69d22dc88a13c8c4"
+},
+"selavy-image.i.EMU_1254-55.SB45638.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26623872,
+"md5": "4f3c4c96715b1345ab875615092dd135",
+"sha256": "d9edef98d9a4901f22e85e303ea1ebc634d237c6458902c85b79ef66b904a4ce"
+},
+"selavy-image.i.EMU_1301-60.SB45830.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 19056840,
+"md5": "37334def8d9d49de88135d29860b5f8e",
+"sha256": "016fa6017c887bd00fae41ebc0a2b12445b1d7d22e07de7d2711391bc134912c"
+},
+"selavy-image.i.EMU_1305-37.SB73257.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28298775,
+"md5": "e0fc8c72df05a373c624b828b0d61aaa",
+"sha256": "c02880d4b001a5ea2c1918ad9213b13b65605c48f038257a212c950b6a39c523"
+},
+"selavy-image.i.EMU_1309-64.SB62225.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15764463,
+"md5": "97e0136753f406eee4ad586bda0107e7",
+"sha256": "0184011cdab8d4667d8cb5f02aeb5e8800331df90812b5b74acdbae4b5b96f03"
+},
+"selavy-image.i.EMU_1313-72.SB69699.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26870365,
+"md5": "27965c57e77d688e2b9a3a5490a78d30",
+"sha256": "5dd5e3d604fef4fd6e4c80f39bda41b68bfccbeaf7ffea7d4a6d0f3816616bce"
+},
+"selavy-image.i.EMU_1315+00A.SB64184.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13250697,
+"md5": "8fd70402bc517a9756d50c5882e50c8d",
+"sha256": "c66a305863730a1636bb1e8949f4bbba5c6307c6b9dd105ef6bc9584db33e47a"
+},
+"selavy-image.i.EMU_1315+00B.SB64249.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13431442,
+"md5": "5a232c067cdd59b2931173b313b03b7a",
+"sha256": "76fe0192a91a3fbc314664bc83217f10c6309ce038efac1ba007b48cb78afc5e"
+},
+"selavy-image.i.EMU_1315+04A.SB71509.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14773304,
+"md5": "1dd126d29b85723c296112f6bea8f008",
+"sha256": "921422ac9811612b336acd304115756f065a136d8d565ffc2a8e8c7f4d251b55"
+},
+"selavy-image.i.EMU_1315-04A.SB51559.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17135287,
+"md5": "64bcd694d62f69eb192284884d09c147",
+"sha256": "c9ca7cce5e7fffb7960870c2dfc0445f114a0f8f2e61a041989f10cad7d5f8a1"
+},
+"selavy-image.i.EMU_1315-04B.SB51932.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16940087,
+"md5": "cc3a10c3fd397c9293a21433ba077bc5",
+"sha256": "38e7a46e13014bcc43103beeb4a48fbf6fc66c2f58101fd597aa67ba79f4af91"
+},
+"selavy-image.i.EMU_1315-09B.SB85650.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16703415,
+"md5": "2f6b1a8d807dc35946324cfd23a8c3b1",
+"sha256": "b9e96565db719db314b8371d273bfc46d2f25eee67e3ab89252012467a6c9fe2"
+},
+"selavy-image.i.EMU_1315-46.SB51948.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20024237,
+"md5": "d90439f2a0d8825860ab46a59cf554ff",
+"sha256": "11ac9821abb48af2e6ddbdc072186fac042e2bbb003aa3defacd3d6c2276844d"
+},
+"selavy-image.i.EMU_1319-23.SB73770.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20002743,
+"md5": "6b9feb6b837d877aa10a3eca9ea817fb",
+"sha256": "5a5834cb2bc3d41cfe10fa02211a7d838dba01d2a855d3b5f8f29b3a8fd2f7e8"
+},
+"selavy-image.i.EMU_1321-51.SB62241.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26998742,
+"md5": "d3bf89e2d0f366d9a86cdbc0094ff377",
+"sha256": "09a74a1e50aa5ffa6634fbc429ce67a4f6c1ecf7c9669fd2414bb2859e90b46a"
+},
+"selavy-image.i.EMU_1323-69.SB50429.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27472885,
+"md5": "d9eca8551a930fedb4c993adf2889dbf",
+"sha256": "173d9becc8548bed6f9511089371b71a8fbaf5770b14b00edfa68ac49d3ab2e0"
+},
+"selavy-image.i.EMU_1324-28.SB60332.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23791549,
+"md5": "5a322651760fae573fcf16fcababb1c5",
+"sha256": "1b5419ec9c229e0b4396aec73fae9442b403fbf7c9f0f2ea44764aee89d4b87b"
+},
+"selavy-image.i.EMU_1326-32.SB73478.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23902870,
+"md5": "eb79669e93f1356df0f7a5774bc909be",
+"sha256": "148afedd790ed64dd589e791d241fcf7cbf83929f3d0786c5a1f8f0770cfbcb0"
+},
+"selavy-image.i.EMU_1330-55.SB69858.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23772986,
+"md5": "df84a33578dbd2c05bc2bce5ec8e9c6b",
+"sha256": "12a753afab66424fb54ce8e987e9295bbab03df9e9a42eb41b29d37bcddbd44f"
+},
+"selavy-image.i.EMU_1336+00A.SB72005.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14219975,
+"md5": "57f2fe31fd0f1d40504cfd97ecaec893",
+"sha256": "bbbda1bf2ae1ad869f774fdcd4d550a6aa8e35a829a5af77c61959e8711b10b8"
+},
+"selavy-image.i.EMU_1336+00B.SB74962.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15747415,
+"md5": "912359e49108d009adc990f08754f6d5",
+"sha256": "404dc984f6350788cdad9709472c3a489ab03eecb1b10b6a3ac667638ed2efe3"
+},
+"selavy-image.i.EMU_1336+04A.SB71738.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15595159,
+"md5": "e3f55147f8ad094f3caa9a2f9d71a640",
+"sha256": "431199ffedc14e4596f23deae2bad67a16a429cf067f01cdc8c5680543958e1b"
+},
+"selavy-image.i.EMU_1336+04B.SB72000.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15998247,
+"md5": "14c0b89fa788146afb8d14ef859fad87",
+"sha256": "c24c952b27a77046e7312710eb44559e5facd5a6fcdbabb9214f551a7fcb2b5b"
+},
+"selavy-image.i.EMU_1336-04A.SB51928.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15723991,
+"md5": "c4f89f7d0bea1e71b68cca721f09f91b",
+"sha256": "a731c6f2e7121f431f3168dc568d8d03738f28cb35519c96f02895c8a7dec913"
+},
+"selavy-image.i.EMU_1336-04B.SB52219.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13202983,
+"md5": "de7149e054766ce906f2dc7180313b3c",
+"sha256": "c289269ecbcd29c6a4bcb8957f465a0dceed45e4227f84d2050367e55aa38b20"
+},
+"selavy-image.i.EMU_1342-60.SB80728.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13483321,
+"md5": "65a125d7a7eb2a25aa63177a9f0f9ebc",
+"sha256": "ac08b6cf05dd3475bfab105ff7a3df4527ecd80ab5050e48f3e7650ce458bfe7"
+},
+"selavy-image.i.EMU_1345-46.SB62450.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24481639,
+"md5": "c3fccb00fbfcd1099cd3b014606a259b",
+"sha256": "9df42fd23dd958e9deeecfd298e8565478a5c6d3919f1dc9cd6d6cd954c60ea4"
+},
+"selavy-image.i.EMU_1354-51.SB62549.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26202785,
+"md5": "0ab7143728ed3cbc4753cb8966ce4849",
+"sha256": "8e1aaa5442d3fdbb109cf00e1e0e25244fd269b3636f65709eb15700e641d4ab"
+},
+"selavy-image.i.EMU_1356-64.SB53310.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17970385,
+"md5": "7376ce590090b8fa7fc5615f83dfd163",
+"sha256": "93b9b2bd69b92e6df7caba2ad1bdd70141ca7201355be438cd01d994c9f78941"
+},
+"selavy-image.i.EMU_1358+00B.SB50182.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 10993319,
+"md5": "96cef6ff724342fed3907251da0df181",
+"sha256": "b7a91ec755813a2a3c730f0530e5b2a58eba0651c0f4ba356b2d61956296b210"
+},
+"selavy-image.i.EMU_1358+04A.SB61934.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13898871,
+"md5": "f254294198fb8e76af744a3bead64ffe",
+"sha256": "d33ca6004749ef48947464de3272f6096c7ae68b5bb3abc9a6c907f2f238932a"
+},
+"selavy-image.i.EMU_1358+04B.SB62278.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12894567,
+"md5": "497d91ca99ad663e6f0f71c263290957",
+"sha256": "69046068ad12c69be319b91b52c408a4d9ae2ca775c8197a73239d60361332d2"
+},
+"selavy-image.i.EMU_1358-04A.SB73458.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15683975,
+"md5": "4b295be07d8d9821df010c4d8d6332ef",
+"sha256": "2a39272067f5e489c9b5463132078c8fc20062c1a84312bfdf8244c8562f48e6"
+},
+"selavy-image.i.EMU_1358-09A.SB51962.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16573111,
+"md5": "32004aa359c85577c4979b6be43db5b5",
+"sha256": "abe40e2402c2e6c350c09fc92a2e2d21d135bc48a4ce6af91f70a438ac6e0fa6"
+},
+"selavy-image.i.EMU_1358-09B.SB60318.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16906903,
+"md5": "b67e39e3248756915003135e24d0b895",
+"sha256": "03b567e402d34577d0c71acf53777fa5d2aa4a7ba731a5ef42a71dc542fb9e70"
+},
+"selavy-image.i.EMU_1406-55.SB69983.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21571381,
+"md5": "52890ea8c8f11767d341368837f00f4e",
+"sha256": "304fb605627a14cdb74c49adf73f5ea9104da262e8306a0dcdcba34cf2cbe43c"
+},
+"selavy-image.i.EMU_1412-28.SB50413.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23995590,
+"md5": "cd39ccf1f7d1af55771dabf6e6bfce6d",
+"sha256": "bad8b362cdf974c9d925e9546c56f49a21f7e5a0bd5816deb485eb3f99bc6b05"
+},
+"selavy-image.i.EMU_1413-70.SB69812.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20361302,
+"md5": "9346333b91be41ef2d401b4599be1204",
+"sha256": "4a9ccda8d89a8abbf144eb58331911d4742ac585b02b1c09f7359028f84cec7e"
+},
+"selavy-image.i.EMU_1415-46.SB62581.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26397208,
+"md5": "ae9899e19f62f108c5259568bf3c5f91",
+"sha256": "bbd50d16f894b1b0538fdbab1ce0e7e7392f372d07c451b090f88ca6b443ef3e"
+},
+"selavy-image.i.EMU_1416-32.SB51956.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26604332,
+"md5": "b45dbd83e0d1efaea7901260e25226a9",
+"sha256": "49f2209288a504e7f4b4fd6f3ea52cfe98b3c85c68e505eb8e9f33932600bf6b"
+},
+"selavy-image.i.EMU_1418-69.SB62565.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26371806,
+"md5": "01c82727ffdedb45cc0ab706202941ee",
+"sha256": "28726575f3685de9227e9fd017ec29b8a39496d775119819589fa3e5f213c123"
+},
+"selavy-image.i.EMU_1418-75.SB70504.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26155889,
+"md5": "756657984138da30416060202ac83308",
+"sha256": "14c17afb6567b9f673a80d9b51524e996456d06d4cd70597d810020b404d297d"
+},
+"selavy-image.i.EMU_1418-75.SB70512.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25112453,
+"md5": "7c651a959be4030840aee3a3c5b9c81f",
+"sha256": "329e7d537a70cf33c9da70b2ed2ec7db257913ae7154027c56f3b1f80d220cc9"
+},
+"selavy-image.i.EMU_1419+00B.SB61057.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15021998,
+"md5": "aeba0a6abf1a5e844f7eb904ba8bc9ab",
+"sha256": "66de3e1750bffc601d3c2fc5a8104adb015f4a8dc5a78474ebc101dcb4b52e15"
+},
+"selavy-image.i.EMU_1419+04A.SB74945.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13963907,
+"md5": "9b08876df72b018f313563e0664ba004",
+"sha256": "8953c17e0709e8145758187f927b549b5ce0b93bbb452718e228dac3f6f95e42"
+},
+"selavy-image.i.EMU_1419+04A.SB80790.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11333679,
+"md5": "4e34d6e87ee583aabd7c0875b9c948a6",
+"sha256": "8409fea0e7380996ada372c069166fb5075f7fc339e22f11a9b7f4ff90b81445"
+},
+"selavy-image.i.EMU_1419-04A.SB73648.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13672439,
+"md5": "b55a781b5b7f8a857e9684bf2483b82a",
+"sha256": "0ddc9f81e1af5a2fc27dba5a36adbc9a596a36801a0456609a65aea4393e171a"
+},
+"selavy-image.i.EMU_1419-04B.SB74310.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15455591,
+"md5": "b7bad60996687f296abfcceea399fb7b",
+"sha256": "a787dcde2eec42114d39edaa30b7d60c45a763873ebd0c162d4e050b5a1b7dda"
+},
+"selavy-image.i.EMU_1419-09A.SB81145.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16200279,
+"md5": "d05df8d208c874c4e4d5c83cf9e00443",
+"sha256": "c9fd96d25397f97f0bf4cffb7e317fc62772d998df4479512a9a8e9853e41f46"
+},
+"selavy-image.i.EMU_1419-09B.SB81160.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15453014,
+"md5": "b3299fe3ef9755c606e123d684002938",
+"sha256": "51b088aeff2d5a81229a22fc2a468baa658c1015b27b90bef7ca951c9ed4a182"
+},
+"selavy-image.i.EMU_1424-60.SB80894.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11496023,
+"md5": "4a1899acc9b5470aa006d7fc3b820a2a",
+"sha256": "9b18d430e06e03947e2765cd1d0cc64029a66253122c5b0ca8eeaaeca1c0b445"
+},
+"selavy-image.i.EMU_1427-51.SB62586.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24008443,
+"md5": "65915b6dc2db1fa192bc7c2651f40019",
+"sha256": "179677d36de8cc6d2aa22ba65871c1e67f086c239a40055b2e8e5d417ab53af9"
+},
+"selavy-image.i.EMU_1430-81.SB80747.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27428920,
+"md5": "58b1954db427e8dcd52404cbff95e372",
+"sha256": "938afe30fdd653d6d0d832a994ef4cff3af3a8a20c108fd3b6efe8866b0dd03a"
+},
+"selavy-image.i.EMU_1432-41.SB85612.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26659044,
+"md5": "fef4e81d176e427e3e7b25334064b08f",
+"sha256": "a8f213dc89da723a144b88d7daf6acbe1fc063a2d29ca37a548d37c7a81c1e19"
+},
+"selavy-image.i.EMU_1436-28.SB46943.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24581942,
+"md5": "8a6f9e2d8e5fce2c95d25871e5095b97",
+"sha256": "33761ed0813a48188cd231d5905a490d199e1c5d532cc46c80e98f43d62770f9"
+},
+"selavy-image.i.EMU_1441+00A.SB60578.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13996471,
+"md5": "c1152a9f41eb1603a2eafe88e220fbd2",
+"sha256": "c5a2b13ac81242a387ee30d790e4d8a5b991bc635645808f2015b58671f9ec92"
+},
+"selavy-image.i.EMU_1441+04A.SB53211.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14055031,
+"md5": "23349b07874aa089fd3e596c820fe70b",
+"sha256": "3dcf350adb46b572b859eb2d81dde29200d59ca9a87e834cd4637e3d795c7e9e"
+},
+"selavy-image.i.EMU_1441+04B.SB59835.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14952951,
+"md5": "3f9153ac97061611602a949b97dca5de",
+"sha256": "b9e40598ceed089c3db0ae7034fced6141591995ec3ec47c04a8a6dd43170557"
+},
+"selavy-image.i.EMU_1441-04A.SB80810.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14277559,
+"md5": "9c25018c7b3693a47f2d7b547c9c9016",
+"sha256": "aeed5ab12f24fd575937a252e67d8f4b13744e6a4a4c17d803c4b48e639ca49b"
+},
+"selavy-image.i.EMU_1441-04B.SB81371.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16060711,
+"md5": "7697670daafad9d95f36e42c5b0bfba6",
+"sha256": "2e274c6a860de331b84ac2335160f59d6f21b6465e8eeb506d9d24817a63c888"
+},
+"selavy-image.i.EMU_1441-09A.SB81187.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16862666,
+"md5": "3cafc22e89994270e9bb30213cc10433",
+"sha256": "3bae907d524bd178edef80e432610a24dbc01084c6155b1958acce87f2df076d"
+},
+"selavy-image.i.EMU_1441-09B.SB81205.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15679519,
+"md5": "4736e96a00aa2b3ee3c2f7b711e879bc",
+"sha256": "3ab0048836a5bbb48e5c738ad5e61787a92a8add8647d37cb0bd5693477198ac"
+},
+"selavy-image.i.EMU_1442-55.SB70286.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21127369,
+"md5": "d305390dc00f6fba42c9e89b56e6f6ab",
+"sha256": "724bbd81b6b216e53bb376e8b330f72562ad39bd2809999953c71c20008495b5"
+},
+"selavy-image.i.EMU_1442-64.SB45821.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22153291,
+"md5": "56edaeda392c897d7ef247efc472d5b0",
+"sha256": "d67a0a13b05900dafe4d2c90438246a783bd39735868d6885980ee474ae3f808"
+},
+"selavy-image.i.EMU_1444-46.SB72954.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25762158,
+"md5": "7352ae04f2caedaa3ea72e85a044d70f",
+"sha256": "21c271e79ea173fbd14ed7fed6b17ef145d780d902357c70b1c0ad23d4fb0352"
+},
+"selavy-image.i.EMU_1459-51.SB73252.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24401197,
+"md5": "1d3b8612a3cf88c577dc6152a69ff1d5",
+"sha256": "30ac925a0cd99de7e6a64c017dcd8ee4130a6a814ea30227765db811964f40a0"
+},
+"selavy-image.i.EMU_1500-28.SB46984.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26810375,
+"md5": "e60a562e8d1dedddac67e14711136bc2",
+"sha256": "c50231ff17980e4ade5195cfc9f77522f0a98dfd10464a8e5086b7e41277a2db"
+},
+"selavy-image.i.EMU_1502+00A.SB83752.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13041619,
+"md5": "d4e5a5e9e3b246665ebf1ecd96d6a063",
+"sha256": "9311e9ff86250f56e26dd73202737c17c61dd51cae0adb7b175fb93ea083c820"
+},
+"selavy-image.i.EMU_1502+00B.SB83841.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13589716,
+"md5": "a5f9656e6cba6b0973e1e58986938d04",
+"sha256": "b15787456ff4b356becf7430f97d134e7154bdf72ba55f037960d3af0e7d587e"
+},
+"selavy-image.i.EMU_1502+04A.SB83526.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14579417,
+"md5": "f94f0373d3799165bc0fc7d53854904a",
+"sha256": "ee16f6d0eb15f6a03a0b88e27a46d3c9e586656930af12a42c0068b11d2ef446"
+},
+"selavy-image.i.EMU_1502+04B.SB81088.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13192077,
+"md5": "a59ab34661f386ea7c9c6460365f33d2",
+"sha256": "9c80cdfd26f543bd77fb47d1ec369766ccf21111f658013a6e9bd2bf024eb92b"
+},
+"selavy-image.i.EMU_1502-04A.SB62556.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13388454,
+"md5": "65afbe41976849a0223d1f356416cac2",
+"sha256": "3997f637128ea638ef59f8b2cdf05db06893f2e8313136fff947b19308e6a08f"
+},
+"selavy-image.i.EMU_1502-04B.SB62518.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13641497,
+"md5": "3e043e334b2c01d7913b402c90e47eab",
+"sha256": "b3618435b1ec72a548156213fded1762e7717a5737e2b2cdea66edc29167e741"
+},
+"selavy-image.i.EMU_1502-09A.SB74446.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15823138,
+"md5": "fb74d6f23cbb5c1c78df7f8892183238",
+"sha256": "2ff2d61cccf0de70deb75df38fd72397c9a6bd172e050612365b218900043d24"
+},
+"selavy-image.i.EMU_1502-09B.SB81428.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15370679,
+"md5": "3777d057c3797e3ba12b436f063ff707",
+"sha256": "01c71866ad164c4a74fec32b0013ab69ab3e1b998ce80f7ea663e2fad86afef2"
+},
+"selavy-image.i.EMU_1505-60.SB46964.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12808115,
+"md5": "b803392cccf7e054ad35f6aa1085a372",
+"sha256": "c4c87d4495d317bd4064673026b2338859180e4cd2d129909ec15f5589f0e3e3"
+},
+"selavy-image.i.EMU_1506-32.SB85720.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27439894,
+"md5": "0809f2061fe584b8afff325d4d9c7fe5",
+"sha256": "01039bdeada504032000ecdd75660c76364287d5d97643abd2cc30491b7865f5"
+},
+"selavy-image.i.EMU_1513-69.SB50539.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27676086,
+"md5": "a0fa2d254e6a6a97e54027b9296dac33",
+"sha256": "cca94694001ad67070d9ff433075914a0d2bbe76b84cfc5eddad0998b5be530f"
+},
+"selavy-image.i.EMU_1514-46.SB73016.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21920615,
+"md5": "5c8c13f29625551ea5fd3096933ad999",
+"sha256": "574a0720a8da80a92d538d34f05706152192fbc8b082b2127b57377064fb16e3"
+},
+"selavy-image.i.EMU_1515-72.SB69954.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24113959,
+"md5": "cea004d9a8ee1ff418d6267434a15a18",
+"sha256": "c2d98a64c693a7861a83ef2fa78f4c3b71de4f0eb193bc2bb0af7f0daa404827"
+},
+"selavy-image.i.EMU_1516-37.SB85701.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26866168,
+"md5": "a80a723a11b01ce64d9dbba8fd4e0978",
+"sha256": "44a408f3eb99451f4f747d88cdce8b480367295ee56ab6ba229615e0d2f6774a"
+},
+"selavy-image.i.EMU_1517-55.SB73523.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17590922,
+"md5": "8da69547b0666a74c6106014537ec83a",
+"sha256": "772f1d3ecb15064d0e4855887672c530fd5c771ca37111c10b0add6a421c759e"
+},
+"selavy-image.i.EMU_1527-41.SB85693.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25936064,
+"md5": "fb498c45d28e7f138c81fe4ed84a402c",
+"sha256": "a801603b6766d753c9df13143ca99452260dc05199b48c9a4f93c50a0b734f72"
+},
+"selavy-image.i.EMU_1529-64.SB62461.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26360082,
+"md5": "cece3482deb63bfd70eba290402105dd",
+"sha256": "3bc871cfb77f4d9ff080df14121273cf3e944a967cd8151ccc9a2e4c89ab322d"
+},
+"selavy-image.i.EMU_1532-51.SB74260.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17555713,
+"md5": "ff39a9bbe5c3cdd555065d87c9b28616",
+"sha256": "942f3118e1a9cee5d53701e8ef222a4a03c6cd57ac55fe1d71fb1a697af65bc0"
+},
+"selavy-image.i.EMU_1544-46.SB74413.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20067225,
+"md5": "47ebe045a448e6142013b811e090cfcb",
+"sha256": "c8d3ff6000d353057e9ea9217f512386887b968d28d212f000444f98eda3d78c"
+},
+"selavy-image.i.EMU_1546-60.SB74257.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23147706,
+"md5": "dd456048edbf193098c1dc5af3054df3",
+"sha256": "4d560c6afebfcf6410780cf6ac5265ceaf6463ec1bbf74c6acff16778839317d"
+},
+"selavy-image.i.EMU_1547-77.SB80928.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24317670,
+"md5": "b15de6bbb26fc8bf9e444cb6b1d49521",
+"sha256": "b038bbddfce45e85c357eb4385ad5a8a4951a533928dacf2ee354f6b7da6f016"
+},
+"selavy-image.i.EMU_1548-28.SB85735.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27001971,
+"md5": "4db1557c40f9853537af134b327379a2",
+"sha256": "17dea34699ea23f84d8970397610fd61e663e9b3b5ef464d39c01729279d7040"
+},
+"selavy-image.i.EMU_1554-55.SB74457.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11920909,
+"md5": "fc226912baa9d259afd34a7bf027a2ef",
+"sha256": "cd09e0a538fe24bbfb26d7c777f2d7c027b6a0e92de6d1167b18e6dbe87003ac"
+},
+"selavy-image.i.EMU_1605-51.SB74627.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 7810922,
+"md5": "32f462b2267aeea3a6fb6a8c29d64eb9",
+"sha256": "07ee6ddc5d0f654867aae1a6ab9dd6fe18651e6abf468f00ed37abd607ddc570"
+},
+"selavy-image.i.EMU_1609-69.SB46959.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27459414,
+"md5": "c29712206bf50ffa0f3e365aec6bf652",
+"sha256": "014f8d97ef039a26903b172d24ab023424079c62cf5d5d1844086c993d88dd21"
+},
+"selavy-image.i.EMU_1614-46.SB85690.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14593351,
+"md5": "6399c2a908486a9f228912cbe9a3c6b4",
+"sha256": "fd4125937bd2c791361a047063b6ad5f661bae3a829d080434a1d497f3d7c5ba"
+},
+"selavy-image.i.EMU_1615-64.SB50427.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26566229,
+"md5": "7daceb3b7788a620cadc0a2e3f9db269",
+"sha256": "39cf09a4bc01e422d4a727260910aba6ee4200d92ba435504ff2d87b57f74699"
+},
+"selavy-image.i.EMU_1625-72.SB70006.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24374278,
+"md5": "23f70ef6b2aa9c318ea2c8e1cf0ee47e",
+"sha256": "4b745c67b29fca2c1ddaef25928b5f8abff27d8d66226e737761a6b7224505cd"
+},
+"selavy-image.i.EMU_1626-84.SB74250.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25075046,
+"md5": "b1db535f9acea64e3555e6321a002017",
+"sha256": "a48435eafcff338e87f27054749d066c56642f7427e664d85c2f41ad3fab4aa3"
+},
+"selavy-image.i.EMU_1627-60.SB53218.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20405606,
+"md5": "765474ade5c210c169a4e0e0332abb8a",
+"sha256": "c1cf852bd83072620e65ec85b2e5198806d72475a8f5c66d99870352057fa2e0"
+},
+"selavy-image.i.EMU_1629-55.SB71314.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18731666,
+"md5": "57369d79f107fe889975e658bca8ae43",
+"sha256": "6174dac3a36812f87c340ced1af02ff91cfd3df997e4b0e58f5c4151757cad52"
+},
+"selavy-image.i.EMU_1638-51.SB85620.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14255824,
+"md5": "a1e03a70f8ad781bd25296513af1d70a",
+"sha256": "cc74d9ffc1d8296d14ec0aea3de23431076735d23481880113ddbd2cd2617eab"
+},
+"selavy-image.i.EMU_1644-46.SB74690.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 6972776,
+"md5": "cb8ac2705efbbaae969a5e1cc2395aa1",
+"sha256": "562759f3b74fffa8b7e4b315cb76a1a4845f0e10376d598ec68a3e0d77c832d2"
+},
+"selavy-image.i.EMU_1650-41.SB50009.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 9230341,
+"md5": "8bd72112d2a3138e0c8ca5357898e2dc",
+"sha256": "bd20927cfa531a2e1a66957d7552e504254616df6ef22df53afaf0194ed2b780"
+},
+"selavy-image.i.EMU_1701-64.SB46980.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24841782,
+"md5": "2f3a64196cfcf5f868bd8a89085bcc85",
+"sha256": "c500f1296b46e2f5f44042a682c34a5461bccacd00da25dc2b9847f1c0d7e93b"
+},
+"selavy-image.i.EMU_1704-69.SB62589.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26887478,
+"md5": "74779cb3fbb452434740a41f26e8d6fc",
+"sha256": "2376233ce7d43767dc7f069321bb003e3eeac28337b94702da985fc5137497c7"
+},
+"selavy-image.i.EMU_1706-55.SB74221.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23692872,
+"md5": "d1f135c2e98114d6a566cedd63430994",
+"sha256": "cedadcf5e82cd49b601355e076f6e23bff1217fb1a5ff73975b712a7ca0f6207"
+},
+"selavy-image.i.EMU_1708-60.SB74230.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25330758,
+"md5": "2e2f744484631975fc8c5071f7ed79ed",
+"sha256": "0395e8cba87aa486ef407c16bd7b156cd9064b7b66c2ea524009bd784f49e5b4"
+},
+"selavy-image.i.EMU_1710-51.SB82711.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22154097,
+"md5": "9e578b8628dc40581beea032879085c9",
+"sha256": "9d9c6b14b5f9ed68204c471fedd030d04256115aec683f1cc51020b5e60beef8"
+},
+"selavy-image.i.EMU_1710-79.SB70400.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23978022,
+"md5": "9747792903adba697e082c32416ff0cd",
+"sha256": "69492232381101bc7f373cb95a657bdab561e6dfc0058564373f530e373b5af6"
+},
+"selavy-image.i.EMU_1714-46.SB53300.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15570094,
+"md5": "a9faf32b015e9431263d37b5929c203f",
+"sha256": "7ca07174f320911400d4d95a96f092ab23e8eb01473a0799b25f76951b20ac55"
+},
+"selavy-image.i.EMU_1718-41.SB85670.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13662550,
+"md5": "7b79686dd95abfbc36ad4b7032a96db7",
+"sha256": "12ee217c8d7a79a91e70781706b230e0f442a25ca5f9c72777c14435c18bd806"
+},
+"selavy-image.i.EMU_1726-73.SB71649.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25102374,
+"md5": "ef0a5fa28c008aeef8f90054fe189c09",
+"sha256": "609d2b9a72bfac885e8165e30db662a011dcff46c1fd4eca63817d8f6bb28029"
+},
+"selavy-image.i.EMU_1742-55.SB54105.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22919088,
+"md5": "202f6f77e9fa7b12ae7ff85c63aba12c",
+"sha256": "a7b35ca57f11f24e9be3bb5888140fe6eb5c64e75ef9ddc32849dc234d03edf7"
+},
+"selavy-image.i.EMU_1743-51.SB63789.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22787193,
+"md5": "a6f068a90a2ae8dbf860f295a2d440bb",
+"sha256": "62dec73d1aa059a36426238db2e3ab89e9904fc807afcf4f0cc0ff5eb76cc98b"
+},
+"selavy-image.i.EMU_1744-46.SB82780.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23945815,
+"md5": "04e73986010a95062154d30b25c9eabb",
+"sha256": "2121ab0a85dcaf491cf26a2ec6c54d18c0d12d8a9a8bbc58e6df5c8c2e9125e6"
+},
+"selavy-image.i.EMU_1748-64.SB54926.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23230751,
+"md5": "c5b38c0201890c25429e2068524cb6bb",
+"sha256": "01d3f2dcbfd854989ecc608ff078d073b35be87bd88d9d217260623c9cb7b091"
+},
+"selavy-image.i.EMU_1749-60.SB74235.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21215942,
+"md5": "1215462861847befbe4c8daa70280d76",
+"sha256": "ba15f1a505730e76c7009a83a768cafd76c37f2128c99561701afb524ceb2a1a"
+},
+"selavy-image.i.EMU_1759-69.SB46955.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26616150,
+"md5": "2ede2b5cad9b53a9d0c3456070ae54d2",
+"sha256": "0bc997daf8c687c68357ceca78b5462ade0bc5cd146cbfd7e15ba95453e93859"
+},
+"selavy-image.i.EMU_1814-46.SB85617.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27359553,
+"md5": "9096f2ee30677dbfdab37776605946f5",
+"sha256": "d86561e806460423816806e1b1730ae2bea80c73ffe5d2ef2a8cb399f1a2ce0a"
+},
+"selavy-image.i.EMU_1816-51.SB85604.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28038568,
+"md5": "65adf08c4037fdc3f0297e962092d42f",
+"sha256": "29151e5b4e627996c64f7c05d658cbb7dd4823103b6adeed9afb056a1ff17f9c"
+},
+"selavy-image.i.EMU_1818-55.SB74239.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27013382,
+"md5": "d8e80ff2ea6f478a8c92a2a08ea2517a",
+"sha256": "1a26edde630b7664f4b244b471b095a2c555d297868bc0bef0578fc991d99596"
+},
+"selavy-image.i.EMU_1830-60.SB74275.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29424102,
+"md5": "c9c16590583543cc66304e205bf6468a",
+"sha256": "92ddcaf88fc0fd7d6d8e3a89735fa85d6c7cc6f9fdf02c5b82f6501f662e85b2"
+},
+"selavy-image.i.EMU_1833-73.SB69802.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18579254,
+"md5": "74ab9d4039987e9eda3994bda1889a38",
+"sha256": "d7bfbe2a97db5bd22ee7c26c6d56ca6e878a0720a142540ba68fad595217764e"
+},
+"selavy-image.i.EMU_1844-46.SB74410.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27835174,
+"md5": "3b9cfdf6ca060e94c4989e7fc09622f5",
+"sha256": "a49693138aeeda5932c0e5fcc1337da750d70fd50cddc21c09d08bdd3c0c4e67"
+},
+"selavy-image.i.EMU_1849-79.SB70454.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26652205,
+"md5": "fe9498ba3883016884176701a9499ff1",
+"sha256": "15ac7a1c9bc74377775a574701752f055a80cfcb0a6cbb1f2f7e176df275f1a0"
+},
+"selavy-image.i.EMU_1854-55.SB51574.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28256139,
+"md5": "0e48192b5b6ffd7b0709e12be74aede2",
+"sha256": "d80f2b58802aa2b835e534523a47057a490c613f05bebd497d6a103a7735c353"
+},
+"selavy-image.i.EMU_1855-69.SB54769.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27160758,
+"md5": "f758d9bf2eec7da8446c31523246193e",
+"sha256": "d5f84ade41e07c77edb4da23a9364ade70a3f59f03c1c3dda843815d44b39c51"
+},
+"selavy-image.i.EMU_1912-60.SB74285.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29264038,
+"md5": "f8e6cce9d0c9366ee38d08b338005761",
+"sha256": "6da458d5047a51e86ae5f56ec1cccb8725adcc7f6a3e0718449477137435f3bd"
+},
+"selavy-image.i.EMU_1914-46.SB51858.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25647959,
+"md5": "f82653cb835b5aaa942f835063f6762d",
+"sha256": "2333a0785f8c5b80f5d90fd7716a8df8e0b0eb939795b1bfee29900e790c6df3"
+},
+"selavy-image.i.EMU_1921-51.SB75010.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29250639,
+"md5": "ea6512315a88418542a84f0ba73278fb",
+"sha256": "7ef17040dfa08a04a5b2279ea572d75430e1b4edf8ae5a195f4c5a076bec9361"
+},
+"selavy-image.i.EMU_1921-64.SB71466.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22328980,
+"md5": "2e2260b188d8a2bd8a9d460891838d57",
+"sha256": "c0a31823e1de31c8514aa4bf0ff21e8b09b8da343eb4a6a85051ffe1d7ed2a84"
+},
+"selavy-image.i.EMU_1930-55.SB74517.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25831446,
+"md5": "755df2bcf49bd5c5fdd3b3d336e9c4eb",
+"sha256": "b298707ad8e9990b3fc2b7ce66be04483ee4e0b2cd96cd87aeab3c9da9668cd6"
+},
+"selavy-image.i.EMU_1933-84.SB71680.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22556967,
+"md5": "5673ece4309fe9ef6932fb0b9235c6d9",
+"sha256": "396d69891bb1be22bcb727b400b0901538fe635d7ef2cd48ca26f5d51e761a27"
+},
+"selavy-image.i.EMU_1934-72.SB71676.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27493402,
+"md5": "914f09ab3ce9ffdb8fed0b6b504e3d0e",
+"sha256": "512fde49dbf26ab69642545ef3bc1f2bcddaf6a1ad8396c704f10e78ad389e2c"
+},
+"selavy-image.i.EMU_1944-46.SB74361.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23150637,
+"md5": "f0714c0fdab776cbe5eb9b9715c8d0b2",
+"sha256": "a70fc8b5b63139852356d8318bd880bc12119a93228148a9e5e35b80149baa41"
+},
+"selavy-image.i.EMU_1950-69.SB54802.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26442150,
+"md5": "6c04ef22dd7f2d722d7859a9bdffb5ad",
+"sha256": "8414febdca3dacd505e4526f69f6c6922544bb3c46e82a3258dba42112f362d3"
+},
+"selavy-image.i.EMU_1953-60.SB52125.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26148646,
+"md5": "4307d11072683202c56a6067d2f029ab",
+"sha256": "4c0a0b9141f7ffd8bdb1b9859047e719183b228730e7ff257987ed201f050543"
+},
+"selavy-image.i.EMU_1954-51.SB85678.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29885750,
+"md5": "63fea3a3d9fc7d3c4c1c9beda12e9ae0",
+"sha256": "10a5525dd14dcd5d1cf0222eaeb0059d728a720745a7b7f76f11656ba6a0b608"
+},
+"selavy-image.i.EMU_2006-55.SB51818.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28302678,
+"md5": "604ce51f27cf39c5c3d960707e97f957",
+"sha256": "520ed57564795f878f2f43896d6868fe434eaa6a47b1a8aab311d73957773404"
+},
+"selavy-image.i.EMU_2007-64.SB82798.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22932726,
+"md5": "21ccbbadb6813343b7aa9712a2d26007",
+"sha256": "7bd12a1cd166ab562c24e2836afdb276f5162a5beadb7102ffcaf864af61122e"
+},
+"selavy-image.i.EMU_2012-77.SB70918.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26738064,
+"md5": "bfa31207f3cecee7e0cc446aa94d8498",
+"sha256": "9148418d36dd11ca5f6f73baf80f4a961ef5ee78c39bbabcdf34863f69fcf4f5"
+},
+"selavy-image.i.EMU_2026-18.SB52179.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 20980727,
+"md5": "36b8fdf0cf6b3e340ef961893d3dc646",
+"sha256": "a7c067aa8ebafcb36850dc4ef8871dc776bdb02ba9d64caa900335a3e6af7c4f"
+},
+"selavy-image.i.EMU_2034-60.SB72006.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24099304,
+"md5": "5fdfb9f6154428bc2eb8802faec11a51",
+"sha256": "c4c07d074cd0e7fade203f3c07dfa640533c423615d8736517435151332b8699"
+},
+"selavy-image.i.EMU_2042-55.SB72149.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28533990,
+"md5": "68e56a0454d52cae787383352deedeec",
+"sha256": "92d349a282b07b50a826e351278a133e733d1e55633c090291886617a87943ab"
+},
+"selavy-image.i.EMU_2044-46.SB74617.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26784998,
+"md5": "9afc49919645456d4ba1ab1a5fa1ec22",
+"sha256": "bbacdbd1657c1650acb9b7c481f839438527c1115169fb93242a91d1248bf1d9"
+},
+"selavy-image.i.EMU_2044-72.SB70284.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23257130,
+"md5": "03138e15e3062fb57c1af0f172c17580",
+"sha256": "ae3b2572c701530f35be9c778c0ac6487f2b369249d43a440d05d616ae359a3e"
+},
+"selavy-image.i.EMU_2046-69.SB54103.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28398326,
+"md5": "38b0b4481e03e2ee3a07dc11a830b3e6",
+"sha256": "9c46676d05b72513446b8df32a3d022393bc2614799f1948a024c34d9b5b3fc5"
+},
+"selavy-image.i.EMU_2054-64.SB52121.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27154902,
+"md5": "b96989a5ce71210ffc6f747dcbbb49a2",
+"sha256": "5d9094892e69573520169833a43910c8525d770b82e695ec7b64103352b492d6"
+},
+"selavy-image.i.EMU_2056-37.SB83672.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25316118,
+"md5": "e08fbc6bbb033f83792098104983a714",
+"sha256": "0ab2a8a0ebb6ce5adfd8044ffbbbe7bce37bff3dd870f6e3bc3d2cd97c286f58"
+},
+"selavy-image.i.EMU_2059-41.SB74595.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26654214,
+"md5": "9c095c12e27b229e8bf36b74b55ed9d6",
+"sha256": "748912cd11769446352c51576b09ca69c5d30fd032c36051c3af520a23f5a06b"
+},
+"selavy-image.i.EMU_2059-51.SB74824.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26060806,
+"md5": "010f8c2a642dc40b38611446fc6eea2e",
+"sha256": "0b582710cfc000981178081d74ffdd62426f136045bd5a30adab47c386804945"
+},
+"selavy-image.i.EMU_2108+00A.SB51434.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14961040,
+"md5": "b81975c2b0cbc9570556f159ce3a61c5",
+"sha256": "e7b9fd8f13dd1adf56d45d689ff8c7f3ded4f8932c95589b6f9aafb2bfdbd4f4"
+},
+"selavy-image.i.EMU_2108+00B.SB51448.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15661090,
+"md5": "b518cfff3b7b94363a14f11737c4dfaf",
+"sha256": "6c74b31bbcacb4fb1c6602d8b70b9e7935bf49bff5c27a778c40e3539cc4663a"
+},
+"selavy-image.i.EMU_2108+04A.SB51930.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15239895,
+"md5": "d6d85fd057216091672bd707ded42481",
+"sha256": "53ae116415c9f3eb81a623f15db1685cfb1c335ad5ff2d7118caa871c986fc5d"
+},
+"selavy-image.i.EMU_2108+04B.SB52096.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11349559,
+"md5": "ad95e8a505df698b443dfa164612547c",
+"sha256": "5761e6cb3b2792d93aa08a6ab121b0e44971bf6e829cc33c2b0e3994de4fcd00"
+},
+"selavy-image.i.EMU_2108-04A.SB50421.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15646465,
+"md5": "4714226f0b9362832414209da1fe676a",
+"sha256": "c4f7f05ceac21e4e019ee48cb79fb04609380e88a8f0a94ac70936df7a746195"
+},
+"selavy-image.i.EMU_2108-04B.SB50786.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17095315,
+"md5": "61a2c59357d4a4432d279f527fa7d1bb",
+"sha256": "433f917d1739ef407b4c6541421ba02be54c2f9a6941865a2a0f1ae129333c87"
+},
+"selavy-image.i.EMU_2108-09A.SB50047.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16983814,
+"md5": "1c478a20b7b57568befa91558975ef21",
+"sha256": "23b8a880c946549d68f1dc048d10d3f278c45e3044bce383bd6d163bf2087c8d"
+},
+"selavy-image.i.EMU_2108-09B.SB51430.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17277891,
+"md5": "0bc7673b4161f56d05c1385d8ba744bf",
+"sha256": "3dea8d73d2d8ec1f5eb41b8fff8e709aafd8b5f46a8c0a43a0f7ceb38e8c5a51"
+},
+"selavy-image.i.EMU_2114-46.SB74880.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30443046,
+"md5": "f9c6c2804a4a01fa2c60f2db70a03de6",
+"sha256": "0959d4573fb03c92f2d6b98a5a37c44670aedfb25b0b4cccf7e4e0515291687a"
+},
+"selavy-image.i.EMU_2115-60.SB54944.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25767043,
+"md5": "ba2bbb09eb6718f922a3392010ef890e",
+"sha256": "8b4c20250c184710507be86c97899341d04238e7dd5f7c671d749321bbd9d6f4"
+},
+"selavy-image.i.EMU_2118-55.SB51797.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28902918,
+"md5": "610b6ad00beece84b521825cee56a5aa",
+"sha256": "1b931993ab84f8913282e8c55681c6fde891c84da11d049d68a2003f2973ac1a"
+},
+"selavy-image.i.EMU_2129+00B.SB74967.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13722588,
+"md5": "5ce2752a8ea51db143c46c511302bbee",
+"sha256": "05a6615452bfdbc99da7a8d37c8aca6b13372d6d22fd9b904cce16f0a2aa7e94"
+},
+"selavy-image.i.EMU_2129+04B.SB74812.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 11872695,
+"md5": "37815bbd3a83c36c209a393bfb7249be",
+"sha256": "fafc98427d44939935de0e6756c6e7ddbbaa49b25d4e75122413a499db5ba583"
+},
+"selavy-image.i.EMU_2129-04A.SB74440.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17052327,
+"md5": "7081cee6c2db2ce0e07d18147e23e54d",
+"sha256": "379404ecbbcf66dbc6643fefcaab6bf3145aab91f205093e9df118b63d535ab0"
+},
+"selavy-image.i.EMU_2129-04B.SB75059.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16284215,
+"md5": "90af3bc7720e086e69eea6d067146621",
+"sha256": "80138fe876d68da3bdba5cdb2c3bcdb57e8159511d21322978aa31b15e739c23"
+},
+"selavy-image.i.EMU_2129-09B.SB74303.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16633623,
+"md5": "9258f617ea7f5dfbedfa06f0bed27862",
+"sha256": "b349c62e95ede02c9e0e96b575053cf48eb233886fa687d9a88c2aba1e23b6c8"
+},
+"selavy-image.i.EMU_2129-81.SB70398.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 22104270,
+"md5": "af9bb7d296603c730a46cf9d7544a891",
+"sha256": "0024c77dd7551bdb0d0f014bb2f2f39acd7f3bbab19afac5274bcc308887e5fc"
+},
+"selavy-image.i.EMU_2132-51.SB74876.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29326502,
+"md5": "7bb585a5ff3cbe3dd63a2559ec2c4f45",
+"sha256": "1ce20c1b7475d689aa15333b431946c0bb2d8799bb318e0bd19c188676db7d9b"
+},
+"selavy-image.i.EMU_2140-64.SB54923.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25114086,
+"md5": "b0768c649c8bec2e8419f6c60a4d5cbc",
+"sha256": "758339c4be4cabefbd43448af52bc1578109c6624f1a521b2707098ab723e06a"
+},
+"selavy-image.i.EMU_2141-69.SB59612.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 23635940,
+"md5": "89867d9a3c039f1038e3d15b8aaf25ce",
+"sha256": "2990a95a1f8c78865b63912a904ef38cb6ad4faa37d0975968d3c7464406785a"
+},
+"selavy-image.i.EMU_2141-75.SB70486.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25275126,
+"md5": "61184b3b88778286fe049b0c6a7d31e9",
+"sha256": "02c5db268723577655c5777eb0a40f4136f0f7e905d04a9684654e52611a27a4"
+},
+"selavy-image.i.EMU_2144-46.SB82822.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26538070,
+"md5": "b20ce37e2a184114543ee3eaf82f12e8",
+"sha256": "a488602854486f8a82c8acff24b2d68f833e7200878a12a085b6e8c0c6cd1abd"
+},
+"selavy-image.i.EMU_2146-70.SB70353.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 21360134,
+"md5": "9e3cd9d8288cb374c8b548b84f449016",
+"sha256": "50ac404c719d6d482726082013e138cdbceb6c0adaf87117a84ef274df6e1c02"
+},
+"selavy-image.i.EMU_2151+00B.SB85556.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14307790,
+"md5": "0a4f78199e1a8cd9b33e987f0767dcf5",
+"sha256": "bcadbdddb35496b74727b9e568085ec6158ce3d2d4001968b0200c42ee70680f"
+},
+"selavy-image.i.EMU_2151+04A.SB75073.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12523809,
+"md5": "6f95d1933c177c70faebd2442e041b73",
+"sha256": "991afd8c22605f5c60b5feb28afe8ebc5c760d2a0da554c8e586afcdcf8be4e4"
+},
+"selavy-image.i.EMU_2151+04B.SB75088.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13674715,
+"md5": "d2be73e8c8a78ee9fe16105e833fc51b",
+"sha256": "06a41f2140c0af04b12cf6c91e4f07999889da44ca23bfc81e215df7f89bcffd"
+},
+"selavy-image.i.EMU_2151-04A.SB51562.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16216872,
+"md5": "dc56526dd19e72328e9b9f059fb2ef7a",
+"sha256": "7d2d775d51b33e9d164dbfef3e88886261c62c95ab6fb81e3d07139b7cd2f6d7"
+},
+"selavy-image.i.EMU_2151-04B.SB51852.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 16880552,
+"md5": "c2634fa6ed200364cfa8bb97af68cfe4",
+"sha256": "f4e1fffb54f9b44982163b1a944c7db2efd37c682e2e864de22b65afaaf91ff8"
+},
+"selavy-image.i.EMU_2151-09A.SB85546.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18202055,
+"md5": "8c2a050bf89a765526389ee2cdf8ae62",
+"sha256": "044e6bffa304e64006f4ce3ee9c632c33ba3b7652b20697286e45277a0e6ff68"
+},
+"selavy-image.i.EMU_2151-09B.SB84429.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 18443127,
+"md5": "14aea6d8c7f61bf196be88363ff5c357",
+"sha256": "84b14eeec422983991b0f92158d6f57765da909a6764adb844ecdf771e53bcf8"
+},
+"selavy-image.i.EMU_2154-55.SB45811.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28193911,
+"md5": "afcd49fdc9e3f213fd93b3f40e9ca261",
+"sha256": "0a09ee20c0c762fc671a80c2e836446de869dba59ca0f09bd51003e1cc74b171"
+},
+"selavy-image.i.EMU_2156-60.SB45761.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 30665575,
+"md5": "2dda4d857d7d6b2788a0c7b755385d44",
+"sha256": "9373b4b80dcf2bba681424b5944a0bfd082ddb5cd233098ffb5a95893fd801f3"
+},
+"selavy-image.i.EMU_2205-51.SB59837.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28402989,
+"md5": "77548ad8174c118c98d707e2646d1e59",
+"sha256": "4f274d3e41737f5efb486ea8d72ae00e83a0c0e7cb4dbb93d5946a50d16e39c4"
+},
+"selavy-image.i.EMU_2212+00A.SB73780.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12980455,
+"md5": "0110a4c1b1f39622f2ba92211d6ec0fd",
+"sha256": "48264c969ac13a3cad81778327afbcc2f6ea352672907a5b295d61f2d1f5f0dc"
+},
+"selavy-image.i.EMU_2212+00B.SB86565.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 12003068,
+"md5": "322001bb507a49d547ac75e89141000e",
+"sha256": "3f7ff4a0797d10e2c14a7b8cdca887d9720cf2fd278d4db13cd4dd42c1d2ae27"
+},
+"selavy-image.i.EMU_2212-04A.SB53214.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14852977,
+"md5": "5d5b0b94df1de2eccb6fce5ae62a7a3e",
+"sha256": "fd294c990b662e7d45719e2fbb1b52fc14c9938144d583757aec093d43843c7b"
+},
+"selavy-image.i.EMU_2212-04B.SB61946.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14335167,
+"md5": "b8919c4cbe354fb4926c50ab7f35e4e9",
+"sha256": "6c6fe4a7623d317ab6c96687f106dc006bc35c269c2952281de7baf3b1507157"
+},
+"selavy-image.i.EMU_2212-09A.SB55325.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 17293523,
+"md5": "87773bc1804fd64729325d945311251c",
+"sha256": "ba8fc841cc7a83a047c6da1b528414c2e36ea0b743334195ea611ad2a2aa2e0a"
+},
+"selavy-image.i.EMU_2212-09B.SB52161.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 15721530,
+"md5": "a2ad5ef88b2b0ffac38ae3e75707decf",
+"sha256": "1829e4e1e82dbe155c3337d3a6ebd8719c818481f24a4a8ab6f85a14b1bf2ac3"
+},
+"selavy-image.i.EMU_2215-37.SB84156.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26979222,
+"md5": "ce5767575d9642d79d2599eaaf17ac11",
+"sha256": "1fc8c90d0941cd9bef21c7f34903bd0caf0bc8fd9f77b13795b32e2bb7f5eb35"
+},
+"selavy-image.i.EMU_2227-64.SB53513.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26720595,
+"md5": "a2ee72fc2912bf61e74d510a8c79b9e9",
+"sha256": "c3a4a5d6b2d843fc299d4409bb9173564ca769c2a11628e74854ba2139130ce2"
+},
+"selavy-image.i.EMU_2230-55.SB45781.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29012739,
+"md5": "02317fb183c8763c05209cc8d403a6e0",
+"sha256": "2ca2472f011e2bac747775d9683388c540d524970f369f594fbd21c87fa5709f"
+},
+"selavy-image.i.EMU_2234-04A.SB51958.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14070400,
+"md5": "1315588479561293537d7610d5e7ee2f",
+"sha256": "1326a74379af1b7c7d79a8deffa65be608e02d57f4b69029a6e6bd4c9b6742b0"
+},
+"selavy-image.i.EMU_2234-04B.SB51964.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13634375,
+"md5": "09eda420411688b988d77c36aff3ac3e",
+"sha256": "715dd7fa2c9471412b5b220f3dd8b6044d6f4966aa6ddb30c323888d12346a37"
+},
+"selavy-image.i.EMU_2236-69.SB53566.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 24827142,
+"md5": "3245c19a81c9901edd08bffd56a3c95f",
+"sha256": "1cc1b624338b69ec7dcb9dbf85f563856ee7da63353e52591890a47b5873a19e"
+},
+"selavy-image.i.EMU_2237-60.SB71462.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29026870,
+"md5": "704374864bc467f7d2bff6260e00d4a0",
+"sha256": "4febac1ee87c1a6fb7ca288505997ad7c0946701fe72f56728459cbf3e957c53"
+},
+"selavy-image.i.EMU_2238-51.SB59862.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27676101,
+"md5": "2a1416b359a6f77f2f5b256e43d61bb6",
+"sha256": "7f6623e19a694be49086c7eea27177f2b8d26911c1a34e79fb7cc169dd3aa7fb"
+},
+"selavy-image.i.EMU_2244-46.SB72599.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27875889,
+"md5": "6cc5a326be956138ff569df49d932156",
+"sha256": "3c4beedb87e0251eccf2258f6bce4c378daf21f0e544b06a366220b9b1981a1f"
+},
+"selavy-image.i.EMU_2246-72.SB71674.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 29555863,
+"md5": "8dc5077357ca63338d08bb282af089f7",
+"sha256": "12f210821b076b21fc2b99b58f82fbeb04b0443e9a6fa0fe52c7b3f84ad42046"
+},
+"selavy-image.i.EMU_2306-55.SB83566.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26985589,
+"md5": "11e5d369c87b3a84ae20bc277bf0ab89",
+"sha256": "3b65eef1941dc3842df43d14cd89a2dc8ee00d4f7e4a1f0225a52e2c2dd2acdf"
+},
+"selavy-image.i.EMU_2310-51.SB72950.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25280497,
+"md5": "b00bcae2104e32d700b82a17b137233e",
+"sha256": "8f388f1a76e0fcddefef36afa338bd1e4ad6d93ce301492d67ada68783ce5191"
+},
+"selavy-image.i.EMU_2313-64.SB83645.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26761627,
+"md5": "1e0089a4fc690b5c1fe4d639d253bfcf",
+"sha256": "9a5aff78cdc0aa18b49dd8bfb3990bba7411c7cc4c37f53cd618a9867b0b9bec"
+},
+"selavy-image.i.EMU_2314-46.SB83865.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 27134406,
+"md5": "402c546612ba24b725171354bebc2056",
+"sha256": "9e87593a006367413edaeddf389a335f3317df2f8572a2c6221f8ba814cf6fd9"
+},
+"selavy-image.i.EMU_2318-60.SB72610.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28350502,
+"md5": "56db06427979f3b5d27cd6eb5d741f68",
+"sha256": "61ab137d207eb8cefcf85cea9870a68ea43bcd74dec0f9f32d6b5932f103b5df"
+},
+"selavy-image.i.EMU_2322-32.SB62507.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 26991224,
+"md5": "88c81551a84e1a0879f95e4bd880a7f8",
+"sha256": "7e2ffb0388bb50ae39ac1c3d558e7680723ea026849f514ed6f5cb27fbf66fb4"
+},
+"selavy-image.i.EMU_2332-69.SB53557.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 25270246,
+"md5": "a89f9bc8629eb1204263c9ff4eadfac0",
+"sha256": "62fd0e3bc8b20204ff19f682c602e833ba8c1adebbbfa8870005320035ae7c9c"
+},
+"selavy-image.i.EMU_2342-55.SB46976.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28509590,
+"md5": "a26df14f51c4f6326ee502a8cf273697",
+"sha256": "be7bcd1c46d0e4034a2f43bfc66be841bbb480699e212bcb67ccc24db0c5bd20"
+},
+"selavy-image.i.EMU_2343-51.SB83821.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 28602310,
+"md5": "714003ffc46715c6d0daef1489e37a38",
+"sha256": "8798e51a420fab69548f5ff36d8ff7d9079eeeb110e863a529da381fe0d919b7"
+},
+"selavy-image.i.EMU_2359-04A.SB54097.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 14545959,
+"md5": "c49324b85351625538c2fce091252538",
+"sha256": "07b16a2e34c3b312bb571ba77cd44f5cec4a32222501c869b5d61d7ee558f961"
+},
+"selavy-image.i.EMU_2359-04B.SB62516.cont.taylor.0.restored.conv.polarisation.xml": {
+"bytes": 13350351,
+"md5": "fd9e56aff62c80b8b03ac4fc305fc2e8",
+"sha256": "741f8fc375ef23aa475bc427002cf4687d95a00156e0de496cf1bde6596c0ac5"
+}
+}

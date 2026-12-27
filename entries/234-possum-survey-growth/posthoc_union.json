@@ -1,0 +1,21 @@
+{
+ "union sight lines near": {
+  "n_union": 10449,
+  "within_15_arcsec": 0,
+  "within_30_arcsec": 8,
+  "within_60_arcsec": 10,
+  "same_z_within_60": 6
+ },
+ "without any within 60 arcsec": {
+  "n": 5826,
+  "excess": 94.57746637842934,
+  "null_sd": 17.173357030032516,
+  "t": 5.507220644923042
+ },
+ "with the union": {
+  "mean": 80.78826495447584,
+  "sd": 13.394389382924473,
+  "t": 6.0315004025093435,
+  "difference_sigma": 1.1493445971855352
+ }
+}

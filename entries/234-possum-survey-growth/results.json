@@ -1,0 +1,172 @@
+{
+ "config": {
+  "snr_min": 8.0,
+  "pfrac_min": 0.01,
+  "pfrac_max": 0.3,
+  "rm_abs_max": 500.0,
+  "bcut": 20.0,
+  "dedupe_arcsec": 5.0,
+  "spice_arcsec": 15.0,
+  "match_arcsec": 10.0,
+  "fg_deg": 1.0,
+  "fg_min": 10,
+  "nbins": 8,
+  "nshuf": 1000,
+  "seed": 20261234,
+  "G": 62.8,
+  "G_err": 20.6,
+  "min_n": 1000,
+  "dec_edges": [
+   -60.0,
+   -30.0,
+   0.0
+  ],
+  "b_edges": [
+   35.0,
+   50.0
+  ],
+  "err_q": 5,
+  "t_rep": 2.0,
+  "z_excl": 1.645
+ },
+ "columns": {
+  "ra": "ra_deg_cont",
+  "dec": "dec_deg_cont",
+  "rm": "fd_peak_fit",
+  "rm_err": "fd_peak_fit_err",
+  "snr": "pol_peak_fit_snr",
+  "pfrac": "pol_frac",
+  "I": "flux_I_median",
+  "det": "flag_is_detection"
+ },
+ "files": {
+  "listed": 540,
+  "on_disk": 540,
+  "missing": [],
+  "n_missing": 0
+ },
+ "primary": {
+  "n": 5836,
+  "s_V": 98.68920156205418,
+  "null_mean": 4.7257407054601135,
+  "null_sd": 17.629951729184427,
+  "excess": 93.96346085659407,
+  "t": 5.329762797991556,
+  "share": 1.4962334531304788,
+  "upper95": 122.96473145110245,
+  "exclusion_z": -1.1493445971855352,
+  "decision": "replicated: the scatter grows with redshift on new sight lines"
+ },
+ "flux_split": {
+  "n_faint": 2923,
+  "D": -225.14809197135753,
+  "null_mean": -0.3099162150873008,
+  "null_sd": 40.335876386313295,
+  "t": -5.574148770263536,
+  "reading": "bright-carried"
+ },
+ "reported": {
+  "good_quality_only": {
+   "n": 381,
+   "s_V": 178.5505472343982,
+   "null_mean": 37.43754059709352,
+   "null_sd": 80.40488376101891,
+   "excess": 141.1130066373047,
+   "t": 1.7550302921489662,
+   "share": 2.2470223986831956,
+   "upper95": 273.3790404241808,
+   "exclusion_z": -0.9435092916836835,
+   "decision": "not tested: fewer than 1000 sight lines"
+  },
+  "only_milliquas_Q": {
+   "n": 1143,
+   "s_V": 147.391297068802,
+   "null_mean": 3.310646274779888,
+   "null_sd": 42.60683147350197,
+   "excess": 144.08065079402212,
+   "t": 3.3816326117474547,
+   "share": 2.2942778788857026,
+   "upper95": 214.16888856793287,
+   "exclusion_z": -1.7174814093051185,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  "only_desi_dr1_qso": {
+   "n": 1792,
+   "s_V": 135.93578304284736,
+   "null_mean": 22.4319705736461,
+   "null_sd": 31.873266297205497,
+   "excess": 113.50381246920126,
+   "t": 3.561097611108428,
+   "share": 1.8073855488726316,
+   "upper95": 165.9353355281043,
+   "exclusion_z": -1.3360398017920776,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  "only_quaia_G205": {
+   "n": 2901,
+   "s_V": 72.75982286269789,
+   "null_mean": 5.7890236659025085,
+   "null_sd": 25.248278766862462,
+   "excess": 66.97079919679538,
+   "t": 2.6524896930674084,
+   "share": 1.066413999948971,
+   "upper95": 108.50421776828414,
+   "exclusion_z": -0.1279943043483447,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  "foreground_3deg_all_files": {
+   "n": 5862,
+   "s_V": 118.61298787755945,
+   "null_mean": -2.2750483693002397,
+   "null_sd": 27.502475619512147,
+   "excess": 120.88803624685968,
+   "t": 4.395532893813145,
+   "share": 1.9249687300455365,
+   "upper95": 166.12960864095717,
+   "exclusion_z": -1.6904737169998876,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  "abs_b_ge_30": {
+   "n": 4856,
+   "s_V": 108.46591501362434,
+   "null_mean": 11.078548797494875,
+   "null_sd": 16.66679908074683,
+   "excess": 97.38736621612946,
+   "t": 5.843195549685932,
+   "share": 1.550754239110342,
+   "upper95": 124.804250703958,
+   "exclusion_z": -1.3052838272835017,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  },
+  "catalogue_check": {
+   "n": 3136,
+   "median_D": -1.8407500293387864,
+   "error_scale": 1.8328537069369006,
+   "growth_of_D": {
+    "n": 3136,
+    "s_V": 1.730839318040321,
+    "null_mean": 2.119032762932471,
+    "null_sd": 3.8272084004907767,
+    "excess": -0.3881934448921498,
+    "t": -0.10142992078570123,
+    "share": -0.0061814242817221305,
+    "upper95": 5.907564373915178,
+    "exclusion_z": 3.015782086412941,
+    "decision": "a growth of the union's size is excluded on new sight lines"
+   }
+  },
+  "errors_scaled_by_check": {
+   "n": 5836,
+   "s_V": 92.66962909986438,
+   "null_mean": -0.4235548549419281,
+   "null_sd": 17.08481981557036,
+   "excess": 93.0931839548063,
+   "t": 5.448882982656056,
+   "share": 1.4823755406816292,
+   "upper95": 121.19771255141956,
+   "exclusion_z": -1.131911000890225,
+   "decision": "replicated: the scatter grows with redshift on new sight lines"
+  }
+ },
+ "seconds": 113
+}

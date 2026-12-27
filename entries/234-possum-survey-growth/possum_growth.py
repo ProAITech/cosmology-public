@@ -16,8 +16,12 @@ Entry 171's cache (entries/171-spice-faraday-redshift/README.md).
 Modes (run from the repository root with .venv/bin/python -I):
   synthetic   power of the rule on skies built from the union's own residuals, and the whole chain on mock catalogues (no POSSUM file read)
   header      prints the column names, units and descriptions of one downloaded catalogue (structure only; no values)
+  prepare     reads the rule's eight columns of every listed file (10 processes) into work/: positions, errors, fluxes and flags in
+              columns.npz, the rotation measures apart in rm.npz; prints counts of files and rows only
+  check_reader  compares the fast reader with astropy's on 20 files; prints counts only
   sample      positions, errors, fluxes, flags and redshift matches; writes sample.json (no rotation measure read)
-  run         the frozen test; writes results.json
+  run         the frozen test with amendment 1; writes results.json
+  limits      the primary test as first frozen and with an upper limit of 0.7; writes results_limits.json
 """
 import csv, glob, json, os, re, sys, time
 import numpy as np
@@ -30,12 +34,14 @@ import depol_growth as DG         # noqa: E402  (vslope: Entry 188's variance sl
 
 DATA = os.path.join(ROOT, 'data', 'possum-casda-as203')
 LISTING = os.path.join(HERE, 'casda_as203.csv')
+WORK = os.path.join(HERE, 'work')
 SPICE_CACHE = os.path.join(ROOT, 'entries', '171-spice-faraday-redshift', 'work', 'spice_rm.npz')
 UNION = os.path.join(ROOT, 'entries', '174-quaia-replication', 'work', 'union.npz')
 # Selavy polarisation-catalogue columns expected for each quantity (ASKAPsoft); confirmed or replaced at the header read, before any value.
 COLS = dict(ra='ra_deg_cont', dec='dec_deg_cont', rm='fd_peak_fit', rm_err='fd_peak_fit_err', snr='pol_peak_fit_snr',
             pfrac='pol_frac', I='flux_I_median', det='flag_is_detection')
-CFG = dict(snr_min=8.0, pfrac_min=0.01, rm_abs_max=500.0, bcut=20.0, dedupe_arcsec=5.0, spice_arcsec=15.0, match_arcsec=10.0,
+CFG = dict(snr_min=8.0, pfrac_min=0.01, pfrac_max=0.3,  # pfrac_max: amendment 1, 26 December 2026, before any rotation measure was read
+           rm_abs_max=500.0, bcut=20.0, dedupe_arcsec=5.0, spice_arcsec=15.0, match_arcsec=10.0,
            fg_deg=1.0, fg_min=10, nbins=8, nshuf=1000, seed=20261234, G=62.8, G_err=20.6, min_n=1000,
            dec_edges=[-60.0, -30.0, 0.0], b_edges=[35.0, 50.0], err_q=5, t_rep=2.0, z_excl=1.645)
 CATS = ('milliquas_Q', 'desi_dr1_qso', 'quaia_G205')
@@ -109,12 +115,70 @@ def tile_centre(fname):
     return (int(m.group(1)) + int(m.group(2)) / 60) * 15, int(m.group(4)) * (1 if m.group(3) == '+' else -1)
 
 
-def read_votable(path, cols, values=True):
+def read_votable(path, cols):
+    """the named columns of one file.  CASDA's tables carry IDs (col_<name>) beside the names; the names are used (26 December 2026)"""
     from astropy.io.votable import parse_single_table
-    t = parse_single_table(path).to_table()
-    if not values:
-        return t
-    return {k: np.asarray(t[c]) for k, c in cols.items()}
+    ids = votable_ids(path); t = parse_single_table(path, columns=[ids[c] for c in cols.values()]).to_table(use_names_over_ids=True)
+    return {k: np.ma.filled(np.ma.asarray(t[c]).astype(float), np.nan) for k, c in cols.items()}
+
+
+def votable_ids(path):
+    """{column name: column ID} from the header, before the first data row"""
+    head = b''
+    with open(path, 'rb') as f:
+        while b'<TABLEDATA' not in head and b'<DATA' not in head:
+            b = f.read(65536)
+            if not b:
+                break
+            head += b
+    out = {}
+    for m in re.findall(r'<FIELD\b[^>]*>', head.decode('utf-8', 'replace')):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m)); out[a['name']] = a.get('ID', a['name'])
+    return out
+
+
+def read_fast(path, cols):
+    """read_votable's numbers straight from the table's text, about twenty times sooner; stops if the cells do not fill whole rows.
+    check_reader compares it with read_votable"""
+    names = list(votable_ids(path)); b = open(path, 'rb').read()
+    b = b[b.index(b'<TABLEDATA>') + 11:b.index(b'</TABLEDATA>')]
+    cells = re.findall(rb'<TD>([^<]*)</TD>', b); n, rest = divmod(len(cells), len(names))
+    if rest or n != b.count(b'<TR>') or b.count(b'<TD') != len(cells):
+        raise ValueError('cells do not fill whole rows in ' + os.path.basename(path))
+    return {k: np.array([x.strip() or b'nan' for x in cells[names.index(c)::len(names)]]).astype(float) for k, c in cols.items()}
+
+
+def _read_listed(job):
+    k, p = job
+    return k, read_fast(p, COLS)
+
+
+def _same(p):
+    a, b = read_votable(p, COLS), read_fast(p, COLS)
+    return os.path.basename(p), len(a['ra']), all(np.array_equal(a[k], b[k], equal_nan=True) for k in COLS)
+
+
+def check_reader():
+    """every 27th listed file (20 of 540) read both ways"""
+    from multiprocessing import Pool
+    with Pool(10) as pool:
+        out = pool.map(_same, [os.path.join(DATA, r['filename']) for r in listing()[::27]], chunksize=1)
+    print('files compared %d, rows %d, identical %d' % (len(out), sum(o[1] for o in out), sum(o[2] for o in out)))
+
+
+def prepare():
+    from multiprocessing import Pool
+    L = listing(); jobs = [(k, os.path.join(DATA, r['filename'])) for k, r in enumerate(L) if os.path.exists(os.path.join(DATA, r['filename']))]
+    os.makedirs(WORK, exist_ok=True); t0 = time.time(); got = {}
+    with Pool(10) as pool:
+        for k, c in pool.imap_unordered(_read_listed, jobs):
+            got[k] = c
+            if len(got) % 100 == 0:
+                print('%d files, %.0f s' % (len(got), time.time() - t0), flush=True)
+    ks = sorted(got); num = np.concatenate([np.full(len(got[k]['ra']), k) for k in ks])
+    np.savez(os.path.join(WORK, 'columns.npz'), fileno=num, **{c: np.concatenate([got[k][c] for k in ks]) for c in COLS if c != 'rm'})
+    np.savez(os.path.join(WORK, 'rm.npz'), rm=np.concatenate([got[k]['rm'] for k in ks]))
+    print('files %d of %d, rows %d, %.0f s' % (len(ks), len(L), len(num), time.time() - t0))
 
 
 def header():
@@ -129,33 +193,36 @@ def header():
     print('expected columns missing:', missing or 'none')
 
 
-def load_components(read_rm):
+def load_components(read_rm, pmax=None):
     """All listed EMU catalogues present on disk; components passing the selection; duplicates across files resolved by keeping the
-    component nearest its own tile centre.  With read_rm False the RM column is not touched (its error is)."""
-    L = listing(); have = {os.path.basename(p): p for p in glob.glob(os.path.join(DATA, '*.polarisation.xml'))}
-    parts, missing = [], []
-    cols = dict(COLS) if read_rm else {k: v for k, v in COLS.items() if k != 'rm'}
+    component nearest its own tile centre.  With read_rm False the RM column is not touched (its error is).  pmax: upper limit of the
+    fractional polarisation (amendment 1; np.inf gives the rule as first frozen)."""
+    pmax = CFG['pfrac_max'] if pmax is None else pmax
+    L = listing(); parts, missing = [], []
+    W = dict(np.load(os.path.join(WORK, 'columns.npz')))
+    if read_rm:
+        W['rm'] = np.load(os.path.join(WORK, 'rm.npz'))['rm']
+    num = W.pop('fileno'); lo = np.searchsorted(num, np.arange(len(L)), side='left'); hi = np.searchsorted(num, np.arange(len(L)), side='right')
     for k, r in enumerate(L):
-        p = have.get(r['filename'])
-        if p is None:
+        if hi[k] == lo[k]:
             missing.append(r['filename']); continue
-        c = read_votable(p, cols)
+        c = {name: v[lo[k]:hi[k]] for name, v in W.items()}
         ra0, de0 = tile_centre(r['filename'])
         c['file'] = np.full(len(c['ra']), k); c['good'] = np.full(len(c['ra']), r['quality_level'] == 'GOOD')
         c['r_tile'] = np.degrees(np.arccos(np.clip(q.unit(c['ra'], c['dec']) @ q.unit([ra0], [de0])[0], -1, 1)))
         parts.append(c)
     C = {k: np.concatenate([p[k] for p in parts]) for k in parts[0]}
     C['l'], C['b'] = q.galactic(C['ra'], C['dec'])
-    ok = (C['det'].astype(float) > 0) & (C['snr'] >= CFG['snr_min']) & (C['pfrac'] >= CFG['pfrac_min']) & np.isfinite(C['rm_err']) & (C['rm_err'] > 0)
+    ok = (C['det'] > 0) & (C['snr'] >= CFG['snr_min']) & (C['pfrac'] >= CFG['pfrac_min']) & (C['pfrac'] <= pmax) & np.isfinite(C['rm_err']) & (C['rm_err'] > 0)
     if read_rm:
         ok &= np.isfinite(C['rm']) & (np.abs(C['rm']) < CFG['rm_abs_max'])
     C = {k: v[ok] for k, v in C.items()}
     o = np.argsort(C['r_tile']); u = q.unit(C['ra'][o], C['dec'][o]); keep = np.ones(len(o), bool)
-    tree = cKDTree(u)
+    tree = cKDTree(u); fo = C['file'][o]
     for i, js in enumerate(tree.query_ball_point(u, q.chord(CFG['dedupe_arcsec'] / 3600))):
         if keep[i]:
             for j in js:
-                if j > i and C['file'][o][j] != C['file'][o][i]:
+                if j > i and fo[j] != fo[i]:
                     keep[j] = False
     C = {k: v[o][keep] for k, v in C.items()}
     return C, dict(listed=len(L), on_disk=len(L) - len(missing), missing=missing[:20], n_missing=len(missing))
@@ -182,20 +249,23 @@ def redshifts(C):
     return z, cat
 
 
-def foreground(C, radius_deg, same_file=True):
-    """median RM of the other selected components within radius (same catalogue file if same_file), at least fg_min of them"""
-    u = q.unit(C['ra'], C['dec']); tree = cKDTree(u); fg = np.full(len(u), np.nan)
-    for i, js in enumerate(tree.query_ball_point(u, q.chord(radius_deg))):
-        js = [j for j in js if j != i and (not same_file or C['file'][j] == C['file'][i])]
-        if len(js) >= CFG['fg_min']:
-            fg[i] = np.median(C['rm'][js])
+def foreground(C, radius_deg, same_file=True, want=None):
+    """median RM of the other selected components within radius (same catalogue file if same_file), at least fg_min of them; computed
+    only for the components in want (all by default)"""
+    u = q.unit(C['ra'], C['dec']); tree = cKDTree(u); fg = np.full(len(u), np.nan); f, rm = C['file'], C['rm']
+    ii = np.arange(len(u)) if want is None else np.nonzero(want)[0]
+    for a in range(0, len(ii), 2000):
+        for i, js in zip(ii[a:a + 2000], tree.query_ball_point(u[ii[a:a + 2000]], q.chord(radius_deg))):
+            js = np.asarray(js); js = js[(js != i) & ((f[js] == f[i]) if same_file else True)]
+            if len(js) >= CFG['fg_min']:
+                fg[i] = np.median(rm[js])
     return fg
 
 
 def build(C, z, cat, new, radius_deg=None, same_file=True):
     radius_deg = radius_deg or CFG['fg_deg']
-    fg = foreground(C, radius_deg, same_file)
-    m = new & np.isfinite(z) & np.isfinite(fg) & (np.abs(C['b']) >= CFG['bcut'])
+    m = new & np.isfinite(z) & (np.abs(C['b']) >= CFG['bcut'])
+    fg = foreground(C, radius_deg, same_file, m); m &= np.isfinite(fg)
     S = dict(z=z[m], d=(C['rm'] - fg)[m], e=C['rm_err'][m], dec=C['dec'][m], b=C['b'][m], cat=cat[m], I=C['I'][m], good=C['good'][m],
              idx=np.nonzero(m)[0])
     S['cells'] = cells_of(S['e'], S['dec'], S['b'], S['cat'])
@@ -253,6 +323,17 @@ def run():
     res['reported'] = rep; res['seconds'] = round(time.time() - t0)
     json.dump(res, open(os.path.join(HERE, 'results.json'), 'w'), indent=1, default=float)
     print(json.dumps(dict(primary=res['primary'], flux_split=res['flux_split']), indent=1))
+
+
+def limits():
+    """amendment 1, reported beside the run: the primary test with no upper limit on the fractional polarisation (the rule as first
+    frozen) and with 0.7, the most synchrotron emission can reach"""
+    out = {}
+    for name, pmax in (('as_first_frozen_no_upper_limit', np.inf), ('upper_limit_0p7', 0.7)):
+        rng = np.random.default_rng(CFG['seed']); C, _ = load_components(True, pmax); near, _, _ = on_spice(C); z, cat = redshifts(C)
+        S = build(C, z, cat, ~near); out[name] = growth_test(S['z'], S['d'], S['e'], S['cells'], rng)
+    json.dump(out, open(os.path.join(HERE, 'results_limits.json'), 'w'), indent=1)
+    print(json.dumps(out, indent=1))
 
 
 def synthetic():
@@ -316,4 +397,4 @@ def synthetic():
 
 
 if __name__ == '__main__':
-    {'synthetic': synthetic, 'header': header, 'sample': sample, 'run': run}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()
+    {'synthetic': synthetic, 'header': header, 'prepare': prepare, 'check_reader': check_reader, 'sample': sample, 'run': run, 'limits': limits}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: print(__doc__))()

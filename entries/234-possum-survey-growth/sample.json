@@ -1,0 +1,31 @@
+{
+ "files": {
+  "listed": 540,
+  "on_disk": 540,
+  "missing": [],
+  "n_missing": 0
+ },
+ "components_selected": 372318,
+ "new": 309862,
+ "new_with_z": 6541,
+ "new_with_z_b20": 5862,
+ "by_catalogue": {
+  "milliquas_Q": 1150,
+  "desi_dr1_qso": 1805,
+  "quaia_G205": 2907
+ },
+ "on_spice_with_z": 3668,
+ "z_quantiles": [
+  0.6398879793851073,
+  0.9682975715190172,
+  1.483030478000641,
+  2.024047029488281,
+  2.5589405298233032
+ ],
+ "err_quantiles": [
+  0.7579600000000001,
+  1.9078499999999998,
+  3.78065
+ ],
+ "note": "no rotation measure read; the foreground count is not known until run"
+}
