@@ -20,7 +20,7 @@ This repository holds the analysis scripts, the derived results and the small da
 | 164 | Does the RM scatter of NVSS quasars grow with redshift? | flat | `entries/164-faraday-redshift/` |  |
 | 165 | Do 43 voids at z = 0.03–0.06 that nobody had looked at warm the CMB (the test frozen in Entry 148)? | no hot-void effect | `entries/165-smica-voids/` |  |
 | 166 | Do the RM steps across Orion A and Perseus follow the clouds? | not decided | `entries/166-spice-clouds/` |  |
-| 167 | Is there an Mg II excess at the Giant Arc in DESI DR1? | no excess | `entries/167-desi-arc/` | Giant Arc test |
+| 167 | Is there an Mg II excess at the Giant Arc in DESI DR1? | no excess | `entries/167-desi-arc/` | Gigaparsec structures (Giant Arc) |
 | 168 | Are gravitational waves stretched, with the LVK injection selection? | stretch confirmed | `entries/168-gw-injections/` |  |
 | 169 | Is the Big Ring in DESI DR1 absorbers? | not tested | `entries/169-desi-ring/` |  |
 | 170 | Can nucleons from evaporating black holes cut lithium (Eur. Phys. J. C 85, 1362; arXiv:2606.03316)? | no (theory check) | `code/neutron_li.py` | Lithium comment |
@@ -89,17 +89,17 @@ This repository holds the analysis scripts, the derived results and the small da
 | 237 | Do the walls of cosmic voids hold magnetized plasma strong enough to matter (Alfvén's cells)? | not seen | `entries/237-void-walls/` |  |
 | 238 | Can the projected density of the nearby cosmic web test Entry 237's void-interior lean? | not with projected density | `entries/238-web-density/` |  |
 | 239 | Can one primordial field of 5–10 pG ease the Hubble tension, make the cluster fields without a dynamo, fill the voids and make the Faraday growth? | no | `code/pmf_three_ways.py` |  |
-| 240 | Are the large quasar groups of SDSS DR7 (Clowes et al.; the Huge-LQG) real structures? Independent DESI DR1 quasars counted in each group's volume. | as the standard model expects: +4% where SDSS shows +180%; the Huge-LQG shows nothing | `entries/240-quasar-groups/` |  |
-| 241 | Do DESI DR1's Mg II absorbers corroborate the Huge-LQG? | not seen at the contrast of its main and branch sets; the conservative contrast is not excluded | `entries/241-lqg-absorbers/` |  |
-| 242 | Is the Hercules–Corona Borealis Great Wall (gamma-ray bursts crowding at z = 1.6–2.1) a matter overdensity? | excluded as a matter overdensity | `entries/242-hcb-quasars/` |  |
+| 240 | Are the large quasar groups of SDSS DR7 (Clowes et al.; the Huge-LQG) real structures? Independent DESI DR1 quasars counted in each group's volume. | as the standard model expects: +4% where SDSS shows +180%; the Huge-LQG shows nothing | `entries/240-quasar-groups/` | Gigaparsec structures (Giant Arc) |
+| 241 | Do DESI DR1's Mg II absorbers corroborate the Huge-LQG? | not seen at the contrast of its main and branch sets; the conservative contrast is not excluded | `entries/241-lqg-absorbers/` | Gigaparsec structures (Giant Arc) |
+| 242 | Is the Hercules–Corona Borealis Great Wall (gamma-ray bursts crowding at z = 1.6–2.1) a matter overdensity? | excluded as a matter overdensity | `entries/242-hcb-quasars/` | Gigaparsec structures (Giant Arc) |
 | 243 | Does Gaia DR4 move the Milky Way Cepheid anchor of the Hubble constant (Riess et al. 2021)? | the tension stays: H0 = 72.1 from this anchor, 1.4% below EDR3 | `entries/243-cepheid-dr4/` |  |
 | 244 | Does the Faraday growth with redshift appear behind radio galaxies, on SPICE-RACS sight lines the quasar sample never used? | replicated by the rule at exactly t = 2.00, but fragile: carried by one bin of photometric redshifts | `entries/244-photoz-growth/` | Faraday rotation and redshift |
 | 246 | Does Gaia DR4 move the open-cluster Cepheid anchor of the Hubble constant (Riess et al. 2022)? | the tension stays: H0 = 72.5 from this anchor, 0.6% below EDR3 | `entries/246-cluster-cepheids-dr4/` |  |
 | 247 | Does MOND predict the flattened lensing haloes Euclid DR1 measures around early-type galaxies? | not decisive | `code/mond_halo_flattening.py` |  |
-| 248 | Is the cluster Faraday rotation of Entries 176–180 seen on radio galaxies that lie behind the cluster? | unresolved by the rule on radio galaxies alone (t = +2.10); with Entry 180's quasars t = +5.03 | `entries/248-cluster-hosts-behind/` |  |
-| 249 | Do POSSUM pilot sources that lie behind their cluster show the cluster Faraday excess? | unresolved by the rule (t = +2.90) | `entries/249-possum-hosts-behind/` |  |
-| 250 | Do galaxy clusters depolarize background radio sources at 144 MHz, and how far out? | depolarized inside R500; unresolved at 1–2 R500 | `entries/250-lofar-depolarization/` |  |
-| 251 | Do clusters depolarize, at 144 MHz, the LoTSS sources that have no redshift (a replication of Entry 250)? | replicated inside R500; unresolved at 1–2 R500 | `entries/251-lofar-noz/` |  |
+| 248 | Is the cluster Faraday rotation of Entries 176–180 seen on radio galaxies that lie behind the cluster? | unresolved by the rule on radio galaxies alone (t = +2.10); with Entry 180's quasars t = +5.03 | `entries/248-cluster-hosts-behind/` | Cluster magnetic fields |
+| 249 | Do POSSUM pilot sources that lie behind their cluster show the cluster Faraday excess? | unresolved by the rule (t = +2.90) | `entries/249-possum-hosts-behind/` | Cluster magnetic fields |
+| 250 | Do galaxy clusters depolarize background radio sources at 144 MHz, and how far out? | depolarized inside R500; unresolved at 1–2 R500 | `entries/250-lofar-depolarization/` | Cluster magnetic fields |
+| 251 | Do clusters depolarize, at 144 MHz, the LoTSS sources that have no redshift (a replication of Entry 250)? | replicated inside R500; unresolved at 1–2 R500 | `entries/251-lofar-noz/` | Cluster magnetic fields |
 
 Entry 170 also uses `code/neutron_li_primat.py`, `code/neutron_li_shapes.py`, `code/neutron_li_prymordial.py` and `code/neutron_li_protons.py`. Entry 184 is `code/neutron_clock_prymordial.py`. Entries 185, 203, 216, 229 and 245 are summary tables and have no code. Smaller checks from December 2026 are in `code/`: `cluster_field_motions_2026.py` (a follow-up of Entry 219), `tau_2026_check.py` (Entry 95), `void_halo_mkn501.py` (Entry 239) and `mond_halo_flattening_*` (Entry 247). Entry 189 is `code/vesc_dr4.js` with its rehearsal on Gaia DR3 and synthetic data, `code/vesc_dr4_rehearsal.json`; its run on DR4 is `code/vesc_dr4_result.json` (Entry 151’s DR3 query is `code/gaia_vesc.js`).
 
