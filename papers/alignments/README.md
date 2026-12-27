@@ -1,6 +1,6 @@
 # The large-scale alignment of quasar optical polarizations: Galactic where the dust points along it, not repeated where it does not. Two pre-registered tests
 
-Tony Tong, Pro AI Technology. Working paper, version 1\
+Tony Tong, Pro AI Technology\
 First drafted 21 November 2026, updated 25 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).

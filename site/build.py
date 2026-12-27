@@ -191,7 +191,7 @@ def masthead(root, method, questions):
 def footer(root):
     return f"""<footer class="foot"><div>
 <p><strong>A Pro AI Technology project.</strong> Papers by Tony Tong, who chooses the questions and answers for the results. The work is done with an AI system, Claude, which searches the literature, writes and runs the analysis and drafts the text.</p>
-<p>Found a mistake? Please <a href="{REPO}/issues">open an issue</a>. Follow new papers and versions through the <a href="{root}feed.xml">feed</a>.</p>
+<p>Found a mistake? Please <a href="{REPO}/issues">open an issue</a>. Follow new papers and changes through the <a href="{root}feed.xml">feed</a>.</p>
 <p class="small">Sky data: a random sample of <a href="https://doi.org/10.25919/pbv3-we20">SPICE-RACS DR2</a>, CSIRO, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Type: STIX Two and Hanken Grotesk. This site sets no cookies and counts no visits. © 2026 Pro AI Technology, LLC. Papers and figures: <a href="{CC}">CC BY-NC-ND 4.0</a>. Code: <a href="{REPO}/blob/main/LICENSE">MITNC-1.0</a>.</p>
 </div></footer>"""
 
@@ -256,7 +256,7 @@ def home(data, shown, c, titles):
                 p = papers[k]
                 nt = len(p["tests"])
                 out.append(f'<article class="q"><h3><a href="papers/{k}/">{esc(p["question"])}</a></h3><div><p class="answer">{esc(p["answer"])}</p><p>{esc(p["finding"])}</p>'
-                           f'<p class="small">{state(p)} · {nt} test{"s" if nt > 1 else ""}</p></div></article>')
+                           f'<p class="small">{state(p) + " · " if state(p) else ""}{nt} test{"s" if nt > 1 else ""}</p></div></article>')
         out.append("</section>")
     if "still_open" in on:
         ks = [o for o in data["still_open"] if o["paper"] in shown]
@@ -281,7 +281,7 @@ def state(p):
         return f'Published: {esc(p["journal"])}'
     if p.get("arxiv"):
         return f'Preprint, <a href="https://arxiv.org/abs/{esc(p["arxiv"])}">arXiv:{esc(p["arxiv"])}</a>'
-    return "Working paper"
+    return ""  # no label or version number on the site (the author's choice, 26 December 2026); the PDFs keep theirs
 
 
 def iso(d):
@@ -294,11 +294,10 @@ def paper(key, p, md, versions, method, questions):
     body_md = md[md.index("\n## Abstract"):]
     body, toc = markdown(body_md)
     date, year = versions[-1][0], versions[-1][0].split()[-1]
-    v = len(versions)
     url = f"{BASE}/papers/{key}/"
-    cite = f"Tong, T. ({year}). {title}. Working paper, version {v}, {date}. {url}"
-    bib = (f"@techreport{{tong{year}{key.replace('-', '')},\n  author      = {{Tong, Tony}},\n  title       = {{{{{title}}}}},\n  institution = {{Pro AI Technology}},\n"
-           f"  type        = {{Working paper, version {v}}},\n  year        = {{{year}}},\n  url         = {{{url}}}\n}}")
+    cite = f"Tong, T. ({year}). {title}. Pro AI Technology, {date}. {url}"
+    bib = (f"@misc{{tong{year}{key.replace('-', '')},\n  author      = {{Tong, Tony}},\n  title       = {{{{{title}}}}},\n  howpublished = {{Pro AI Technology}},\n"
+           f"  note        = {{{date}}},\n  year        = {{{year}}},\n  url         = {{{url}}}\n}}")
     # two dates: when the text was first drafted (papers.json) and when this version was made
     dates, first = f'<span class="nb">{esc(date)}</span>', ""
     if p.get("drafted"):
@@ -311,14 +310,14 @@ def paper(key, p, md, versions, method, questions):
             f'<meta name="citation_technical_report_institution" content="Pro AI Technology">\n<meta name="citation_public_url" content="{url}">\n<link rel="license" href="{CC}">\n')
     b = f"""{masthead("../../", method, questions)}
 <main id="main"><div class="band"><div class="wrap"><p class="ask">{esc(p["question"])}</p><h1>{re.sub(r"[Pp]re-registered", lambda m: f'<span class="nb">{m.group(0)}</span>', inline(title))}</h1>
-<p class="by">Tony Tong, Pro AI Technology. {state(p)}, version {v}<br>{dates}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
+<p class="by">Tony Tong, Pro AI Technology{". " + state(p) if state(p) else ""}<br>{dates}</p><p class="answer">{esc(p["answer"])}</p><p class="lead">{esc(p["finding"])}</p></div></div>
 <div class="sheet"><div class="wrap cols"><nav class="contents" aria-label="Contents"><h2>In this paper</h2><ol>{contents}<li><a href="#record">Tests, code and citation</a></li></ol></nav>
 <article class="text">{body}
 <section id="record" class="record"><h2>Tests, code and citation</h2>
 <h3>Tests behind this paper</h3><div class="table"><table><thead><tr><th>Entry</th><th>Question</th><th>Outcome</th><th></th></tr></thead><tbody>{tests}</tbody></table></div>
 <h3>Run it yourself</h3><p><code>{esc(p["rerun"])}</code></p><p>The inputs are public catalogues. <a href="{REPO}/blob/main/DATA.md">DATA.md</a> gives each file’s source, size and checksum.</p>
-<h3>Versions</h3><ul>{"".join(f"<li>Version {n}, {esc(d)}. {esc(t)}</li>" for n, (d, t) in reversed(list(enumerate(versions, 1))))}{first}</ul>
-<h3>Cite this version</h3><p>{esc(cite)}</p><pre id="bib" tabindex="0">{esc(bib)}</pre><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
+<h3>Changes</h3><ul>{"".join(f"<li>{esc(d)}. {esc(t)}</li>" for d, t in reversed(versions))}{first}</ul>
+<h3>Cite this paper</h3><p>{esc(cite)}</p><pre id="bib" tabindex="0">{esc(bib)}</pre><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
 <h3>Licence</h3><p>© {year} Pro AI Technology, LLC. The text and figures of this paper are under <a href="{CC}">CC BY-NC-ND 4.0</a>: share them with credit, unchanged and not for commercial use. The code has <a href="{REPO}#licence">its own licence</a>.</p>
 <p>Read the plain-text source <a href="{REPO}/blob/main/papers/{key}/README.md">on GitHub</a>, or <a href="{REPO}/issues">report a mistake</a>.</p></section></article></div></div></main>
 {footer("../../")}
@@ -334,7 +333,7 @@ METHOD = f"""<div class="band"><div class="wrap"><h1>How we work</h1><p class="l
 <h2>What came after is marked</h2><p>Checks thought of once the answer is known are useful, but they are weaker evidence. The papers label them as made after the result.</p>
 <h2>Negative answers are published</h2><p>Most of the claims tested here did not show up. That is reported as plainly as a detection, with the size of effect the data can rule out.</p>
 <h2>An AI system does much of the work</h2><p>Claude, made by Anthropic, searches the literature, writes and runs the analysis code, makes the figures and drafts the text. It also writes each test’s decision rule. Tony Tong chooses the questions, directs the work and takes responsibility for it. The AI system is not an author, because it cannot take responsibility. Anthropic took no part. In the papers the author calls the system Kristy AI Birkeland, after Kristian Birkeland, who explained the northern lights.</p>
-<h2>What the labels mean</h2><ul><li><strong>Working paper:</strong> written up and public here, not yet on arXiv or in a journal. Its declaration of AI use says whether the author has finished reviewing it.</li><li><strong>Preprint:</strong> also posted on arXiv.</li><li><strong>Published:</strong> accepted by a journal after peer review.</li></ul><p>Each paper keeps one address for good. When it changes, the version number goes up and the change is listed at the end of the paper.</p>
+<h2>Where each paper stands</h2><p>The papers are public here and not yet on arXiv or in a journal, unless the line under the title says so: <strong>Preprint</strong> means also posted on arXiv, and <strong>Published</strong> means accepted by a journal after peer review. Each paper’s declaration of AI use says whether the author has finished reviewing it.</p><p>Each paper keeps one address for good. When it changes, the date under its title moves on and the change is listed at the end of the paper.</p>
 <h2>Check us</h2><p>The <a href="{REPO}">code, results and data list</a> are public, and several papers can be rerun with one command. If you find a mistake, please <a href="{REPO}/issues">open an issue</a>.</p>
 </article></div></div>"""
 
@@ -375,7 +374,7 @@ def build(papers_dir, out):
         for f in src.glob("*.svg"):
             shutil.copy(f, d)
         urls.append(f"papers/{k}/")
-        entries.append((iso(ver[-1][0]), k, titles[k], f'Version {len(ver)}. {papers[k]["answer"]}. {papers[k]["finding"]}'))
+        entries.append((iso(ver[-1][0]), k, titles[k], f'{papers[k]["answer"]}. {papers[k]["finding"]}'))
     (out / "index.html").write_text(home(data, shown, c, titles), encoding="utf-8")
     if method:
         (out / "method").mkdir()

@@ -1,6 +1,6 @@
 # Faraday rotation by the gas of 10,000 galaxy clusters: a field of two microgauss at 0.75 R500, in step with the gas pressure
 
-Tony Tong, Pro AI Technology. Working paper, version 2\
+Tony Tong, Pro AI Technology\
 First drafted 21 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).

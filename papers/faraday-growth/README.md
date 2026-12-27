@@ -1,6 +1,6 @@
 # Does the scatter of quasar rotation measures grow with redshift? Three pre-registered tests with SPICE-RACS DR2
 
-Tony Tong, Pro AI Technology. Working paper, version 2\
+Tony Tong, Pro AI Technology\
 First drafted 20 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).

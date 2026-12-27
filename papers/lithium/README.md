@@ -1,6 +1,6 @@
 # Comment on "Possible explanation of primordial ⁷Li deficit": nucleons from evaporating black holes cannot deplete lithium
 
-Tony Tong, Pro AI Technology. Working paper, version 2\
+Tony Tong, Pro AI Technology\
 First drafted 20 November 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).

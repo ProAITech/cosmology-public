@@ -1,6 +1,6 @@
 # Gaia DR4 wide binaries exclude galaxy-calibrated MOND: a pre-registered forward-model test
 
-Tony Tong, Pro AI Technology. Working paper, version 2\
+Tony Tong, Pro AI Technology\
 First drafted 8 December 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).

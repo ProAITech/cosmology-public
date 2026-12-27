@@ -1,6 +1,6 @@
 # A cosmology inquiry: analysis code and derived results
 
-This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164 onward) is the basis of nine working papers, readable on [the website](https://proaitech.github.io/cosmology-public/) or in [`papers/`](papers/README.md). It is a copy of the working repository's code and results, which stays private; first made on 22 November 2026 and last brought up to date on 26 December 2026. The working repository's history is not included.
+This repository holds the analysis scripts, the derived results and the small data tables of an inquiry that tests claims made for plasma cosmology, and related open questions, against public data. A run of tests on public catalogues (Entries 164 onward) is the basis of nine papers, readable on [the website](https://proaitech.github.io/cosmology-public/) or in [`papers/`](papers/README.md). It is a copy of the working repository's code and results, which stays private; first made on 22 November 2026 and last brought up to date on 26 December 2026. The working repository's history is not included.
 
 ## Layout
 
@@ -9,7 +9,7 @@ This repository holds the analysis scripts, the derived results and the small da
 | `entries/NNN-<slug>/` | One folder per larger test (from Entry 164 on): its scripts, its results files (`.json`), figures, and a README naming its data, what was fixed in advance, and what it found. |
 | `code/` | Scripts and small data tables of the earlier entries (1–163) and of the smaller later ones (for example Entry 170, `code/neutron_li*.py`). `code/INDEX.md` lists them by entry. |
 | `DATA.md` | Every raw catalogue and map the tests read: source, size and checksum, so the inputs can be fetched again. |
-| `papers/` | Working papers on these tests, readable here. |
+| `papers/` | Papers on these tests, readable here. |
 | `site/` | The website: its builder, its look and [`control.json`](site/control.json), which turns the site and each paper on or off. |
 | `requirements.txt` | The Python packages used. |
 

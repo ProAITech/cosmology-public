@@ -1,6 +1,6 @@
 # A stacked Faraday rotation limit on magnetic fields in the Milky Way's high-velocity clouds
 
-Tony Tong, Pro AI Technology. Working paper, version 2\
+Tony Tong, Pro AI Technology\
 First drafted 1 December 2026, updated 26 December 2026
 
 Comments and corrections are welcome as [issues](https://github.com/ProAITech/cosmology-public/issues).
